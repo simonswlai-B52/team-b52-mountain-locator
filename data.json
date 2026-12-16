@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "peaks": [
     {
       "id": "p3",
@@ -18,7 +18,19 @@
       "city": "台北市",
       "identity_county": "台北市",
       "place_key": "大屯山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "(於助航站管制區內, 標高1092)",
+        "聯勤測量隊內補006基石"
+      ],
+      "benchmark_sources": {
+        "(於助航站管制區內, 標高1092)": [
+          "B52的登山記錄!D141"
+        ],
+        "聯勤測量隊內補006基石": [
+          "B52的登山記錄!D191"
+        ]
+      }
     },
     {
       "id": "p4",
@@ -39,7 +51,18 @@
       "city": "台北市",
       "identity_county": "台北市",
       "place_key": "七星山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D3",
+          "B52的登山記錄!D84",
+          "B52的登山記錄!D137",
+          "B52的登山記錄!D227"
+        ]
+      }
     },
     {
       "id": "p5",
@@ -57,7 +80,15 @@
       "city": "基隆市",
       "identity_county": "基隆市",
       "place_key": "大武崙山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#819"
+      ],
+      "benchmark_sources": {
+        "三等三角點#819": [
+          "B52的登山記錄!D78"
+        ]
+      }
     },
     {
       "id": "p6",
@@ -75,7 +106,15 @@
       "city": "基隆市",
       "identity_county": "基隆市",
       "place_key": "槓子寮山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "二等三角點#1168"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1168": [
+          "B52的登山記錄!D176"
+        ]
+      }
     },
     {
       "id": "p7",
@@ -107,7 +146,39 @@
       "city": "新北市",
       "identity_county": "新北市",
       "place_key": "硬漢嶺",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "內補012",
+        "內補012 (硬漢碑頂端)",
+        "規量隊三角點/編號:7",
+        "內補012/規量隊三角點#7",
+        "二等三角點#1069(仿點)"
+      ],
+      "benchmark_sources": {
+        "內補012": [
+          "B52的登山記錄!D12"
+        ],
+        "內補012 (硬漢碑頂端)": [
+          "B52的登山記錄!D129"
+        ],
+        "規量隊三角點/編號:7": [
+          "B52的登山記錄!D129"
+        ],
+        "內補012/規量隊三角點#7": [
+          "B52的登山記錄!D154",
+          "B52的登山記錄!D158"
+        ],
+        "二等三角點#1069(仿點)": [
+          "B52的登山記錄!D220",
+          "B52的登山記錄!D228",
+          "B52的登山記錄!D234",
+          "B52的登山記錄!D258",
+          "B52的登山記錄!D260",
+          "B52的登山記錄!D261",
+          "B52的登山記錄!D264",
+          "B52的登山記錄!D265"
+        ]
+      }
     },
     {
       "id": "p8",
@@ -126,7 +197,16 @@
       "city": "新北市",
       "identity_county": "新北市",
       "place_key": "基隆山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#1109"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1109": [
+          "B52的登山記錄!D4",
+          "B52的登山記錄!D181"
+        ]
+      }
     },
     {
       "id": "p9",
@@ -144,7 +224,15 @@
       "city": "基隆市",
       "identity_county": "基隆市",
       "place_key": "紅淡山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#1024"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1024": [
+          "B52的登山記錄!D78"
+        ]
+      }
     },
     {
       "id": "p10",
@@ -164,6 +252,14 @@
       "identity_county": "台北市",
       "place_key": "大崙頭山|台北市",
       "homonym": true,
+      "benchmarks": [
+        "列名5號基石"
+      ],
+      "benchmark_sources": {
+        "列名5號基石": [
+          "B52的登山記錄!D10"
+        ]
+      },
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
@@ -184,7 +280,15 @@
       "city": "台北市",
       "identity_county": "台北市",
       "place_key": "劍潭山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "二等三角點#1064"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1064": [
+          "B52的登山記錄!D30"
+        ]
+      }
     },
     {
       "id": "p12",
@@ -203,7 +307,20 @@
       "city": "新北市",
       "identity_county": "新北市",
       "place_key": "五分山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "二等三角點#1065",
+        "三等三角點 # 1038"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1065": [
+          "B52的登山記錄!D42",
+          "B52的登山記錄!D236"
+        ],
+        "三等三角點 # 1038": [
+          "B52的登山記錄!D236"
+        ]
+      }
     },
     {
       "id": "p13",
@@ -222,7 +339,17 @@
       "city": "基隆市",
       "identity_county": "新北市",
       "place_key": "姜子寮山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#1047"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1047": [
+          "B52的登山記錄!D5",
+          "B52的登山記錄!D139",
+          "B52的登山記錄!D287"
+        ]
+      }
     },
     {
       "id": "p14",
@@ -240,7 +367,15 @@
       "city": "新北市",
       "identity_county": "新北市",
       "place_key": "汐止大尖山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "土地調查局圖根點基石"
+      ],
+      "benchmark_sources": {
+        "土地調查局圖根點基石": [
+          "B52的登山記錄!D96"
+        ]
+      }
     },
     {
       "id": "p15",
@@ -259,7 +394,16 @@
       "city": "台北市",
       "identity_county": "台北市",
       "place_key": "南港山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#695"
+      ],
+      "benchmark_sources": {
+        "三等三角點#695": [
+          "B52的登山記錄!D75",
+          "B52的登山記錄!D283"
+        ]
+      }
     },
     {
       "id": "p16",
@@ -277,7 +421,19 @@
       "city": "新北市",
       "identity_county": "新北市",
       "place_key": "土庫岳",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "一等三角點",
+        "三等三角點#1134"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D94"
+        ],
+        "三等三角點#1134": [
+          "B52的登山記錄!D94"
+        ]
+      }
     },
     {
       "id": "p17",
@@ -297,7 +453,16 @@
       "city": "新北市",
       "identity_county": "桃園市",
       "place_key": "大棟山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D25",
+          "B52的登山記錄!D147"
+        ]
+      }
     },
     {
       "id": "p18",
@@ -315,7 +480,15 @@
       "city": "新北市",
       "identity_county": "新北市",
       "place_key": "南勢角山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#654"
+      ],
+      "benchmark_sources": {
+        "三等三角點#654": [
+          "B52的登山記錄!D113"
+        ]
+      }
     },
     {
       "id": "p19",
@@ -333,7 +506,15 @@
       "city": "台北市",
       "identity_county": "台北市",
       "place_key": "二格山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#701"
+      ],
+      "benchmark_sources": {
+        "三等三角點#701": [
+          "B52的登山記錄!D101"
+        ]
+      }
     },
     {
       "id": "p20",
@@ -352,7 +533,16 @@
       "city": "新北市",
       "identity_county": "新北市",
       "place_key": "天上山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#1099"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1099": [
+          "B52的登山記錄!D113",
+          "B52的登山記錄!D189"
+        ]
+      }
     },
     {
       "id": "p21",
@@ -371,7 +561,16 @@
       "city": "新北市",
       "identity_county": "新北市",
       "place_key": "鳶山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#1103"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1103": [
+          "B52的登山記錄!D24",
+          "B52的登山記錄!D237"
+        ]
+      }
     },
     {
       "id": "p22",
@@ -389,7 +588,15 @@
       "city": "新北市",
       "identity_county": "新北市",
       "place_key": "獅仔頭山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D116"
+        ]
+      }
     },
     {
       "id": "p23",
@@ -407,7 +614,15 @@
       "city": "桃園市",
       "identity_county": "桃園市",
       "place_key": "金面山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "二等三角點#1056"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1056": [
+          "B52的登山記錄!D123"
+        ]
+      }
     },
     {
       "id": "p24",
@@ -428,7 +643,18 @@
       "city": "桃園市",
       "identity_county": "桃園市",
       "place_key": "東眼山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#6261"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6261": [
+          "B52的登山記錄!D7",
+          "B52的登山記錄!D46",
+          "B52的登山記錄!D134",
+          "B52的登山記錄!D229"
+        ]
+      }
     },
     {
       "id": "p25",
@@ -447,7 +673,16 @@
       "city": "桃園市",
       "identity_county": "桃園市",
       "place_key": "溪洲山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#6296"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6296": [
+          "B52的登山記錄!D28",
+          "B52的登山記錄!D194"
+        ]
+      }
     },
     {
       "id": "p26",
@@ -467,6 +702,23 @@
       "identity_county": "桃園市",
       "place_key": "石門山|桃園市",
       "homonym": true,
+      "benchmarks": [
+        "一等三角點/殖產局三角補點",
+        "殖產局三角補點",
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點/殖產局三角補點": [
+          "B52的登山記錄!D28"
+        ],
+        "殖產局三角補點": [
+          "B52的登山記錄!D183"
+        ],
+        "一等三角點": [
+          "B52的登山記錄!D183",
+          "B52的登山記錄!D262"
+        ]
+      },
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
@@ -486,7 +738,16 @@
       "city": "新竹縣",
       "identity_county": "新竹縣",
       "place_key": "石牛山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#6247"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6247": [
+          "B52的登山記錄!D34",
+          "B52的登山記錄!D188"
+        ]
+      }
     },
     {
       "id": "p28",
@@ -504,7 +765,15 @@
       "city": "新竹市",
       "identity_county": "新竹市",
       "place_key": "十八尖山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "聯勤三等三角點陸補179號"
+      ],
+      "benchmark_sources": {
+        "聯勤三等三角點陸補179號": [
+          "B52的登山記錄!D192"
+        ]
+      }
     },
     {
       "id": "p29",
@@ -523,7 +792,16 @@
       "city": "新竹縣",
       "identity_county": "新竹縣",
       "place_key": "飛鳳山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "省政府三等控制點#S151"
+      ],
+      "benchmark_sources": {
+        "省政府三等控制點#S151": [
+          "B52的登山記錄!D47",
+          "B52的登山記錄!D195"
+        ]
+      }
     },
     {
       "id": "p30",
@@ -542,7 +820,16 @@
       "city": "新竹縣",
       "identity_county": "新竹縣",
       "place_key": "李崠山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D11",
+          "B52的登山記錄!D185"
+        ]
+      }
     },
     {
       "id": "p31",
@@ -560,7 +847,15 @@
       "city": "新竹縣",
       "identity_county": "新竹縣",
       "place_key": "獅頭山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#25"
+      ],
+      "benchmark_sources": {
+        "三等三角點#25": [
+          "B52的登山記錄!D104"
+        ]
+      }
     },
     {
       "id": "p32",
@@ -578,7 +873,15 @@
       "city": "新竹縣",
       "identity_county": "新竹縣",
       "place_key": "五指山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "二等三角點#1116"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1116": [
+          "B52的登山記錄!D112"
+        ]
+      }
     },
     {
       "id": "p33",
@@ -599,7 +902,18 @@
       "city": "新竹縣",
       "identity_county": "新竹縣",
       "place_key": "鵝公髻山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#6239"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6239": [
+          "B52的登山記錄!D15",
+          "B52的登山記錄!D161",
+          "B52的登山記錄!D187",
+          "B52的登山記錄!D285"
+        ]
+      }
     },
     {
       "id": "p34",
@@ -618,7 +932,16 @@
       "city": "苗栗縣",
       "identity_county": "苗栗縣",
       "place_key": "向天湖山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "山字森林三角點"
+      ],
+      "benchmark_sources": {
+        "山字森林三角點": [
+          "B52的登山記錄!D14",
+          "B52的登山記錄!D175"
+        ]
+      }
     },
     {
       "id": "p35",
@@ -637,7 +960,19 @@
       "city": "苗栗縣",
       "identity_county": "苗栗縣",
       "place_key": "仙山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "森林三角點(已掉落山下)",
+        "三等三角點#4196"
+      ],
+      "benchmark_sources": {
+        "森林三角點(已掉落山下)": [
+          "B52的登山記錄!D27"
+        ],
+        "三等三角點#4196": [
+          "B52的登山記錄!D200"
+        ]
+      }
     },
     {
       "id": "p36",
@@ -655,7 +990,15 @@
       "city": "苗栗縣",
       "identity_county": "苗栗縣",
       "place_key": "加里山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D250"
+        ]
+      }
     },
     {
       "id": "p37",
@@ -675,6 +1018,15 @@
       "identity_county": "苗栗縣",
       "place_key": "火炎山|苗栗縣",
       "homonym": true,
+      "benchmarks": [
+        "三等三角點#159"
+      ],
+      "benchmark_sources": {
+        "三等三角點#159": [
+          "B52的登山記錄!D40",
+          "B52的登山記錄!D215"
+        ]
+      },
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
@@ -694,7 +1046,16 @@
       "city": "苗栗縣",
       "identity_county": "苗栗縣",
       "place_key": "關刀山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#125"
+      ],
+      "benchmark_sources": {
+        "三等三角點#125": [
+          "B52的登山記錄!D18",
+          "B52的登山記錄!D200"
+        ]
+      }
     },
     {
       "id": "p39",
@@ -710,7 +1071,9 @@
       "city": "金門縣",
       "identity_county": "金門縣",
       "place_key": "太武山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p40",
@@ -729,7 +1092,19 @@
       "city": "苗栗縣",
       "identity_county": "苗栗縣",
       "place_key": "馬那邦山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "一等三角點#37",
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點#37": [
+          "B52的登山記錄!D9"
+        ],
+        "一等三角點": [
+          "B52的登山記錄!D153"
+        ]
+      }
     },
     {
       "id": "p41",
@@ -745,7 +1120,9 @@
       "city": "台中市",
       "identity_county": "台中市",
       "place_key": "鐵砧山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p42",
@@ -763,7 +1140,15 @@
       "city": "台中市",
       "identity_county": "台中市",
       "place_key": "稍來山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#1543"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1543": [
+          "B52的登山記錄!D257"
+        ]
+      }
     },
     {
       "id": "p43",
@@ -781,7 +1166,15 @@
       "city": "台中市",
       "identity_county": "台中市",
       "place_key": "聚興山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "二等三角點#1124"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1124": [
+          "B52的登山記錄!D202"
+        ]
+      }
     },
     {
       "id": "p44",
@@ -799,7 +1192,15 @@
       "city": "台中市",
       "identity_county": "台中市",
       "place_key": "頭嵙山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "一等內埔三角點003號"
+      ],
+      "benchmark_sources": {
+        "一等內埔三角點003號": [
+          "B52的登山記錄!D172"
+        ]
+      }
     },
     {
       "id": "p45",
@@ -817,7 +1218,15 @@
       "city": "台中市",
       "identity_county": "台中市",
       "place_key": "南觀音山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#5012"
+      ],
+      "benchmark_sources": {
+        "三等三角點#5012": [
+          "B52的登山記錄!D233"
+        ]
+      }
     },
     {
       "id": "p46",
@@ -835,7 +1244,15 @@
       "city": "台中市",
       "identity_county": "台中市",
       "place_key": "三汀山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#108"
+      ],
+      "benchmark_sources": {
+        "三等三角點#108": [
+          "B52的登山記錄!D213"
+        ]
+      }
     },
     {
       "id": "p47",
@@ -851,7 +1268,9 @@
       "city": "台中市",
       "identity_county": "台中市",
       "place_key": "暗影山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p48",
@@ -867,7 +1286,9 @@
       "city": "南投縣",
       "identity_county": "南投縣",
       "place_key": "大橫屏山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p49",
@@ -883,7 +1304,9 @@
       "city": "台中市",
       "identity_county": "台中市",
       "place_key": "阿罩霧山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p50",
@@ -899,7 +1322,9 @@
       "city": "南投縣",
       "identity_county": "南投縣",
       "place_key": "九份二山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p51",
@@ -915,7 +1340,9 @@
       "city": "彰化縣",
       "identity_county": "彰化縣",
       "place_key": "橫山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p52",
@@ -931,7 +1358,9 @@
       "city": "南投縣",
       "identity_county": "南投縣",
       "place_key": "貓囒山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p53",
@@ -947,7 +1376,9 @@
       "city": "南投縣",
       "identity_county": "南投縣",
       "place_key": "集集大山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p54",
@@ -965,7 +1396,15 @@
       "city": "南投縣",
       "identity_county": "南投縣",
       "place_key": "松柏坑山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "二等三角點#1067"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1067": [
+          "B52的登山記錄!D266"
+        ]
+      }
     },
     {
       "id": "p55",
@@ -981,7 +1420,9 @@
       "city": "南投縣",
       "identity_county": "南投縣",
       "place_key": "後尖山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p56",
@@ -997,7 +1438,9 @@
       "city": "南投縣",
       "identity_county": "南投縣",
       "place_key": "鳳凰山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p57",
@@ -1013,7 +1456,9 @@
       "city": "南投縣",
       "identity_county": "南投縣",
       "place_key": "金柑樹山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p58",
@@ -1029,7 +1474,9 @@
       "city": "雲林縣",
       "identity_county": "雲林縣",
       "place_key": "石壁山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p59",
@@ -1047,7 +1494,15 @@
       "city": "雲林縣",
       "identity_county": "雲林縣",
       "place_key": "雲嘉大尖山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D222"
+        ]
+      }
     },
     {
       "id": "p60",
@@ -1065,7 +1520,15 @@
       "city": "嘉義縣",
       "identity_county": "嘉義縣",
       "place_key": "梨子脚山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點 #228"
+      ],
+      "benchmark_sources": {
+        "三等三角點 #228": [
+          "B52的登山記錄!D222"
+        ]
+      }
     },
     {
       "id": "p61",
@@ -1081,7 +1544,9 @@
       "city": "嘉義縣",
       "identity_county": "嘉義縣",
       "place_key": "獨立山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p62",
@@ -1097,7 +1562,9 @@
       "city": "嘉義縣",
       "identity_county": "嘉義縣",
       "place_key": "大塔山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p63",
@@ -1113,7 +1580,9 @@
       "city": "嘉義縣",
       "identity_county": "嘉義縣",
       "place_key": "大凍山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p64",
@@ -1129,7 +1598,9 @@
       "city": "嘉義縣",
       "identity_county": "嘉義縣",
       "place_key": "大湖尖山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p65",
@@ -1145,7 +1616,9 @@
       "city": "嘉義市",
       "identity_county": "嘉義市",
       "place_key": "紅毛埤山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p66",
@@ -1161,7 +1634,9 @@
       "city": "台南市",
       "identity_county": "台南市",
       "place_key": "大凍山(台南)",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p67",
@@ -1177,7 +1652,9 @@
       "city": "台南市",
       "identity_county": "台南市",
       "place_key": "崁頭山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p68",
@@ -1193,7 +1670,9 @@
       "city": "嘉義縣",
       "identity_county": "嘉義縣",
       "place_key": "三腳南山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p69",
@@ -1209,7 +1688,9 @@
       "city": "高雄縣",
       "identity_county": "",
       "place_key": "西阿里關山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p70",
@@ -1225,7 +1706,9 @@
       "city": "台南市",
       "identity_county": "台南市",
       "place_key": "竹子尖山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p71",
@@ -1241,7 +1724,9 @@
       "city": "高雄市",
       "identity_county": "高雄市",
       "place_key": "東藤枝山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p72",
@@ -1257,7 +1742,9 @@
       "city": "高雄市",
       "identity_county": "高雄市",
       "place_key": "白雲山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p73",
@@ -1273,7 +1760,9 @@
       "city": "台南市",
       "identity_county": "台南市",
       "place_key": "烏山嶺",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p74",
@@ -1289,7 +1778,9 @@
       "city": "高雄市",
       "identity_county": "高雄市",
       "place_key": "鳴海山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p75",
@@ -1305,7 +1796,9 @@
       "city": "高雄市",
       "identity_county": "高雄市",
       "place_key": "旗尾山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p76",
@@ -1321,7 +1814,9 @@
       "city": "屏東縣",
       "identity_county": "屏東縣",
       "place_key": "尾寮山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p77",
@@ -1337,7 +1832,9 @@
       "city": "高雄市",
       "identity_county": "高雄市",
       "place_key": "大崗山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p78",
@@ -1353,7 +1850,9 @@
       "city": "高雄市",
       "identity_county": "高雄市",
       "place_key": "觀音山(高雄)",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p79",
@@ -1369,7 +1868,9 @@
       "city": "屏東縣",
       "identity_county": "屏東縣",
       "place_key": "笠頂山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p80",
@@ -1385,7 +1886,9 @@
       "city": "高雄市",
       "identity_county": "高雄市",
       "place_key": "壽山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p81",
@@ -1401,7 +1904,9 @@
       "city": "屏東縣",
       "identity_county": "屏東縣",
       "place_key": "棚集山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p82",
@@ -1417,7 +1922,9 @@
       "city": "屏東縣",
       "identity_county": "屏東縣",
       "place_key": "女乃山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p83",
@@ -1433,7 +1940,9 @@
       "city": "屏東縣",
       "identity_county": "屏東縣",
       "place_key": "里龍山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p84",
@@ -1449,7 +1958,9 @@
       "city": "屏東縣",
       "identity_county": "屏東縣",
       "place_key": "萬里得山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p85",
@@ -1469,7 +1980,16 @@
       "city": "宜蘭縣",
       "identity_county": "宜蘭縣",
       "place_key": "灣坑頭山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "二等三角點#1181"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1181": [
+          "B52的登山記錄!D193",
+          "B52的登山記錄!D278"
+        ]
+      }
     },
     {
       "id": "p86",
@@ -1485,7 +2005,15 @@
       "city": "宜蘭縣",
       "identity_county": "新北市",
       "place_key": "三角崙山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#4165"
+      ],
+      "benchmark_sources": {
+        "三等三角點#4165": [
+          "B52的登山記錄!D240"
+        ]
+      }
     },
     {
       "id": "p87",
@@ -1503,7 +2031,15 @@
       "city": "宜蘭縣",
       "identity_county": "宜蘭縣",
       "place_key": "鵲子山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [
+        "三等三角點#839"
+      ],
+      "benchmark_sources": {
+        "三等三角點#839": [
+          "B52的登山記錄!D210"
+        ]
+      }
     },
     {
       "id": "p88",
@@ -1519,7 +2055,9 @@
       "city": "宜蘭縣",
       "identity_county": "宜蘭縣",
       "place_key": "三星山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p89",
@@ -1535,7 +2073,9 @@
       "city": "花蓮縣",
       "identity_county": "花蓮縣",
       "place_key": "祖輪山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p90",
@@ -1551,7 +2091,9 @@
       "city": "花蓮縣",
       "identity_county": "花蓮縣",
       "place_key": "立霧山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p91",
@@ -1567,7 +2109,9 @@
       "city": "花蓮縣",
       "identity_county": "花蓮縣",
       "place_key": "初音山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p92",
@@ -1583,7 +2127,9 @@
       "city": "花蓮縣",
       "identity_county": "花蓮縣",
       "place_key": "鯉魚山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p93",
@@ -1599,7 +2145,9 @@
       "city": "花蓮縣",
       "identity_county": "花蓮縣",
       "place_key": "月眉山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p94",
@@ -1615,7 +2163,9 @@
       "city": "花蓮縣",
       "identity_county": "花蓮縣",
       "place_key": "八里灣山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p95",
@@ -1631,7 +2181,9 @@
       "city": "花蓮縣",
       "identity_county": "花蓮縣",
       "place_key": "萬人山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p96",
@@ -1647,7 +2199,9 @@
       "city": "台東縣",
       "identity_county": "台東縣",
       "place_key": "都蘭山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p97",
@@ -1663,7 +2217,9 @@
       "city": "台東縣",
       "identity_county": "台東縣",
       "place_key": "太麻里山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p98",
@@ -1679,7 +2235,9 @@
       "city": "台東縣",
       "identity_county": "台東縣",
       "place_key": "加奈美山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p99",
@@ -1695,7 +2253,9 @@
       "city": "台東縣",
       "identity_county": "台東縣",
       "place_key": "巴塱衛山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p100",
@@ -1711,7 +2271,9 @@
       "city": "台東縣",
       "identity_county": "台東縣",
       "place_key": "紅頭山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p101",
@@ -1727,7 +2289,9 @@
       "city": "連江縣",
       "identity_county": "連江縣",
       "place_key": "雲台山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "p102",
@@ -1743,7 +2307,9 @@
       "city": "澎湖縣",
       "identity_county": "澎湖縣",
       "place_key": "蛇頭山",
-      "homonym": false
+      "homonym": false,
+      "benchmarks": [],
+      "benchmark_sources": {}
     }
   ],
   "visits": [
@@ -1770,6 +2336,14 @@
           "B52的登山記錄!192",
           "累積攀登山岳清單及次數!3",
           "苗栗(含)以北!H28"
+        ]
+      },
+      "benchmarks": [
+        "聯勤三等三角點陸補179號"
+      ],
+      "benchmark_sources": {
+        "聯勤三等三角點陸補179號": [
+          "B52的登山記錄!D192"
         ]
       }
     },
@@ -1815,6 +2389,17 @@
           "累積攀登山岳清單及次數!4",
           "苗栗(含)以北!H24"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#6261"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6261": [
+          "B52的登山記錄!D7",
+          "B52的登山記錄!D46",
+          "B52的登山記錄!D134",
+          "B52的登山記錄!D229"
+        ]
       }
     },
     {
@@ -1848,6 +2433,15 @@
           "累積攀登山岳清單及次數!5",
           "累積攀登山岳清單及次數!72",
           "苗栗(含)以北!H29"
+        ]
+      },
+      "benchmarks": [
+        "省政府三等控制點#S151"
+      ],
+      "benchmark_sources": {
+        "省政府三等控制點#S151": [
+          "B52的登山記錄!D47",
+          "B52的登山記錄!D195"
         ]
       }
     },
@@ -1887,6 +2481,16 @@
           "累積攀登山岳清單及次數!6",
           "累積攀登山岳清單及次數!73"
         ]
+      },
+      "benchmarks": [
+        "二等三角點#1050"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1050": [
+          "B52的登山記錄!D47",
+          "B52的登山記錄!D195",
+          "B52的登山記錄!D238"
+        ]
       }
     },
     {
@@ -1918,6 +2522,15 @@
           "B52的登山記錄!188",
           "累積攀登山岳清單及次數!7",
           "苗栗(含)以北!H27"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#6247"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6247": [
+          "B52的登山記錄!D34",
+          "B52的登山記錄!D188"
         ]
       }
     },
@@ -1951,6 +2564,15 @@
           "累積攀登山岳清單及次數!8",
           "苗栗(含)以北!H25"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#6296"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6296": [
+          "B52的登山記錄!D28",
+          "B52的登山記錄!D194"
+        ]
       }
     },
     {
@@ -1983,6 +2605,15 @@
           "累積攀登山岳清單及次數!9",
           "苗栗(含)以北!H20"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#1099"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1099": [
+          "B52的登山記錄!D113",
+          "B52的登山記錄!D189"
+        ]
       }
     },
     {
@@ -2013,6 +2644,15 @@
           "B52的登山記錄!237",
           "累積攀登山岳清單及次數!10",
           "苗栗(含)以北!H21"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#1103"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1103": [
+          "B52的登山記錄!D24",
+          "B52的登山記錄!D237"
         ]
       }
     },
@@ -2126,6 +2766,38 @@
           "B52的登山記錄!265",
           "苗栗(含)以北!H7"
         ]
+      },
+      "benchmarks": [
+        "內補012",
+        "內補012 (硬漢碑頂端)",
+        "規量隊三角點/編號:7",
+        "內補012/規量隊三角點#7",
+        "二等三角點#1069(仿點)"
+      ],
+      "benchmark_sources": {
+        "內補012": [
+          "B52的登山記錄!D12"
+        ],
+        "內補012 (硬漢碑頂端)": [
+          "B52的登山記錄!D129"
+        ],
+        "規量隊三角點/編號:7": [
+          "B52的登山記錄!D129"
+        ],
+        "內補012/規量隊三角點#7": [
+          "B52的登山記錄!D154",
+          "B52的登山記錄!D158"
+        ],
+        "二等三角點#1069(仿點)": [
+          "B52的登山記錄!D220",
+          "B52的登山記錄!D228",
+          "B52的登山記錄!D234",
+          "B52的登山記錄!D258",
+          "B52的登山記錄!D260",
+          "B52的登山記錄!D261",
+          "B52的登山記錄!D264",
+          "B52的登山記錄!D265"
+        ]
       }
     },
     {
@@ -2152,6 +2824,18 @@
           "累積攀登山岳清單及次數!12",
           "苗栗(含)以北!H16"
         ]
+      },
+      "benchmarks": [
+        "一等三角點",
+        "三等三角點#1134"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D94"
+        ],
+        "三等三角點#1134": [
+          "B52的登山記錄!D94"
+        ]
       }
     },
     {
@@ -2172,7 +2856,9 @@
         "2022-09-09": [
           "累積攀登山岳清單及次數!13"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v14",
@@ -2196,6 +2882,14 @@
         "2023-02-18": [
           "累積攀登山岳清單及次數!14",
           "苗栗(含)以北!H18"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#654"
+      ],
+      "benchmark_sources": {
+        "三等三角點#654": [
+          "B52的登山記錄!D113"
         ]
       }
     },
@@ -2223,6 +2917,14 @@
           "累積攀登山岳清單及次數!15",
           "苗栗(含)以北!H19"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#701"
+      ],
+      "benchmark_sources": {
+        "三等三角點#701": [
+          "B52的登山記錄!D101"
+        ]
       }
     },
     {
@@ -2247,6 +2949,14 @@
         "2022-11-12": [
           "B52的登山記錄!101",
           "累積攀登山岳清單及次數!16"
+        ]
+      },
+      "benchmarks": [
+        "北市都計處 四等三角點No.102"
+      ],
+      "benchmark_sources": {
+        "北市都計處 四等三角點No.102": [
+          "B52的登山記錄!D101"
         ]
       }
     },
@@ -2274,6 +2984,14 @@
           "累積攀登山岳清單及次數!17",
           "苗栗(含)以北!H31"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#25"
+      ],
+      "benchmark_sources": {
+        "三等三角點#25": [
+          "B52的登山記錄!D104"
+        ]
       }
     },
     {
@@ -2298,7 +3016,9 @@
         "2023-02-11": [
           "累積攀登山岳清單及次數!18"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v19",
@@ -2322,7 +3042,9 @@
         "2023-02-11": [
           "累積攀登山岳清單及次數!19"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v20",
@@ -2347,6 +3069,14 @@
           "B52的登山記錄!112",
           "累積攀登山岳清單及次數!20"
         ]
+      },
+      "benchmarks": [
+        "二等三角點#1116"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1116": [
+          "B52的登山記錄!D112"
+        ]
       }
     },
     {
@@ -2367,7 +3097,9 @@
         "2020-08-01": [
           "累積攀登山岳清單及次數!21"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v22",
@@ -2387,7 +3119,9 @@
         "2020-08-01": [
           "累積攀登山岳清單及次數!22"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v23",
@@ -2429,6 +3163,17 @@
           "累積攀登山岳清單及次數!23",
           "苗栗(含)以北!H33"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#6239"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6239": [
+          "B52的登山記錄!D15",
+          "B52的登山記錄!D161",
+          "B52的登山記錄!D187",
+          "B52的登山記錄!D285"
+        ]
       }
     },
     {
@@ -2454,6 +3199,14 @@
           "B52的登山記錄!96",
           "累積攀登山岳清單及次數!24"
         ]
+      },
+      "benchmarks": [
+        "二等三角點#1060"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1060": [
+          "B52的登山記錄!D96"
+        ]
       }
     },
     {
@@ -2478,6 +3231,14 @@
         "2022-10-01": [
           "B52的登山記錄!96",
           "累積攀登山岳清單及次數!25"
+        ]
+      },
+      "benchmarks": [
+        "土地調查局圖根點基石"
+      ],
+      "benchmark_sources": {
+        "土地調查局圖根點基石": [
+          "B52的登山記錄!D96"
         ]
       }
     },
@@ -2509,7 +3270,9 @@
           "B52的登山記錄!175",
           "累積攀登山岳清單及次數!26"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v27",
@@ -2540,6 +3303,15 @@
           "B52的登山記錄!175",
           "累積攀登山岳清單及次數!27",
           "苗栗(含)以北!H34"
+        ]
+      },
+      "benchmarks": [
+        "山字森林三角點"
+      ],
+      "benchmark_sources": {
+        "山字森林三角點": [
+          "B52的登山記錄!D14",
+          "B52的登山記錄!D175"
         ]
       }
     },
@@ -2584,6 +3356,17 @@
           "B52的登山記錄!296",
           "累積攀登山岳清單及次數!28"
         ]
+      },
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D3",
+          "B52的登山記錄!D84",
+          "B52的登山記錄!D137",
+          "B52的登山記錄!D227"
+        ]
       }
     },
     {
@@ -2617,6 +3400,15 @@
           "累積攀登山岳清單及次數!29",
           "苗栗(含)以北!H8"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#1109"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1109": [
+          "B52的登山記錄!D4",
+          "B52的登山記錄!D181"
+        ]
       }
     },
     {
@@ -2643,7 +3435,9 @@
           "B52的登山記錄!273",
           "累積攀登山岳清單及次數!30"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v31",
@@ -2667,6 +3461,14 @@
         ],
         "2026-08-15": [
           "B52的登山記錄!287"
+        ]
+      },
+      "benchmarks": [
+        "土地調查局圖根點"
+      ],
+      "benchmark_sources": {
+        "土地調查局圖根點": [
+          "B52的登山記錄!D5"
         ]
       }
     },
@@ -2700,6 +3502,16 @@
         "2026-08-15": [
           "B52的登山記錄!287"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#1047"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1047": [
+          "B52的登山記錄!D5",
+          "B52的登山記錄!D139",
+          "B52的登山記錄!D287"
+        ]
       }
     },
     {
@@ -2724,6 +3536,14 @@
         "2021-09-04": [
           "B52的登山記錄!49",
           "累積攀登山岳清單及次數!33"
+        ]
+      },
+      "benchmarks": [
+        "二等三角點#1555"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1555": [
+          "B52的登山記錄!D49"
         ]
       }
     },
@@ -2751,6 +3571,15 @@
           "B52的登山記錄!106",
           "累積攀登山岳清單及次數!34"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#6616"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6616": [
+          "B52的登山記錄!D6",
+          "B52的登山記錄!D106"
+        ]
       }
     },
     {
@@ -2771,6 +3600,14 @@
         "2020-10-02": [
           "B52的登山記錄!6",
           "累積攀登山岳清單及次數!35"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#6614"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6614": [
+          "B52的登山記錄!D6"
         ]
       }
     },
@@ -2800,6 +3637,18 @@
           "累積攀登山岳清單及次數!36",
           "苗栗(含)以北!H39"
         ]
+      },
+      "benchmarks": [
+        "一等三角點#37",
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點#37": [
+          "B52的登山記錄!D9"
+        ],
+        "一等三角點": [
+          "B52的登山記錄!D153"
+        ]
       }
     },
     {
@@ -2825,6 +3674,14 @@
         "2022-11-19": [
           "累積攀登山岳清單及次數!37",
           "苗栗(含)以北!H10"
+        ]
+      },
+      "benchmarks": [
+        "列名5號基石"
+      ],
+      "benchmark_sources": {
+        "列名5號基石": [
+          "B52的登山記錄!D10"
         ]
       },
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
@@ -2855,6 +3712,15 @@
           "累積攀登山岳清單及次數!38",
           "苗栗(含)以北!H30"
         ]
+      },
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D11",
+          "B52的登山記錄!D185"
+        ]
       }
     },
     {
@@ -2879,6 +3745,14 @@
         "2025-10-11": [
           "B52的登山記錄!245",
           "累積攀登山岳清單及次數!39"
+        ]
+      },
+      "benchmarks": [
+        "山字森林三角點"
+      ],
+      "benchmark_sources": {
+        "山字森林三角點": [
+          "B52的登山記錄!D245"
         ]
       }
     },
@@ -2905,6 +3779,14 @@
           "B52的登山記錄!245",
           "累積攀登山岳清單及次數!40"
         ]
+      },
+      "benchmarks": [
+        "二等三角點#1537"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1537": [
+          "B52的登山記錄!D245"
+        ]
       }
     },
     {
@@ -2929,6 +3811,14 @@
         "2022-10-22": [
           "B52的登山記錄!98",
           "累積攀登山岳清單及次數!41"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#6602"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6602": [
+          "B52的登山記錄!D98"
         ]
       }
     },
@@ -2956,6 +3846,15 @@
           "B52的登山記錄!133",
           "累積攀登山岳清單及次數!42"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#6286"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6286": [
+          "B52的登山記錄!D17",
+          "B52的登山記錄!D133"
+        ]
       }
     },
     {
@@ -2980,7 +3879,9 @@
         "2023-07-15": [
           "累積攀登山岳清單及次數!43"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v44",
@@ -3004,7 +3905,9 @@
         "2023-07-15": [
           "累積攀登山岳清單及次數!44"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v45",
@@ -3028,7 +3931,9 @@
         "2023-07-15": [
           "累積攀登山岳清單及次數!45"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v46",
@@ -3056,6 +3961,15 @@
           "累積攀登山岳清單及次數!46",
           "苗栗(含)以北!H38"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#125"
+      ],
+      "benchmark_sources": {
+        "三等三角點#125": [
+          "B52的登山記錄!D18",
+          "B52的登山記錄!D200"
+        ]
       }
     },
     {
@@ -3076,6 +3990,14 @@
         "2020-12-19": [
           "B52的登山記錄!19",
           "累積攀登山岳清單及次數!47"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#4204"
+      ],
+      "benchmark_sources": {
+        "三等三角點#4204": [
+          "B52的登山記錄!D19"
         ]
       }
     },
@@ -3098,6 +4020,14 @@
           "B52的登山記錄!20",
           "累積攀登山岳清單及次數!48"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#6635"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6635": [
+          "B52的登山記錄!D20"
+        ]
       }
     },
     {
@@ -3118,6 +4048,14 @@
         "2021-01-01": [
           "B52的登山記錄!23",
           "累積攀登山岳清單及次數!49"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#6278(已遺失)"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6278(已遺失)": [
+          "B52的登山記錄!D23"
         ]
       }
     },
@@ -3152,6 +4090,15 @@
           "累積攀登山岳清單及次數!50",
           "苗栗(含)以北!H17"
         ]
+      },
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D25",
+          "B52的登山記錄!D147"
+        ]
       }
     },
     {
@@ -3181,7 +4128,9 @@
         "2026-05-23": [
           "累積攀登山岳清單及次數!51"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v52",
@@ -3210,7 +4159,9 @@
         "2026-05-23": [
           "累積攀登山岳清單及次數!52"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v53",
@@ -3230,6 +4181,14 @@
         "2021-01-16": [
           "B52的登山記錄!26",
           "累積攀登山岳清單及次數!53"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#6634"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6634": [
+          "B52的登山記錄!D26"
         ]
       },
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
@@ -3259,6 +4218,18 @@
           "B52的登山記錄!200",
           "累積攀登山岳清單及次數!54",
           "苗栗(含)以北!H35"
+        ]
+      },
+      "benchmarks": [
+        "森林三角點(已掉落山下)",
+        "三等三角點#4196"
+      ],
+      "benchmark_sources": {
+        "森林三角點(已掉落山下)": [
+          "B52的登山記錄!D27"
+        ],
+        "三等三角點#4196": [
+          "B52的登山記錄!D200"
         ]
       }
     },
@@ -3297,6 +4268,23 @@
           "B52的登山記錄!262"
         ]
       },
+      "benchmarks": [
+        "一等三角點/殖產局三角補點",
+        "殖產局三角補點",
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點/殖產局三角補點": [
+          "B52的登山記錄!D28"
+        ],
+        "殖產局三角補點": [
+          "B52的登山記錄!D183"
+        ],
+        "一等三角點": [
+          "B52的登山記錄!D183",
+          "B52的登山記錄!D262"
+        ]
+      },
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
@@ -3317,6 +4305,14 @@
         "2021-02-06": [
           "B52的登山記錄!29",
           "累積攀登山岳清單及次數!56"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#6263"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6263": [
+          "B52的登山記錄!D29"
         ]
       }
     },
@@ -3351,6 +4347,14 @@
           "累積攀登山岳清單及次數!57",
           "苗栗(含)以北!H11"
         ]
+      },
+      "benchmarks": [
+        "二等三角點#1064"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1064": [
+          "B52的登山記錄!D30"
+        ]
       }
     },
     {
@@ -3377,6 +4381,14 @@
           "B52的登山記錄!163",
           "累積攀登山岳清單及次數!58"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#4186"
+      ],
+      "benchmark_sources": {
+        "三等三角點#4186": [
+          "B52的登山記錄!D163"
+        ]
       }
     },
     {
@@ -3396,6 +4408,14 @@
       "date_sources": {
         "2021-02-27": [
           "B52的登山記錄!32"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#6409"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6409": [
+          "B52的登山記錄!D32"
         ]
       }
     },
@@ -3418,6 +4438,14 @@
           "B52的登山記錄!36",
           "累積攀登山岳清單及次數!60"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#6272"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6272": [
+          "B52的登山記錄!D36"
+        ]
       }
     },
     {
@@ -3438,6 +4466,14 @@
         "2021-04-02": [
           "B52的登山記錄!37",
           "累積攀登山岳清單及次數!61"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#6295"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6295": [
+          "B52的登山記錄!D37"
         ]
       }
     },
@@ -3464,6 +4500,15 @@
         "2021-12-26": [
           "B52的登山記錄!67",
           "累積攀登山岳清單及次數!62"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#6246"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6246": [
+          "B52的登山記錄!D37",
+          "B52的登山記錄!D67"
         ]
       }
     },
@@ -3496,7 +4541,9 @@
           "B52的登山記錄!207",
           "累積攀登山岳清單及次數!63"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v64",
@@ -3517,7 +4564,9 @@
           "B52的登山記錄!39",
           "累積攀登山岳清單及次數!64"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v65",
@@ -3538,7 +4587,9 @@
           "B52的登山記錄!39",
           "累積攀登山岳清單及次數!65"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v66",
@@ -3567,6 +4618,15 @@
           "苗栗(含)以北!H37"
         ]
       },
+      "benchmarks": [
+        "三等三角點#159"
+      ],
+      "benchmark_sources": {
+        "三等三角點#159": [
+          "B52的登山記錄!D40",
+          "B52的登山記錄!D215"
+        ]
+      },
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
@@ -3587,6 +4647,14 @@
         "2021-04-24": [
           "B52的登山記錄!41",
           "累積攀登山岳清單及次數!67"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#4173"
+      ],
+      "benchmark_sources": {
+        "三等三角點#4173": [
+          "B52的登山記錄!D41"
         ]
       }
     },
@@ -3620,6 +4688,19 @@
         "2025-01-12": [
           "B52的登山記錄!209"
         ]
+      },
+      "benchmarks": [
+        "二等三角點#1065",
+        "三等三角點 # 1038"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1065": [
+          "B52的登山記錄!D42",
+          "B52的登山記錄!D236"
+        ],
+        "三等三角點 # 1038": [
+          "B52的登山記錄!D236"
+        ]
       }
     },
     {
@@ -3645,7 +4726,9 @@
         "2025-08-16": [
           "累積攀登山岳清單及次數!69"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v70",
@@ -3666,7 +4749,9 @@
           "B52的登山記錄!42",
           "累積攀登山岳清單及次數!70"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v71",
@@ -3690,6 +4775,15 @@
         "2023-08-05": [
           "B52的登山記錄!136",
           "累積攀登山岳清單及次數!71"
+        ]
+      },
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D44",
+          "B52的登山記錄!D136"
         ]
       }
     },
@@ -3715,7 +4809,9 @@
         "2024-11-02": [
           "累積攀登山岳清單及次數!74"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v73",
@@ -3734,6 +4830,14 @@
       "date_sources": {
         "2021-09-18": [
           "累積攀登山岳清單及次數!75"
+        ]
+      },
+      "benchmarks": [
+        "二等三角點#1150"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1150": [
+          "B52的登山記錄!D51"
         ]
       }
     },
@@ -3766,6 +4870,24 @@
           "B52的登山記錄!271",
           "累積攀登山岳清單及次數!76"
         ]
+      },
+      "benchmarks": [
+        "北市三角點編號10",
+        "土地調查局圖根點",
+        "北市精幹256"
+      ],
+      "benchmark_sources": {
+        "北市三角點編號10": [
+          "B52的登山記錄!D55",
+          "B52的登山記錄!D271"
+        ],
+        "土地調查局圖根點": [
+          "B52的登山記錄!D55",
+          "B52的登山記錄!D271"
+        ],
+        "北市精幹256": [
+          "B52的登山記錄!D143"
+        ]
       }
     },
     {
@@ -3786,7 +4908,9 @@
         "2021-10-24": [
           "累積攀登山岳清單及次數!77"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v76",
@@ -3816,6 +4940,15 @@
         "2026-10-03": [
           "B52的登山記錄!293",
           "累積攀登山岳清單及次數!78"
+        ]
+      },
+      "benchmarks": [
+        "6633(三等三角點)"
+      ],
+      "benchmark_sources": {
+        "6633(三等三角點)": [
+          "B52的登山記錄!D61",
+          "B52的登山記錄!D293"
         ]
       }
     },
@@ -3848,6 +4981,15 @@
           "B52的登山記錄!293",
           "累積攀登山岳清單及次數!79"
         ]
+      },
+      "benchmarks": [
+        "森林三角點"
+      ],
+      "benchmark_sources": {
+        "森林三角點": [
+          "B52的登山記錄!D61",
+          "B52的登山記錄!D293"
+        ]
       }
     },
     {
@@ -3879,6 +5021,15 @@
           "B52的登山記錄!293",
           "累積攀登山岳清單及次數!80"
         ]
+      },
+      "benchmarks": [
+        "山字森林三角點"
+      ],
+      "benchmark_sources": {
+        "山字森林三角點": [
+          "B52的登山記錄!D61",
+          "B52的登山記錄!D293"
+        ]
       }
     },
     {
@@ -3905,6 +5056,14 @@
           "B52的登山記錄!297",
           "累積攀登山岳清單及次數!81"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#5"
+      ],
+      "benchmark_sources": {
+        "三等三角點#5": [
+          "B52的登山記錄!D62"
+        ]
       }
     },
     {
@@ -3930,6 +5089,14 @@
           "B52的登山記錄!297",
           "累積攀登山岳清單及次數!82"
         ]
+      },
+      "benchmarks": [
+        "總督府圖根點"
+      ],
+      "benchmark_sources": {
+        "總督府圖根點": [
+          "B52的登山記錄!D297"
+        ]
       }
     },
     {
@@ -3950,6 +5117,18 @@
         "2021-11-27": [
           "B52的登山記錄!63",
           "累積攀登山岳清單及次數!83"
+        ]
+      },
+      "benchmarks": [
+        "樟林地界06的專賣局樟林地界柱",
+        "山字水泥柱"
+      ],
+      "benchmark_sources": {
+        "樟林地界06的專賣局樟林地界柱": [
+          "B52的登山記錄!D63"
+        ],
+        "山字水泥柱": [
+          "B52的登山記錄!D63"
         ]
       }
     },
@@ -3977,7 +5156,9 @@
           "B52的登山記錄!123",
           "累積攀登山岳清單及次數!84"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v83",
@@ -3997,7 +5178,9 @@
         "2021-12-05": [
           "累積攀登山岳清單及次數!85"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v84",
@@ -4022,6 +5205,14 @@
           "B52的登山記錄!251",
           "累積攀登山岳清單及次數!86"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#978"
+      ],
+      "benchmark_sources": {
+        "三等三角點#978": [
+          "B52的登山記錄!D251"
+        ]
       }
     },
     {
@@ -4042,6 +5233,14 @@
         "2021-12-11": [
           "B52的登山記錄!65",
           "累積攀登山岳清單及次數!87"
+        ]
+      },
+      "benchmarks": [
+        "圖根點"
+      ],
+      "benchmark_sources": {
+        "圖根點": [
+          "B52的登山記錄!D65"
         ]
       }
     },
@@ -4064,6 +5263,14 @@
           "B52的登山記錄!70",
           "累積攀登山岳清單及次數!88"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#6617"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6617": [
+          "B52的登山記錄!D70"
+        ]
       }
     },
     {
@@ -4083,6 +5290,14 @@
       "date_sources": {
         "2022-01-01": [
           "累積攀登山岳清單及次數!89"
+        ]
+      },
+      "benchmarks": [
+        "無基點"
+      ],
+      "benchmark_sources": {
+        "無基點": [
+          "B52的登山記錄!D71"
         ]
       }
     },
@@ -4129,6 +5344,17 @@
         "2023-10-21": [
           "B52的登山記錄!146"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#991"
+      ],
+      "benchmark_sources": {
+        "三等三角點#991": [
+          "B52的登山記錄!D73",
+          "B52的登山記錄!D173",
+          "B52的登山記錄!D174",
+          "B52的登山記錄!D209"
+        ]
       }
     },
     {
@@ -4154,6 +5380,8 @@
           "累積攀登山岳清單及次數!91"
         ]
       },
+      "benchmarks": [],
+      "benchmark_sources": {},
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
@@ -4180,6 +5408,15 @@
           "B52的登山記錄!283",
           "累積攀登山岳清單及次數!92"
         ]
+      },
+      "benchmarks": [
+        "北市精幹點319號基石"
+      ],
+      "benchmark_sources": {
+        "北市精幹點319號基石": [
+          "B52的登山記錄!D75",
+          "B52的登山記錄!D283"
+        ]
       }
     },
     {
@@ -4204,7 +5441,9 @@
         "2026-07-18": [
           "累積攀登山岳清單及次數!93"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v92",
@@ -4229,6 +5468,15 @@
         "2026-07-18": [
           "B52的登山記錄!283",
           "累積攀登山岳清單及次數!94"
+        ]
+      },
+      "benchmarks": [
+        "建設廳礦補2107號基石"
+      ],
+      "benchmark_sources": {
+        "建設廳礦補2107號基石": [
+          "B52的登山記錄!D75",
+          "B52的登山記錄!D283"
         ]
       }
     },
@@ -4256,7 +5504,9 @@
           "B52的登山記錄!283",
           "累積攀登山岳清單及次數!95"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v94",
@@ -4284,6 +5534,15 @@
           "累積攀登山岳清單及次數!96",
           "苗栗(含)以北!H15"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#695"
+      ],
+      "benchmark_sources": {
+        "三等三角點#695": [
+          "B52的登山記錄!D75",
+          "B52的登山記錄!D283"
+        ]
       }
     },
     {
@@ -4309,6 +5568,15 @@
         "2026-07-18": [
           "B52的登山記錄!283",
           "累積攀登山岳清單及次數!97"
+        ]
+      },
+      "benchmarks": [
+        "市305基石"
+      ],
+      "benchmark_sources": {
+        "市305基石": [
+          "B52的登山記錄!D75",
+          "B52的登山記錄!D283"
         ]
       }
     },
@@ -4336,7 +5604,9 @@
           "B52的登山記錄!283",
           "累積攀登山岳清單及次數!98"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v97",
@@ -4370,6 +5640,15 @@
           "東部及外島!H2",
           "累積攀登山岳清單及次數!99"
         ]
+      },
+      "benchmarks": [
+        "二等三角點#1181"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1181": [
+          "B52的登山記錄!D193",
+          "B52的登山記錄!D278"
+        ]
       }
     },
     {
@@ -4390,6 +5669,14 @@
         "2022-03-12": [
           "B52的登山記錄!77",
           "累積攀登山岳清單及次數!100"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#4171"
+      ],
+      "benchmark_sources": {
+        "三等三角點#4171": [
+          "B52的登山記錄!D77"
         ]
       }
     },
@@ -4412,6 +5699,14 @@
           "B52的登山記錄!77",
           "累積攀登山岳清單及次數!101"
         ]
+      },
+      "benchmarks": [
+        "大正十一年專賣局造林地No.26基石"
+      ],
+      "benchmark_sources": {
+        "大正十一年專賣局造林地No.26基石": [
+          "B52的登山記錄!D77"
+        ]
       }
     },
     {
@@ -4432,6 +5727,14 @@
         "2022-03-12": [
           "B52的登山記錄!77",
           "累積攀登山岳清單及次數!102"
+        ]
+      },
+      "benchmarks": [
+        "總督府圖根補點基石"
+      ],
+      "benchmark_sources": {
+        "總督府圖根補點基石": [
+          "B52的登山記錄!D77"
         ]
       }
     },
@@ -4455,6 +5758,14 @@
           "累積攀登山岳清單及次數!103",
           "苗栗(含)以北!H9"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#1024"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1024": [
+          "B52的登山記錄!D78"
+        ]
       }
     },
     {
@@ -4477,6 +5788,14 @@
           "累積攀登山岳清單及次數!104",
           "苗栗(含)以北!H5"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#819"
+      ],
+      "benchmark_sources": {
+        "三等三角點#819": [
+          "B52的登山記錄!D78"
+        ]
       }
     },
     {
@@ -4497,7 +5816,9 @@
         "2022-04-04": [
           "累積攀登山岳清單及次數!105"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v104",
@@ -4516,6 +5837,14 @@
       "date_sources": {
         "2022-04-09": [
           "B52的登山記錄!80"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#6408"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6408": [
+          "B52的登山記錄!D80"
         ]
       }
     },
@@ -4536,6 +5865,14 @@
       "date_sources": {
         "2022-04-09": [
           "累積攀登山岳清單及次數!108"
+        ]
+      },
+      "benchmarks": [
+        "水資會大甲25號"
+      ],
+      "benchmark_sources": {
+        "水資會大甲25號": [
+          "B52的登山記錄!D81"
         ]
       }
     },
@@ -4558,7 +5895,9 @@
           "B52的登山記錄!82",
           "累積攀登山岳清單及次數!109"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v107",
@@ -4578,6 +5917,14 @@
         "2022-04-16": [
           "B52的登山記錄!82",
           "累積攀登山岳清單及次數!110"
+        ]
+      },
+      "benchmarks": [
+        "市450不鏽鋼基點"
+      ],
+      "benchmark_sources": {
+        "市450不鏽鋼基點": [
+          "B52的登山記錄!D82"
         ]
       }
     },
@@ -4599,6 +5946,14 @@
         "2022-04-23": [
           "B52的登山記錄!83",
           "累積攀登山岳清單及次數!111"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#6406"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6406": [
+          "B52的登山記錄!D83"
         ]
       }
     },
@@ -4639,6 +5994,16 @@
         "2026-10-31": [
           "累積攀登山岳清單及次數!112"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#1104"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1104": [
+          "B52的登山記錄!D84",
+          "B52的登山記錄!D137",
+          "B52的登山記錄!D227"
+        ]
       }
     },
     {
@@ -4660,6 +6025,18 @@
           "B52的登山記錄!85",
           "累積攀登山岳清單及次數!113"
         ]
+      },
+      "benchmarks": [
+        "山字森林三角點基石及",
+        "台北州基石各一顆"
+      ],
+      "benchmark_sources": {
+        "山字森林三角點基石及": [
+          "B52的登山記錄!D85"
+        ],
+        "台北州基石各一顆": [
+          "B52的登山記錄!D85"
+        ]
       }
     },
     {
@@ -4680,7 +6057,9 @@
         "2022-08-13": [
           "累積攀登山岳清單及次數!114"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v112",
@@ -4700,7 +6079,9 @@
         "2022-08-13": [
           "累積攀登山岳清單及次數!115"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v113",
@@ -4720,7 +6101,9 @@
         "2022-08-27": [
           "累積攀登山岳清單及次數!116"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v114",
@@ -4741,7 +6124,9 @@
           "B52的登山記錄!95",
           "累積攀登山岳清單及次數!117"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v115",
@@ -4762,7 +6147,9 @@
           "B52的登山記錄!96",
           "累積攀登山岳清單及次數!118"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v116",
@@ -4782,6 +6169,14 @@
         "2022-10-15": [
           "B52的登山記錄!97",
           "累積攀登山岳清單及次數!119"
+        ]
+      },
+      "benchmarks": [
+        "無基石"
+      ],
+      "benchmark_sources": {
+        "無基石": [
+          "B52的登山記錄!D97"
         ]
       }
     },
@@ -4807,7 +6202,9 @@
         "2021-03-06": [
           "B52的登山記錄!33"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v118",
@@ -4828,7 +6225,9 @@
           "B52的登山記錄!101",
           "累積攀登山岳清單及次數!121"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v119",
@@ -4848,6 +6247,14 @@
         "2022-11-12": [
           "B52的登山記錄!101",
           "累積攀登山岳清單及次數!122"
+        ]
+      },
+      "benchmarks": [
+        "北市三角點No.95"
+      ],
+      "benchmark_sources": {
+        "北市三角點No.95": [
+          "B52的登山記錄!D101"
         ]
       }
     },
@@ -4870,7 +6277,9 @@
           "B52的登山記錄!101",
           "累積攀登山岳清單及次數!123"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v121",
@@ -4890,6 +6299,14 @@
         "2022-11-19": [
           "B52的登山記錄!102",
           "累積攀登山岳清單及次數!124"
+        ]
+      },
+      "benchmarks": [
+        "北市都計處134號"
+      ],
+      "benchmark_sources": {
+        "北市都計處134號": [
+          "B52的登山記錄!D102"
         ]
       }
     },
@@ -4912,6 +6329,14 @@
           "B52的登山記錄!102",
           "累積攀登山岳清單及次數!125"
         ]
+      },
+      "benchmarks": [
+        "都計處NO:206不鏽鋼基點"
+      ],
+      "benchmark_sources": {
+        "都計處NO:206不鏽鋼基點": [
+          "B52的登山記錄!D102"
+        ]
       }
     },
     {
@@ -4932,7 +6357,9 @@
         "2022-12-03": [
           "累積攀登山岳清單及次數!126"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v124",
@@ -4952,6 +6379,14 @@
         "2022-12-10": [
           "B52的登山記錄!104",
           "累積攀登山岳清單及次數!127"
+        ]
+      },
+      "benchmarks": [
+        "建設廳礦補2083號礦務補點"
+      ],
+      "benchmark_sources": {
+        "建設廳礦補2083號礦務補點": [
+          "B52的登山記錄!D104"
         ]
       }
     },
@@ -4977,6 +6412,18 @@
         ],
         "2026-11-28": [
           "B52的登山記錄!300"
+        ]
+      },
+      "benchmarks": [
+        "無基石",
+        "無基點"
+      ],
+      "benchmark_sources": {
+        "無基石": [
+          "B52的登山記錄!D109"
+        ],
+        "無基點": [
+          "B52的登山記錄!D300"
         ]
       }
     },
@@ -5005,6 +6452,14 @@
           "累積攀登山岳清單及次數!129"
         ]
       },
+      "benchmarks": [
+        "都計130"
+      ],
+      "benchmark_sources": {
+        "都計130": [
+          "B52的登山記錄!D110"
+        ]
+      },
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
@@ -5031,7 +6486,9 @@
           "B52的登山記錄!214",
           "累積攀登山岳清單及次數!130"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v128",
@@ -5052,7 +6509,9 @@
           "B52的登山記錄!113",
           "累積攀登山岳清單及次數!131"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v129",
@@ -5073,7 +6532,9 @@
           "B52的登山記錄!113",
           "累積攀登山岳清單及次數!132"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v130",
@@ -5093,6 +6554,14 @@
         "2023-02-18": [
           "B52的登山記錄!113",
           "累積攀登山岳清單及次數!133"
+        ]
+      },
+      "benchmarks": [
+        "台北縣測量點90169號基石"
+      ],
+      "benchmark_sources": {
+        "台北縣測量點90169號基石": [
+          "B52的登山記錄!D113"
         ]
       }
     },
@@ -5115,6 +6584,14 @@
           "B52的登山記錄!113",
           "累積攀登山岳清單及次數!134"
         ]
+      },
+      "benchmarks": [
+        "省政府地政處四等三角點基石"
+      ],
+      "benchmark_sources": {
+        "省政府地政處四等三角點基石": [
+          "B52的登山記錄!D113"
+        ]
       }
     },
     {
@@ -5135,7 +6612,9 @@
         "2023-03-11": [
           "累積攀登山岳清單及次數!135"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v133",
@@ -5156,6 +6635,14 @@
           "B52的登山記錄!116",
           "累積攀登山岳清單及次數!136",
           "苗栗(含)以北!H22"
+        ]
+      },
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D116"
         ]
       }
     },
@@ -5178,6 +6665,14 @@
           "B52的登山記錄!117",
           "累積攀登山岳清單及次數!137"
         ]
+      },
+      "benchmarks": [
+        "山字水泥柱"
+      ],
+      "benchmark_sources": {
+        "山字水泥柱": [
+          "B52的登山記錄!D117"
+        ]
       }
     },
     {
@@ -5198,6 +6693,14 @@
         "2023-03-15": [
           "B52的登山記錄!117",
           "累積攀登山岳清單及次數!138"
+        ]
+      },
+      "benchmarks": [
+        "山字森林三角點"
+      ],
+      "benchmark_sources": {
+        "山字森林三角點": [
+          "B52的登山記錄!D117"
         ]
       }
     },
@@ -5220,6 +6723,14 @@
           "B52的登山記錄!117",
           "累積攀登山岳清單及次數!139"
         ]
+      },
+      "benchmarks": [
+        "省政府圖根補點"
+      ],
+      "benchmark_sources": {
+        "省政府圖根補點": [
+          "B52的登山記錄!D117"
+        ]
       }
     },
     {
@@ -5240,6 +6751,14 @@
         "2023-04-02": [
           "B52的登山記錄!119",
           "累積攀登山岳清單及次數!140"
+        ]
+      },
+      "benchmarks": [
+        "總督府圖根點基石"
+      ],
+      "benchmark_sources": {
+        "總督府圖根點基石": [
+          "B52的登山記錄!D119"
         ]
       }
     },
@@ -5267,6 +6786,15 @@
           "B52的登山記錄!244",
           "累積攀登山岳清單及次數!141"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#1033(& 瑪鋉溪水源基石)"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1033(& 瑪鋉溪水源基石)": [
+          "B52的登山記錄!D120",
+          "B52的登山記錄!D244"
+        ]
       }
     },
     {
@@ -5292,6 +6820,15 @@
         "2025-10-04": [
           "B52的登山記錄!244",
           "累積攀登山岳清單及次數!142"
+        ]
+      },
+      "benchmarks": [
+        "保林基石編號18"
+      ],
+      "benchmark_sources": {
+        "保林基石編號18": [
+          "B52的登山記錄!D120",
+          "B52的登山記錄!D244"
         ]
       }
     },
@@ -5324,6 +6861,16 @@
           "B52的登山記錄!244",
           "累積攀登山岳清單及次數!143"
         ]
+      },
+      "benchmarks": [
+        "北市地測精幹點市201號基石"
+      ],
+      "benchmark_sources": {
+        "北市地測精幹點市201號基石": [
+          "B52的登山記錄!D120",
+          "B52的登山記錄!D128",
+          "B52的登山記錄!D244"
+        ]
       }
     },
     {
@@ -5354,6 +6901,15 @@
         "2025-04-03": [
           "B52的登山記錄!218",
           "累積攀登山岳清單及次數!144"
+        ]
+      },
+      "benchmarks": [
+        "圖根點基石"
+      ],
+      "benchmark_sources": {
+        "圖根點基石": [
+          "B52的登山記錄!D121",
+          "B52的登山記錄!D165"
         ]
       }
     },
@@ -5386,6 +6942,15 @@
           "B52的登山記錄!218",
           "累積攀登山岳清單及次數!145"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#1089"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1089": [
+          "B52的登山記錄!D121",
+          "B52的登山記錄!D165"
+        ]
       }
     },
     {
@@ -5407,6 +6972,14 @@
           "B52的登山記錄!121",
           "累積攀登山岳清單及次數!146"
         ]
+      },
+      "benchmarks": [
+        "土調圖根點"
+      ],
+      "benchmark_sources": {
+        "土調圖根點": [
+          "B52的登山記錄!D121"
+        ]
       }
     },
     {
@@ -5427,6 +7000,14 @@
         "2023-04-22": [
           "B52的登山記錄!122",
           "累積攀登山岳清單及次數!147"
+        ]
+      },
+      "benchmarks": [
+        "台陽礦63號基石"
+      ],
+      "benchmark_sources": {
+        "台陽礦63號基石": [
+          "B52的登山記錄!D122"
         ]
       }
     },
@@ -5453,6 +7034,14 @@
         "2023-03-18": [
           "B52的登山記錄!118"
         ]
+      },
+      "benchmarks": [
+        "台陽礦62號基石"
+      ],
+      "benchmark_sources": {
+        "台陽礦62號基石": [
+          "B52的登山記錄!D122"
+        ]
       }
     },
     {
@@ -5474,7 +7063,9 @@
           "B52的登山記錄!122",
           "累積攀登山岳清單及次數!149"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v147",
@@ -5495,7 +7086,9 @@
           "B52的登山記錄!123",
           "累積攀登山岳清單及次數!150"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v148",
@@ -5516,7 +7109,9 @@
           "B52的登山記錄!123",
           "累積攀登山岳清單及次數!151"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v149",
@@ -5537,6 +7132,14 @@
           "B52的登山記錄!123",
           "累積攀登山岳清單及次數!152",
           "苗栗(含)以北!H23"
+        ]
+      },
+      "benchmarks": [
+        "二等三角點#1056"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1056": [
+          "B52的登山記錄!D123"
         ]
       }
     },
@@ -5559,6 +7162,14 @@
           "B52的登山記錄!126",
           "累積攀登山岳清單及次數!153"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#4187"
+      ],
+      "benchmark_sources": {
+        "三等三角點#4187": [
+          "B52的登山記錄!D126"
+        ]
       }
     },
     {
@@ -5579,6 +7190,14 @@
         "2023-06-10": [
           "B52的登山記錄!128",
           "累積攀登山岳清單及次數!154"
+        ]
+      },
+      "benchmarks": [
+        "北市都計235號基石"
+      ],
+      "benchmark_sources": {
+        "北市都計235號基石": [
+          "B52的登山記錄!D128"
         ]
       }
     },
@@ -5601,6 +7220,14 @@
           "B52的登山記錄!131",
           "累積攀登山岳清單及次數!155"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#6581"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6581": [
+          "B52的登山記錄!D131"
+        ]
       }
     },
     {
@@ -5622,7 +7249,9 @@
           "B52的登山記錄!131",
           "累積攀登山岳清單及次數!156"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v154",
@@ -5648,7 +7277,9 @@
           "B52的登山記錄!149",
           "累積攀登山岳清單及次數!157"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v155",
@@ -5683,6 +7314,16 @@
         "2026-06-20": [
           "B52的登山記錄!281",
           "累積攀登山岳清單及次數!158"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#1110"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1110": [
+          "B52的登山記錄!D138",
+          "B52的登山記錄!D159",
+          "B52的登山記錄!D252"
         ]
       }
     },
@@ -5720,6 +7361,15 @@
           "B52的登山記錄!281",
           "累積攀登山岳清單及次數!159"
         ]
+      },
+      "benchmarks": [
+        "北市精幹點市249基石"
+      ],
+      "benchmark_sources": {
+        "北市精幹點市249基石": [
+          "B52的登山記錄!D138",
+          "B52的登山記錄!D159"
+        ]
       }
     },
     {
@@ -5748,6 +7398,18 @@
           "累積攀登山岳清單及次數!160",
           "苗栗(含)以北!H3"
         ]
+      },
+      "benchmarks": [
+        "(於助航站管制區內, 標高1092)",
+        "聯勤測量隊內補006基石"
+      ],
+      "benchmark_sources": {
+        "(於助航站管制區內, 標高1092)": [
+          "B52的登山記錄!D141"
+        ],
+        "聯勤測量隊內補006基石": [
+          "B52的登山記錄!D191"
+        ]
       }
     },
     {
@@ -5768,6 +7430,14 @@
         "2023-09-30": [
           "B52的登山記錄!143",
           "累積攀登山岳清單及次數!161"
+        ]
+      },
+      "benchmarks": [
+        "北市精幹市246"
+      ],
+      "benchmark_sources": {
+        "北市精幹市246": [
+          "B52的登山記錄!D143"
         ]
       }
     },
@@ -5790,6 +7460,14 @@
           "B52的登山記錄!143",
           "累積攀登山岳清單及次數!162"
         ]
+      },
+      "benchmarks": [
+        "北市地測點 市488"
+      ],
+      "benchmark_sources": {
+        "北市地測點 市488": [
+          "B52的登山記錄!D143"
+        ]
       }
     },
     {
@@ -5810,6 +7488,14 @@
         "2023-09-30": [
           "B52的登山記錄!143",
           "累積攀登山岳清單及次數!163"
+        ]
+      },
+      "benchmarks": [
+        "北市精幹254"
+      ],
+      "benchmark_sources": {
+        "北市精幹254": [
+          "B52的登山記錄!D143"
         ]
       }
     },
@@ -5832,6 +7518,14 @@
           "B52的登山記錄!143",
           "累積攀登山岳清單及次數!164"
         ]
+      },
+      "benchmarks": [
+        "北市精幹255"
+      ],
+      "benchmark_sources": {
+        "北市精幹255": [
+          "B52的登山記錄!D143"
+        ]
       }
     },
     {
@@ -5852,6 +7546,14 @@
         "2023-10-21": [
           "B52的登山記錄!146",
           "累積攀登山岳清單及次數!165"
+        ]
+      },
+      "benchmarks": [
+        "(九三)三等三角點"
+      ],
+      "benchmark_sources": {
+        "(九三)三等三角點": [
+          "B52的登山記錄!D146"
         ]
       }
     },
@@ -5877,6 +7579,14 @@
         ],
         "2026-05-23": [
           "累積攀登山岳清單及次數!166"
+        ]
+      },
+      "benchmarks": [
+        "鑛務課第七十七號"
+      ],
+      "benchmark_sources": {
+        "鑛務課第七十七號": [
+          "B52的登山記錄!D147"
         ]
       }
     },
@@ -5904,6 +7614,14 @@
           "B52的登山記錄!277",
           "累積攀登山岳清單及次數!167"
         ]
+      },
+      "benchmarks": [
+        "台北縣政府三角點 253004號"
+      ],
+      "benchmark_sources": {
+        "台北縣政府三角點 253004號": [
+          "B52的登山記錄!D147"
+        ]
       }
     },
     {
@@ -5929,6 +7647,18 @@
         "2026-12-05": [
           "B52的登山記錄!301",
           "累積攀登山岳清單及次數!168"
+        ]
+      },
+      "benchmarks": [
+        "臺灣省精密導線點",
+        "無基點"
+      ],
+      "benchmark_sources": {
+        "臺灣省精密導線點": [
+          "B52的登山記錄!D147"
+        ],
+        "無基點": [
+          "B52的登山記錄!D301"
         ]
       }
     },
@@ -5956,6 +7686,14 @@
           "B52的登山記錄!301",
           "累積攀登山岳清單及次數!169"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#765"
+      ],
+      "benchmark_sources": {
+        "三等三角點#765": [
+          "B52的登山記錄!D301"
+        ]
       }
     },
     {
@@ -5976,6 +7714,14 @@
         "2023-11-11": [
           "B52的登山記錄!148",
           "累積攀登山岳清單及次數!170"
+        ]
+      },
+      "benchmarks": [
+        "土地調查局圖根點"
+      ],
+      "benchmark_sources": {
+        "土地調查局圖根點": [
+          "B52的登山記錄!D148"
         ]
       }
     },
@@ -5998,6 +7744,14 @@
           "B52的登山記錄!148",
           "累積攀登山岳清單及次數!171"
         ]
+      },
+      "benchmarks": [
+        "土地調查局圖根點"
+      ],
+      "benchmark_sources": {
+        "土地調查局圖根點": [
+          "B52的登山記錄!D148"
+        ]
       }
     },
     {
@@ -6018,6 +7772,14 @@
         "2023-12-16": [
           "B52的登山記錄!152",
           "累積攀登山岳清單及次數!172"
+        ]
+      },
+      "benchmarks": [
+        "土地調查局圖根點"
+      ],
+      "benchmark_sources": {
+        "土地調查局圖根點": [
+          "B52的登山記錄!D152"
         ]
       }
     },
@@ -6040,6 +7802,14 @@
           "B52的登山記錄!152",
           "累積攀登山岳清單及次數!173"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#101"
+      ],
+      "benchmark_sources": {
+        "三等三角點#101": [
+          "B52的登山記錄!D152"
+        ]
       }
     },
     {
@@ -6060,6 +7830,14 @@
         "2023-12-16": [
           "B52的登山記錄!152",
           "累積攀登山岳清單及次數!174"
+        ]
+      },
+      "benchmarks": [
+        "土地調查局圖根點"
+      ],
+      "benchmark_sources": {
+        "土地調查局圖根點": [
+          "B52的登山記錄!D152"
         ]
       }
     },
@@ -6082,7 +7860,9 @@
           "B52的登山記錄!153",
           "累積攀登山岳清單及次數!175"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v173",
@@ -6102,6 +7882,14 @@
         "2023-12-23": [
           "B52的登山記錄!153",
           "累積攀登山岳清單及次數!176"
+        ]
+      },
+      "benchmarks": [
+        "台灣省政府圖根補點"
+      ],
+      "benchmark_sources": {
+        "台灣省政府圖根補點": [
+          "B52的登山記錄!D153"
         ]
       }
     },
@@ -6125,6 +7913,14 @@
           "B52的登山記錄!159",
           "累積攀登山岳清單及次數!177"
         ]
+      },
+      "benchmarks": [
+        "淡水山岳協會基石NO.1"
+      ],
+      "benchmark_sources": {
+        "淡水山岳協會基石NO.1": [
+          "B52的登山記錄!D159"
+        ]
       }
     },
     {
@@ -6145,6 +7941,14 @@
         "2024-02-12": [
           "B52的登山記錄!159",
           "累積攀登山岳清單及次數!178"
+        ]
+      },
+      "benchmarks": [
+        "北市精幹點市248基石"
+      ],
+      "benchmark_sources": {
+        "北市精幹點市248基石": [
+          "B52的登山記錄!D159"
         ]
       }
     },
@@ -6167,6 +7971,14 @@
           "B52的登山記錄!161",
           "累積攀登山岳清單及次數!179"
         ]
+      },
+      "benchmarks": [
+        "山字森林三角點"
+      ],
+      "benchmark_sources": {
+        "山字森林三角點": [
+          "B52的登山記錄!D161"
+        ]
       }
     },
     {
@@ -6187,6 +7999,14 @@
         "2024-03-09": [
           "B52的登山記錄!163",
           "累積攀登山岳清單及次數!180"
+        ]
+      },
+      "benchmarks": [
+        "總督府圖根補點"
+      ],
+      "benchmark_sources": {
+        "總督府圖根補點": [
+          "B52的登山記錄!D163"
         ]
       }
     },
@@ -6209,6 +8029,14 @@
           "B52的登山記錄!163",
           "累積攀登山岳清單及次數!181"
         ]
+      },
+      "benchmarks": [
+        "野牛圖根點"
+      ],
+      "benchmark_sources": {
+        "野牛圖根點": [
+          "B52的登山記錄!D163"
+        ]
       }
     },
     {
@@ -6229,6 +8057,14 @@
         "2024-03-09": [
           "B52的登山記錄!163",
           "累積攀登山岳清單及次數!182"
+        ]
+      },
+      "benchmarks": [
+        "總督府圖根補點"
+      ],
+      "benchmark_sources": {
+        "總督府圖根補點": [
+          "B52的登山記錄!D163"
         ]
       }
     },
@@ -6252,6 +8088,14 @@
           "台中(含)以南!H5",
           "累積攀登山岳清單及次數!183"
         ]
+      },
+      "benchmarks": [
+        "一等內埔三角點003號"
+      ],
+      "benchmark_sources": {
+        "一等內埔三角點003號": [
+          "B52的登山記錄!D172"
+        ]
       }
     },
     {
@@ -6274,6 +8118,14 @@
           "累積攀登山岳清單及次數!184",
           "苗栗(含)以北!H6"
         ]
+      },
+      "benchmarks": [
+        "二等三角點#1168"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1168": [
+          "B52的登山記錄!D176"
+        ]
       }
     },
     {
@@ -6295,6 +8147,14 @@
           "B52的登山記錄!178",
           "累積攀登山岳清單及次數!185"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#1021"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1021": [
+          "B52的登山記錄!D178"
+        ]
       }
     },
     {
@@ -6315,6 +8175,14 @@
         "2024-07-27": [
           "B52的登山記錄!181",
           "累積攀登山岳清單及次數!186"
+        ]
+      },
+      "benchmarks": [
+        "礦務課 基點 No.390"
+      ],
+      "benchmark_sources": {
+        "礦務課 基點 No.390": [
+          "B52的登山記錄!D181"
         ]
       }
     },
@@ -6342,6 +8210,14 @@
           "B52的登山記錄!289",
           "累積攀登山岳清單及次數!187"
         ]
+      },
+      "benchmarks": [
+        "土地調查局圖根點"
+      ],
+      "benchmark_sources": {
+        "土地調查局圖根點": [
+          "B52的登山記錄!D181"
+        ]
       }
     },
     {
@@ -6362,6 +8238,14 @@
         "2024-08-03": [
           "B52的登山記錄!182",
           "累積攀登山岳清單及次數!188"
+        ]
+      },
+      "benchmarks": [
+        "土地調查局圖根點"
+      ],
+      "benchmark_sources": {
+        "土地調查局圖根點": [
+          "B52的登山記錄!D182"
         ]
       }
     },
@@ -6384,6 +8268,14 @@
           "B52的登山記錄!182",
           "累積攀登山岳清單及次數!189"
         ]
+      },
+      "benchmarks": [
+        "礦務課 基點 No.861"
+      ],
+      "benchmark_sources": {
+        "礦務課 基點 No.861": [
+          "B52的登山記錄!D182"
+        ]
       }
     },
     {
@@ -6404,6 +8296,14 @@
         "2024-08-24": [
           "B52的登山記錄!185",
           "累積攀登山岳清單及次數!190"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#6270"
+      ],
+      "benchmark_sources": {
+        "三等三角點#6270": [
+          "B52的登山記錄!D185"
         ]
       }
     },
@@ -6426,6 +8326,14 @@
           "B52的登山記錄!190",
           "累積攀登山岳清單及次數!191"
         ]
+      },
+      "benchmarks": [
+        "聯勤測量隊壹等三角點內補028基石"
+      ],
+      "benchmark_sources": {
+        "聯勤測量隊壹等三角點內補028基石": [
+          "B52的登山記錄!D190"
+        ]
       }
     },
     {
@@ -6446,6 +8354,14 @@
         "2024-10-05": [
           "B52的登山記錄!191",
           "累積攀登山岳清單及次數!192"
+        ]
+      },
+      "benchmarks": [
+        "民航局基石"
+      ],
+      "benchmark_sources": {
+        "民航局基石": [
+          "B52的登山記錄!D191"
         ]
       }
     },
@@ -6478,7 +8394,9 @@
           "B52的登山記錄!278",
           "累積攀登山岳清單及次數!193"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v191",
@@ -6504,6 +8422,15 @@
           "B52的登山記錄!238",
           "累積攀登山岳清單及次數!194"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#100"
+      ],
+      "benchmark_sources": {
+        "三等三角點#100": [
+          "B52的登山記錄!D195",
+          "B52的登山記錄!D238"
+        ]
       }
     },
     {
@@ -6525,6 +8452,14 @@
           "B52的登山記錄!197",
           "累積攀登山岳清單及次數!195"
         ]
+      },
+      "benchmarks": [
+        "土地調查局圖根點"
+      ],
+      "benchmark_sources": {
+        "土地調查局圖根點": [
+          "B52的登山記錄!D197"
+        ]
       }
     },
     {
@@ -6544,6 +8479,14 @@
       "date_sources": {
         "2024-11-09": [
           "累積攀登山岳清單及次數!196"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#149"
+      ],
+      "benchmark_sources": {
+        "三等三角點#149": [
+          "B52的登山記錄!D197"
         ]
       }
     },
@@ -6567,6 +8510,14 @@
           "累積攀登山岳清單及次數!197",
           "苗栗(含)以北!H36"
         ]
+      },
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D250"
+        ]
       }
     },
     {
@@ -6589,6 +8540,14 @@
           "台中(含)以南!H4",
           "累積攀登山岳清單及次數!198"
         ]
+      },
+      "benchmarks": [
+        "二等三角點#1124"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1124": [
+          "B52的登山記錄!D202"
+        ]
       }
     },
     {
@@ -6609,6 +8568,14 @@
         "2025-01-12": [
           "B52的登山記錄!209",
           "累積攀登山岳清單及次數!199"
+        ]
+      },
+      "benchmarks": [
+        "省府地政處測量局四等控制點GA38"
+      ],
+      "benchmark_sources": {
+        "省府地政處測量局四等控制點GA38": [
+          "B52的登山記錄!D209"
         ]
       }
     },
@@ -6631,6 +8598,14 @@
           "B52的登山記錄!209",
           "累積攀登山岳清單及次數!200"
         ]
+      },
+      "benchmarks": [
+        "住都局 No. 48"
+      ],
+      "benchmark_sources": {
+        "住都局 No. 48": [
+          "B52的登山記錄!D209"
+        ]
       }
     },
     {
@@ -6651,6 +8626,14 @@
         "2025-01-12": [
           "B52的登山記錄!209",
           "累積攀登山岳清單及次數!201"
+        ]
+      },
+      "benchmarks": [
+        "二等三角點#1054"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1054": [
+          "B52的登山記錄!D209"
         ]
       }
     },
@@ -6673,6 +8656,14 @@
           "B52的登山記錄!209",
           "累積攀登山岳清單及次數!202"
         ]
+      },
+      "benchmarks": [
+        "台灣省政府圖根補點"
+      ],
+      "benchmark_sources": {
+        "台灣省政府圖根補點": [
+          "B52的登山記錄!D209"
+        ]
       }
     },
     {
@@ -6693,6 +8684,14 @@
         "2025-01-12": [
           "B52的登山記錄!209",
           "累積攀登山岳清單及次數!203"
+        ]
+      },
+      "benchmarks": [
+        "台灣省政府圖根補點"
+      ],
+      "benchmark_sources": {
+        "台灣省政府圖根補點": [
+          "B52的登山記錄!D209"
         ]
       }
     },
@@ -6715,6 +8714,14 @@
           "B52的登山記錄!209",
           "累積攀登山岳清單及次數!204"
         ]
+      },
+      "benchmarks": [
+        "省府地政處四等控制點"
+      ],
+      "benchmark_sources": {
+        "省府地政處四等控制點": [
+          "B52的登山記錄!D209"
+        ]
       }
     },
     {
@@ -6735,7 +8742,9 @@
         "2025-01-12": [
           "累積攀登山岳清單及次數!205"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v203",
@@ -6755,7 +8764,9 @@
         "2025-01-12": [
           "累積攀登山岳清單及次數!206"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v204",
@@ -6775,6 +8786,14 @@
         "2025-01-18": [
           "B52的登山記錄!210",
           "累積攀登山岳清單及次數!207"
+        ]
+      },
+      "benchmarks": [
+        "專賣局造林地 第25號樁"
+      ],
+      "benchmark_sources": {
+        "專賣局造林地 第25號樁": [
+          "B52的登山記錄!D210"
         ]
       }
     },
@@ -6798,6 +8817,14 @@
           "東部及外島!H4",
           "累積攀登山岳清單及次數!208"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#839"
+      ],
+      "benchmark_sources": {
+        "三等三角點#839": [
+          "B52的登山記錄!D210"
+        ]
       }
     },
     {
@@ -6818,6 +8845,14 @@
         "2025-01-30": [
           "B52的登山記錄!212",
           "累積攀登山岳清單及次數!209"
+        ]
+      },
+      "benchmarks": [
+        "北市精幹點市290基石"
+      ],
+      "benchmark_sources": {
+        "北市精幹點市290基石": [
+          "B52的登山記錄!D212"
         ]
       }
     },
@@ -6840,6 +8875,14 @@
           "B52的登山記錄!212",
           "累積攀登山岳清單及次數!210"
         ]
+      },
+      "benchmarks": [
+        "北市014號三角點"
+      ],
+      "benchmark_sources": {
+        "北市014號三角點": [
+          "B52的登山記錄!D212"
+        ]
       }
     },
     {
@@ -6861,6 +8904,14 @@
           "B52的登山記錄!212",
           "累積攀登山岳清單及次數!211"
         ]
+      },
+      "benchmarks": [
+        "北市精幹點市292基石"
+      ],
+      "benchmark_sources": {
+        "北市精幹點市292基石": [
+          "B52的登山記錄!D212"
+        ]
       }
     },
     {
@@ -6880,6 +8931,14 @@
       "date_sources": {
         "2025-01-30": [
           "累積攀登山岳清單及次數!212"
+        ]
+      },
+      "benchmarks": [
+        "北市精幹點市293基石"
+      ],
+      "benchmark_sources": {
+        "北市精幹點市293基石": [
+          "B52的登山記錄!D212"
         ]
       }
     },
@@ -6902,6 +8961,14 @@
           "B52的登山記錄!212",
           "累積攀登山岳清單及次數!213"
         ]
+      },
+      "benchmarks": [
+        "聯勤測量隊三等8201號"
+      ],
+      "benchmark_sources": {
+        "聯勤測量隊三等8201號": [
+          "B52的登山記錄!D212"
+        ]
       }
     },
     {
@@ -6922,6 +8989,14 @@
         "2025-01-30": [
           "B52的登山記錄!212",
           "累積攀登山岳清單及次數!214"
+        ]
+      },
+      "benchmarks": [
+        "北市鋼標基點481號"
+      ],
+      "benchmark_sources": {
+        "北市鋼標基點481號": [
+          "B52的登山記錄!D212"
         ]
       }
     },
@@ -6944,6 +9019,14 @@
           "B52的登山記錄!212",
           "累積攀登山岳清單及次數!215"
         ]
+      },
+      "benchmarks": [
+        "北市三角點30號"
+      ],
+      "benchmark_sources": {
+        "北市三角點30號": [
+          "B52的登山記錄!D212"
+        ]
       }
     },
     {
@@ -6964,6 +9047,14 @@
         "2025-01-30": [
           "B52的登山記錄!212",
           "累積攀登山岳清單及次數!216"
+        ]
+      },
+      "benchmarks": [
+        "北市三角點31號"
+      ],
+      "benchmark_sources": {
+        "北市三角點31號": [
+          "B52的登山記錄!D212"
         ]
       }
     },
@@ -6986,6 +9077,14 @@
           "B52的登山記錄!212",
           "累積攀登山岳清單及次數!217"
         ]
+      },
+      "benchmarks": [
+        "北市三角點32號"
+      ],
+      "benchmark_sources": {
+        "北市三角點32號": [
+          "B52的登山記錄!D212"
+        ]
       }
     },
     {
@@ -7006,6 +9105,14 @@
         "2025-01-30": [
           "B52的登山記錄!212",
           "累積攀登山岳清單及次數!218"
+        ]
+      },
+      "benchmarks": [
+        "北市三角點13號"
+      ],
+      "benchmark_sources": {
+        "北市三角點13號": [
+          "B52的登山記錄!D212"
         ]
       }
     },
@@ -7029,6 +9136,14 @@
           "台中(含)以南!H7",
           "累積攀登山岳清單及次數!219"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#108"
+      ],
+      "benchmark_sources": {
+        "三等三角點#108": [
+          "B52的登山記錄!D213"
+        ]
       }
     },
     {
@@ -7050,6 +9165,14 @@
           "B52的登山記錄!214",
           "累積攀登山岳清單及次數!220"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#1081"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1081": [
+          "B52的登山記錄!D214"
+        ]
       }
     },
     {
@@ -7070,7 +9193,9 @@
         "2024-08-17": [
           "B52的登山記錄!184"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v219",
@@ -7090,7 +9215,9 @@
         "2022-07-16": [
           "B52的登山記錄!88"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v220",
@@ -7112,7 +9239,9 @@
           "古道與縱走!24",
           "古道記錄!47"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v221",
@@ -7132,7 +9261,9 @@
         "2022-11-05": [
           "B52的登山記錄!100"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v222",
@@ -7152,7 +9283,9 @@
         "2023-02-04": [
           "B52的登山記錄!111"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v223",
@@ -7172,7 +9305,9 @@
         "2023-02-25": [
           "人工確認行程"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v224",
@@ -7192,7 +9327,9 @@
         "2023-03-04": [
           "人工確認行程"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v225",
@@ -7211,6 +9348,14 @@
       "date_sources": {
         "2023-03-18": [
           "人工確認行程"
+        ]
+      },
+      "benchmarks": [
+        "昭和四年(1939年)內務局2號"
+      ],
+      "benchmark_sources": {
+        "昭和四年(1939年)內務局2號": [
+          "B52的登山記錄!D118"
         ]
       }
     },
@@ -7232,7 +9377,9 @@
         "2023-05-13": [
           "B52的登山記錄!125"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v227",
@@ -7252,7 +9399,9 @@
         "2023-06-03": [
           "B52的登山記錄!127"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v228",
@@ -7272,7 +9421,9 @@
         "2023-06-03": [
           "B52的登山記錄!127"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v229",
@@ -7292,7 +9443,9 @@
         "2023-06-03": [
           "B52的登山記錄!127"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v230",
@@ -7312,7 +9465,9 @@
         "2023-06-23": [
           "B52的登山記錄!130"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v231",
@@ -7332,7 +9487,9 @@
         "2023-07-08": [
           "B52的登山記錄!132"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v232",
@@ -7352,7 +9509,9 @@
         "2023-07-29": [
           "B52的登山記錄!135"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v233",
@@ -7372,7 +9531,9 @@
         "2023-07-29": [
           "B52的登山記錄!135"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v234",
@@ -7392,7 +9553,9 @@
         "2023-09-09": [
           "B52的登山記錄!140"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v235",
@@ -7412,7 +9575,9 @@
         "2023-09-09": [
           "B52的登山記錄!140"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v236",
@@ -7432,7 +9597,9 @@
         "2023-09-09": [
           "B52的登山記錄!140"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v237",
@@ -7452,7 +9619,9 @@
         "2023-10-10": [
           "B52的登山記錄!144"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v238",
@@ -7472,7 +9641,9 @@
         "2023-10-14": [
           "B52的登山記錄!145"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v239",
@@ -7493,7 +9664,9 @@
           "B52的登山記錄!146",
           "古道記錄!56"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v240",
@@ -7513,7 +9686,9 @@
         "2023-11-25": [
           "B52的登山記錄!150"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v241",
@@ -7533,7 +9708,9 @@
         "2023-12-09": [
           "B52的登山記錄!151"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v242",
@@ -7553,7 +9730,9 @@
         "2024-02-17": [
           "B52的登山記錄!160"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v243",
@@ -7573,7 +9752,9 @@
         "2024-03-03": [
           "B52的登山記錄!162"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v244",
@@ -7593,7 +9774,9 @@
         "2024-03-16": [
           "B52的登山記錄!164"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v245",
@@ -7613,7 +9796,9 @@
         "2024-03-16": [
           "人工確認行程"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v246",
@@ -7633,7 +9818,9 @@
         "2024-04-05": [
           "B52的登山記錄!167"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v247",
@@ -7653,7 +9840,9 @@
         "2024-04-05": [
           "B52的登山記錄!167"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v248",
@@ -7673,7 +9862,9 @@
         "2024-04-13": [
           "B52的登山記錄!168"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v249",
@@ -7693,7 +9884,9 @@
         "2024-04-20": [
           "B52的登山記錄!169"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v250",
@@ -7713,7 +9906,9 @@
         "2024-05-04": [
           "B52的登山記錄!170"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v251",
@@ -7733,7 +9928,9 @@
         "2024-05-04": [
           "B52的登山記錄!170"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v252",
@@ -7757,7 +9954,9 @@
         "2026-07-04": [
           "B52的登山記錄!282"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v253",
@@ -7777,7 +9976,9 @@
         "2024-05-11": [
           "B52的登山記錄!171"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v254",
@@ -7797,7 +9998,9 @@
         "2024-06-29": [
           "B52的登山記錄!177"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v255",
@@ -7817,7 +10020,9 @@
         "2024-07-13": [
           "B52的登山記錄!179"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v256",
@@ -7837,7 +10042,9 @@
         "2024-07-20": [
           "B52的登山記錄!180"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v257",
@@ -7857,7 +10064,9 @@
         "2024-07-20": [
           "B52的登山記錄!180"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v258",
@@ -7878,7 +10087,9 @@
           "B52的登山記錄!186",
           "古道記錄!61"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v259",
@@ -7898,7 +10109,9 @@
         "2024-11-23": [
           "B52的登山記錄!199"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v260",
@@ -7918,7 +10131,9 @@
         "2024-11-23": [
           "B52的登山記錄!199"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v261",
@@ -7938,7 +10153,9 @@
         "2024-12-07": [
           "B52的登山記錄!201"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v262",
@@ -7958,7 +10175,9 @@
         "2024-12-07": [
           "B52的登山記錄!201"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v263",
@@ -7982,7 +10201,9 @@
         "2024-12-27": [
           "B52的登山記錄!203"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v264",
@@ -8002,7 +10223,9 @@
         "2024-12-29": [
           "B52的登山記錄!204"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v265",
@@ -8022,7 +10245,9 @@
         "2024-12-29": [
           "B52的登山記錄!204"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v266",
@@ -8042,7 +10267,9 @@
         "2025-01-04": [
           "B52的登山記錄!208"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v267",
@@ -8062,7 +10289,9 @@
         "2025-01-25": [
           "B52的登山記錄!211"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v268",
@@ -8082,7 +10311,9 @@
         "2025-01-25": [
           "B52的登山記錄!211"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v269",
@@ -8103,7 +10334,9 @@
           "B52的登山記錄!60",
           "古道記錄!10"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v270",
@@ -8123,6 +10356,18 @@
         "2025-03-22": [
           "B52的登山記錄!217",
           "累積攀登山岳清單及次數!221"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#675",
+        "二等三角點#1041"
+      ],
+      "benchmark_sources": {
+        "三等三角點#675": [
+          "B52的登山記錄!D217"
+        ],
+        "二等三角點#1041": [
+          "B52的登山記錄!D217"
         ]
       }
     },
@@ -8144,7 +10389,9 @@
         "2025-03-15": [
           "B52的登山記錄!216"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v272",
@@ -8164,7 +10411,9 @@
         "2025-03-15": [
           "B52的登山記錄!216"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v273",
@@ -8185,7 +10434,9 @@
           "B52的登山記錄!218",
           "累積攀登山岳清單及次數!222"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v274",
@@ -8211,6 +10462,14 @@
           "B52的登山記錄!251",
           "累積攀登山岳清單及次數!223"
         ]
+      },
+      "benchmarks": [
+        "無基石"
+      ],
+      "benchmark_sources": {
+        "無基石": [
+          "B52的登山記錄!D251"
+        ]
       }
     },
     {
@@ -8232,7 +10491,9 @@
           "B52的登山記錄!219",
           "累積攀登山岳清單及次數!224"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v276",
@@ -8253,7 +10514,9 @@
           "B52的登山記錄!219",
           "累積攀登山岳清單及次數!225"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v277",
@@ -8274,7 +10537,9 @@
           "B52的登山記錄!219",
           "累積攀登山岳清單及次數!226"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v278",
@@ -8295,7 +10560,9 @@
           "B52的登山記錄!219",
           "累積攀登山岳清單及次數!227"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v279",
@@ -8315,7 +10582,9 @@
         "2025-04-13": [
           "累積攀登山岳清單及次數!228"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v280",
@@ -8340,7 +10609,9 @@
         "2025-06-14": [
           "B52的登山記錄!228"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v281",
@@ -8361,7 +10632,9 @@
           "B52的登山記錄!220",
           "累積攀登山岳清單及次數!230"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v282",
@@ -8382,7 +10655,9 @@
           "B52的登山記錄!220",
           "累積攀登山岳清單及次數!231"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v283",
@@ -8402,6 +10677,14 @@
         "2025-04-27": [
           "B52的登山記錄!222",
           "累積攀登山岳清單及次數!232"
+        ]
+      },
+      "benchmarks": [
+        "觀光局阿管處WN008精導 點"
+      ],
+      "benchmark_sources": {
+        "觀光局阿管處WN008精導 點": [
+          "B52的登山記錄!D222"
         ]
       },
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
@@ -8426,6 +10709,14 @@
           "台中(含)以南!H21",
           "累積攀登山岳清單及次數!233"
         ]
+      },
+      "benchmarks": [
+        "三等三角點 #228"
+      ],
+      "benchmark_sources": {
+        "三等三角點 #228": [
+          "B52的登山記錄!D222"
+        ]
       }
     },
     {
@@ -8446,6 +10737,14 @@
         "2025-04-27": [
           "B52的登山記錄!222",
           "累積攀登山岳清單及次數!234"
+        ]
+      },
+      "benchmarks": [
+        "圖根點"
+      ],
+      "benchmark_sources": {
+        "圖根點": [
+          "B52的登山記錄!D222"
         ]
       }
     },
@@ -8468,7 +10767,9 @@
           "B52的登山記錄!222",
           "累積攀登山岳清單及次數!235"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v287",
@@ -8490,6 +10791,14 @@
           "台中(含)以南!H20",
           "累積攀登山岳清單及次數!236"
         ]
+      },
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D222"
+        ]
       }
     },
     {
@@ -8510,7 +10819,9 @@
         "2025-05-03": [
           "累積攀登山岳清單及次數!237"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v289",
@@ -8530,6 +10841,14 @@
         "2025-05-03": [
           "B52的登山記錄!223",
           "累積攀登山岳清單及次數!238"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點 #6368"
+      ],
+      "benchmark_sources": {
+        "三等三角點 #6368": [
+          "B52的登山記錄!D223"
         ]
       },
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
@@ -8553,6 +10872,14 @@
           "B52的登山記錄!225",
           "累積攀登山岳清單及次數!239"
         ]
+      },
+      "benchmarks": [
+        "三等三角點 #4185"
+      ],
+      "benchmark_sources": {
+        "三等三角點 #4185": [
+          "B52的登山記錄!D225"
+        ]
       }
     },
     {
@@ -8573,6 +10900,14 @@
         "2025-05-17": [
           "B52的登山記錄!225",
           "累積攀登山岳清單及次數!240"
+        ]
+      },
+      "benchmarks": [
+        "圖根點"
+      ],
+      "benchmark_sources": {
+        "圖根點": [
+          "B52的登山記錄!D225"
         ]
       }
     },
@@ -8595,7 +10930,9 @@
           "B52的登山記錄!226",
           "累積攀登山岳清單及次數!241"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v293",
@@ -8616,7 +10953,9 @@
           "B52的登山記錄!226",
           "累積攀登山岳清單及次數!242"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v294",
@@ -8637,7 +10976,9 @@
           "B52的登山記錄!226",
           "累積攀登山岳清單及次數!243"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v295",
@@ -8658,7 +10999,9 @@
           "B52的登山記錄!226",
           "累積攀登山岳清單及次數!244"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v296",
@@ -8679,7 +11022,9 @@
           "B52的登山記錄!226",
           "累積攀登山岳清單及次數!245"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v297",
@@ -8700,6 +11045,14 @@
           "B52的登山記錄!233",
           "台中(含)以南!H6",
           "累積攀登山岳清單及次數!246"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#5012"
+      ],
+      "benchmark_sources": {
+        "三等三角點#5012": [
+          "B52的登山記錄!D233"
         ]
       }
     },
@@ -8722,6 +11075,14 @@
           "B52的登山記錄!238",
           "累積攀登山岳清單及次數!247"
         ]
+      },
+      "benchmarks": [
+        "圖根點"
+      ],
+      "benchmark_sources": {
+        "圖根點": [
+          "B52的登山記錄!D238"
+        ]
       }
     },
     {
@@ -8742,6 +11103,14 @@
         "2025-09-13": [
           "B52的登山記錄!240",
           "累積攀登山岳清單及次數!250"
+        ]
+      },
+      "benchmarks": [
+        "無基石"
+      ],
+      "benchmark_sources": {
+        "無基石": [
+          "B52的登山記錄!D240"
         ]
       }
     },
@@ -8764,6 +11133,14 @@
           "B52的登山記錄!243",
           "累積攀登山岳清單及次數!248"
         ]
+      },
+      "benchmarks": [
+        "無基石"
+      ],
+      "benchmark_sources": {
+        "無基石": [
+          "B52的登山記錄!D243"
+        ]
       }
     },
     {
@@ -8784,6 +11161,14 @@
         "2025-10-18": [
           "B52的登山記錄!246",
           "累積攀登山岳清單及次數!249"
+        ]
+      },
+      "benchmarks": [
+        "圖根點"
+      ],
+      "benchmark_sources": {
+        "圖根點": [
+          "B52的登山記錄!D246"
         ]
       }
     },
@@ -8806,6 +11191,14 @@
           "B52的登山記錄!241",
           "累積攀登山岳清單及次數!252"
         ]
+      },
+      "benchmarks": [
+        "無基石"
+      ],
+      "benchmark_sources": {
+        "無基石": [
+          "B52的登山記錄!D241"
+        ]
       }
     },
     {
@@ -8827,6 +11220,14 @@
           "B52的登山記錄!240",
           "累積攀登山岳清單及次數!251"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#4165"
+      ],
+      "benchmark_sources": {
+        "三等三角點#4165": [
+          "B52的登山記錄!D240"
+        ]
       }
     },
     {
@@ -8847,6 +11248,14 @@
         "2025-11-01": [
           "B52的登山記錄!247",
           "累積攀登山岳清單及次數!253"
+        ]
+      },
+      "benchmarks": [
+        "頭前溪水源保護區界19號"
+      ],
+      "benchmark_sources": {
+        "頭前溪水源保護區界19號": [
+          "B52的登山記錄!D247"
         ]
       }
     },
@@ -8870,6 +11279,14 @@
           "累積攀登山岳清單及次數!197",
           "苗栗(含)以北!H36"
         ]
+      },
+      "benchmarks": [
+        "一等三角點"
+      ],
+      "benchmark_sources": {
+        "一等三角點": [
+          "B52的登山記錄!D250"
+        ]
       }
     },
     {
@@ -8891,7 +11308,9 @@
           "B52的登山記錄!254",
           "累積攀登山岳清單及次數!254"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v307",
@@ -8912,6 +11331,14 @@
           "B52的登山記錄!257",
           "台中(含)以南!H3",
           "累積攀登山岳清單及次數!255"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#1543"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1543": [
+          "B52的登山記錄!D257"
         ]
       }
     },
@@ -8934,6 +11361,14 @@
           "B52的登山記錄!257",
           "累積攀登山岳清單及次數!256"
         ]
+      },
+      "benchmarks": [
+        "森林三角點"
+      ],
+      "benchmark_sources": {
+        "森林三角點": [
+          "B52的登山記錄!D257"
+        ]
       }
     },
     {
@@ -8955,6 +11390,14 @@
           "B52的登山記錄!259",
           "累積攀登山岳清單及次數!257"
         ]
+      },
+      "benchmarks": [
+        "未列名32號基石"
+      ],
+      "benchmark_sources": {
+        "未列名32號基石": [
+          "B52的登山記錄!D259"
+        ]
       }
     },
     {
@@ -8975,6 +11418,14 @@
         "2026-01-17": [
           "B52的登山記錄!260",
           "累積攀登山岳清單及次數!258"
+        ]
+      },
+      "benchmarks": [
+        "土調局圖根點"
+      ],
+      "benchmark_sources": {
+        "土調局圖根點": [
+          "B52的登山記錄!D260"
         ]
       }
     },
@@ -8998,6 +11449,14 @@
           "累積攀登山岳清單及次數!259"
         ]
       },
+      "benchmarks": [
+        "四等控制點基石"
+      ],
+      "benchmark_sources": {
+        "四等控制點基石": [
+          "B52的登山記錄!D262"
+        ]
+      },
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
@@ -9018,6 +11477,14 @@
         "2026-02-07": [
           "B52的登山記錄!263",
           "累積攀登山岳清單及次數!260"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#40"
+      ],
+      "benchmark_sources": {
+        "三等三角點#40": [
+          "B52的登山記錄!D263"
         ]
       }
     },
@@ -9040,6 +11507,14 @@
           "B52的登山記錄!266",
           "累積攀登山岳清單及次數!261"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#182"
+      ],
+      "benchmark_sources": {
+        "三等三角點#182": [
+          "B52的登山記錄!D266"
+        ]
       }
     },
     {
@@ -9061,6 +11536,14 @@
           "B52的登山記錄!266",
           "台中(含)以南!H15",
           "累積攀登山岳清單及次數!262"
+        ]
+      },
+      "benchmarks": [
+        "二等三角點#1067"
+      ],
+      "benchmark_sources": {
+        "二等三角點#1067": [
+          "B52的登山記錄!D266"
         ]
       }
     },
@@ -9086,7 +11569,9 @@
         "2026-04-05": [
           "累積攀登山岳清單及次數!106"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v316",
@@ -9106,6 +11591,14 @@
         "2026-03-14": [
           "B52的登山記錄!267",
           "累積攀登山岳清單及次數!263"
+        ]
+      },
+      "benchmarks": [
+        "環山#17"
+      ],
+      "benchmark_sources": {
+        "環山#17": [
+          "B52的登山記錄!D267"
         ]
       }
     },
@@ -9128,6 +11621,14 @@
           "B52的登山記錄!267",
           "累積攀登山岳清單及次數!264"
         ]
+      },
+      "benchmarks": [
+        "環山16號基石、P155基石"
+      ],
+      "benchmark_sources": {
+        "環山16號基石、P155基石": [
+          "B52的登山記錄!D267"
+        ]
       }
     },
     {
@@ -9149,6 +11650,14 @@
           "B52的登山記錄!267",
           "累積攀登山岳清單及次數!265"
         ]
+      },
+      "benchmarks": [
+        "基都主 #9"
+      ],
+      "benchmark_sources": {
+        "基都主 #9": [
+          "B52的登山記錄!D267"
+        ]
       }
     },
     {
@@ -9169,6 +11678,14 @@
         "2026-03-14": [
           "B52的登山記錄!267",
           "累積攀登山岳清單及次數!266"
+        ]
+      },
+      "benchmarks": [
+        "基工四等三角點No.2"
+      ],
+      "benchmark_sources": {
+        "基工四等三角點No.2": [
+          "B52的登山記錄!D267"
         ]
       }
     },
@@ -9194,7 +11711,9 @@
         "2026-03-21": [
           "B52的登山記錄!268"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v321",
@@ -9214,6 +11733,14 @@
         "2026-04-05": [
           "B52的登山記錄!270",
           "累積攀登山岳清單及次數!268"
+        ]
+      },
+      "benchmarks": [
+        "北市三角點#12"
+      ],
+      "benchmark_sources": {
+        "北市三角點#12": [
+          "B52的登山記錄!D270"
         ]
       }
     },
@@ -9235,6 +11762,14 @@
         "2026-04-05": [
           "B52的登山記錄!270",
           "累積攀登山岳清單及次數!269"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#1102"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1102": [
+          "B52的登山記錄!D270"
         ]
       }
     },
@@ -9262,6 +11797,15 @@
           "B52的登山記錄!272",
           "累積攀登山岳清單及次數!270"
         ]
+      },
+      "benchmarks": [
+        "北市地測精幹點#273"
+      ],
+      "benchmark_sources": {
+        "北市地測精幹點#273": [
+          "B52的登山記錄!D270",
+          "B52的登山記錄!D272"
+        ]
       }
     },
     {
@@ -9288,6 +11832,15 @@
           "B52的登山記錄!272",
           "累積攀登山岳清單及次數!271"
         ]
+      },
+      "benchmarks": [
+        "北市地測精幹點#272"
+      ],
+      "benchmark_sources": {
+        "北市地測精幹點#272": [
+          "B52的登山記錄!D270",
+          "B52的登山記錄!D272"
+        ]
       }
     },
     {
@@ -9309,6 +11862,8 @@
           "B52的登山記錄!270"
         ]
       },
+      "benchmarks": [],
+      "benchmark_sources": {},
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
@@ -9329,6 +11884,14 @@
         "2026-04-25": [
           "B52的登山記錄!272",
           "累積攀登山岳清單及次數!272"
+        ]
+      },
+      "benchmarks": [
+        "北市都計處四等三角點#132"
+      ],
+      "benchmark_sources": {
+        "北市都計處四等三角點#132": [
+          "B52的登山記錄!D272"
         ]
       }
     },
@@ -9351,7 +11914,9 @@
           "B52的登山記錄!273",
           "累積攀登山岳清單及次數!273"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v328",
@@ -9371,6 +11936,14 @@
         "2026-05-09": [
           "B52的登山記錄!274",
           "累積攀登山岳清單及次數!274"
+        ]
+      },
+      "benchmarks": [
+        "省地測4等控制點GA07"
+      ],
+      "benchmark_sources": {
+        "省地測4等控制點GA07": [
+          "B52的登山記錄!D274"
         ]
       }
     },
@@ -9393,6 +11966,14 @@
           "B52的登山記錄!274",
           "累積攀登山岳清單及次數!275"
         ]
+      },
+      "benchmarks": [
+        "民航局 限 W16基石"
+      ],
+      "benchmark_sources": {
+        "民航局 限 W16基石": [
+          "B52的登山記錄!D274"
+        ]
       }
     },
     {
@@ -9413,6 +11994,14 @@
         "2026-05-09": [
           "B52的登山記錄!274",
           "累積攀登山岳清單及次數!276"
+        ]
+      },
+      "benchmarks": [
+        "森林三角點"
+      ],
+      "benchmark_sources": {
+        "森林三角點": [
+          "B52的登山記錄!D274"
         ]
       }
     },
@@ -9435,6 +12024,14 @@
           "B52的登山記錄!274",
           "累積攀登山岳清單及次數!277"
         ]
+      },
+      "benchmarks": [
+        "圖根點"
+      ],
+      "benchmark_sources": {
+        "圖根點": [
+          "B52的登山記錄!D274"
+        ]
       }
     },
     {
@@ -9455,7 +12052,9 @@
         "2026-06-07": [
           "B52的登山記錄!279"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v333",
@@ -9475,7 +12074,9 @@
         "2026-06-07": [
           "人工確認行程"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v334",
@@ -9495,7 +12096,9 @@
         "2026-06-07": [
           "人工確認行程"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v335",
@@ -9515,7 +12118,9 @@
         "2026-06-20": [
           "累積攀登山岳清單及次數!278"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v336",
@@ -9536,7 +12141,9 @@
           "B52的登山記錄!288",
           "累積攀登山岳清單及次數!279"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v337",
@@ -9558,6 +12165,8 @@
           "累積攀登山岳清單及次數!280"
         ]
       },
+      "benchmarks": [],
+      "benchmark_sources": {},
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
@@ -9578,6 +12187,14 @@
         "2026-10-10": [
           "B52的登山記錄!294",
           "累積攀登山岳清單及次數!281"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#1013"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1013": [
+          "B52的登山記錄!D294"
         ]
       }
     },
@@ -9600,6 +12217,14 @@
           "B52的登山記錄!295",
           "累積攀登山岳清單及次數!282"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#1007"
+      ],
+      "benchmark_sources": {
+        "三等三角點#1007": [
+          "B52的登山記錄!D295"
+        ]
       }
     },
     {
@@ -9620,6 +12245,14 @@
         "2026-10-17": [
           "B52的登山記錄!295",
           "累積攀登山岳清單及次數!283"
+        ]
+      },
+      "benchmarks": [
+        "土地調查局圖根點"
+      ],
+      "benchmark_sources": {
+        "土地調查局圖根點": [
+          "B52的登山記錄!D295"
         ]
       }
     },
@@ -9642,6 +12275,14 @@
           "B52的登山記錄!298",
           "累積攀登山岳清單及次數!284"
         ]
+      },
+      "benchmarks": [
+        "無基點"
+      ],
+      "benchmark_sources": {
+        "無基點": [
+          "B52的登山記錄!D298"
+        ]
       }
     },
     {
@@ -9663,6 +12304,14 @@
           "B52的登山記錄!298",
           "累積攀登山岳清單及次數!285"
         ]
+      },
+      "benchmarks": [
+        "無基點"
+      ],
+      "benchmark_sources": {
+        "無基點": [
+          "B52的登山記錄!D298"
+        ]
       }
     },
     {
@@ -9683,6 +12332,14 @@
         "2026-11-14": [
           "B52的登山記錄!298",
           "累積攀登山岳清單及次數!286"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#4483"
+      ],
+      "benchmark_sources": {
+        "三等三角點#4483": [
+          "B52的登山記錄!D298"
         ]
       }
     },
@@ -9706,6 +12363,14 @@
           "累積攀登山岳清單及次數!287"
         ]
       },
+      "benchmarks": [
+        "總督府圖根點"
+      ],
+      "benchmark_sources": {
+        "總督府圖根點": [
+          "B52的登山記錄!D299"
+        ]
+      },
       "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
@@ -9726,6 +12391,14 @@
         "2026-11-21": [
           "B52的登山記錄!299",
           "累積攀登山岳清單及次數!288"
+        ]
+      },
+      "benchmarks": [
+        "山字三角點"
+      ],
+      "benchmark_sources": {
+        "山字三角點": [
+          "B52的登山記錄!D299"
         ]
       }
     },
@@ -9748,6 +12421,14 @@
           "B52的登山記錄!299",
           "累積攀登山岳清單及次數!289"
         ]
+      },
+      "benchmarks": [
+        "無基點"
+      ],
+      "benchmark_sources": {
+        "無基點": [
+          "B52的登山記錄!D299"
+        ]
       }
     },
     {
@@ -9768,6 +12449,14 @@
         "2026-11-21": [
           "B52的登山記錄!299",
           "累積攀登山岳清單及次數!290"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點#4200"
+      ],
+      "benchmark_sources": {
+        "三等三角點#4200": [
+          "B52的登山記錄!D299"
         ]
       }
     },
@@ -9790,6 +12479,14 @@
           "B52的登山記錄!300",
           "累積攀登山岳清單及次數!291"
         ]
+      },
+      "benchmarks": [
+        "三等三角點#"
+      ],
+      "benchmark_sources": {
+        "三等三角點#": [
+          "B52的登山記錄!D300"
+        ]
       }
     },
     {
@@ -9810,6 +12507,14 @@
         "2026-12-05": [
           "B52的登山記錄!301",
           "累積攀登山岳清單及次數!292"
+        ]
+      },
+      "benchmarks": [
+        "無基點"
+      ],
+      "benchmark_sources": {
+        "無基點": [
+          "B52的登山記錄!D301"
         ]
       }
     },
@@ -9832,7 +12537,9 @@
           "B52的登山記錄!302",
           "累積攀登山岳清單及次數!293"
         ]
-      }
+      },
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v351",
@@ -9852,6 +12559,14 @@
         "2026-12-12": [
           "B52的登山記錄!302",
           "累積攀登山岳清單及次數!294"
+        ]
+      },
+      "benchmarks": [
+        "三等三角點"
+      ],
+      "benchmark_sources": {
+        "三等三角點": [
+          "B52的登山記錄!D302"
         ]
       }
     }
@@ -11269,5 +13984,5 @@
     }
   ],
   "unresolved_homonyms": [],
-  "revision": "70ede58dad399e37"
+  "revision": "a75446012aacb589"
 }
