@@ -1351,8 +1351,10 @@
       "height": 1016.0,
       "lat": 23.883333333333333,
       "lon": 120.9,
-      "summit_dates": [],
-      "summited": false,
+      "summit_dates": [
+        "2026-06-07"
+      ],
+      "summited": true,
       "summit_source": "台中(含)以南!H13",
       "regional_name": "貓囒山",
       "city": "南投縣",
@@ -1998,8 +2000,10 @@
       "height": 1029.0,
       "lat": 24.866666666666667,
       "lon": 121.73333333333333,
-      "summit_dates": [],
-      "summited": false,
+      "summit_dates": [
+        "2025-09-13"
+      ],
+      "summited": true,
       "summit_source": "東部及外島!H3",
       "regional_name": "三角崙山",
       "city": "宜蘭縣",
@@ -4393,31 +4397,25 @@
     },
     {
       "id": "v59",
-      "name": "谷關七雄之唐麻丹山",
+      "name": "唐麻丹山",
       "city": "台中市",
       "height": 1305.0,
-      "lat": null,
-      "lon": null,
+      "lat": 24.166666666666668,
+      "lon": 120.96666666666667,
       "small": false,
       "identity_county": "台中市",
-      "place_key": "谷關七雄之唐麻丹山",
+      "place_key": "唐麻丹山",
       "homonym": false,
       "dates": [
         "2021-02-27"
       ],
       "date_sources": {
         "2021-02-27": [
-          "B52的登山記錄!32"
+          "累積攀登山岳清單及次數!59"
         ]
       },
-      "benchmarks": [
-        "三等三角點#6409"
-      ],
-      "benchmark_sources": {
-        "三等三角點#6409": [
-          "B52的登山記錄!D32"
-        ]
-      }
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v60",
@@ -5822,31 +5820,25 @@
     },
     {
       "id": "v104",
-      "name": "谷關七雄之白毛山",
+      "name": "白毛山",
       "city": "台中市",
       "height": 1522.0,
-      "lat": null,
-      "lon": null,
+      "lat": 24.15,
+      "lon": 120.91666666666667,
       "small": false,
       "identity_county": "台中市",
-      "place_key": "谷關七雄之白毛山",
+      "place_key": "白毛山",
       "homonym": false,
       "dates": [
         "2022-04-09"
       ],
       "date_sources": {
         "2022-04-09": [
-          "B52的登山記錄!80"
+          "累積攀登山岳清單及次數!107"
         ]
       },
-      "benchmarks": [
-        "三等三角點#6408"
-      ],
-      "benchmark_sources": {
-        "三等三角點#6408": [
-          "B52的登山記錄!D80"
-        ]
-      }
+      "benchmarks": [],
+      "benchmark_sources": {}
     },
     {
       "id": "v105",
@@ -11218,6 +11210,7 @@
       "date_sources": {
         "2025-09-13": [
           "B52的登山記錄!240",
+          "東部及外島!H3",
           "累積攀登山岳清單及次數!251"
         ]
       },
@@ -12050,7 +12043,8 @@
       ],
       "date_sources": {
         "2026-06-07": [
-          "B52的登山記錄!279"
+          "B52的登山記錄!279",
+          "台中(含)以南!H13"
         ]
       },
       "benchmarks": [],
@@ -12562,10 +12556,10 @@
         ]
       },
       "benchmarks": [
-        "三等三角點"
+        "三等三角點#6584"
       ],
       "benchmark_sources": {
-        "三等三角點": [
+        "三等三角點#6584": [
           "B52的登山記錄!D302"
         ]
       }
@@ -13984,5 +13978,5 @@
     }
   ],
   "unresolved_homonyms": [],
-  "revision": "a75446012aacb589"
+  "revision": "31329e0914bc507e"
 }
