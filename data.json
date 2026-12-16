@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "peaks": [
     {
       "id": "p3",
@@ -15,7 +15,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H3",
       "regional_name": "大屯山",
-      "city": "台北市"
+      "city": "台北市",
+      "identity_county": "台北市",
+      "place_key": "大屯山",
+      "homonym": false
     },
     {
       "id": "p4",
@@ -33,7 +36,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H4",
       "regional_name": "七星山",
-      "city": "台北市"
+      "city": "台北市",
+      "identity_county": "台北市",
+      "place_key": "七星山",
+      "homonym": false
     },
     {
       "id": "p5",
@@ -48,7 +54,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H5",
       "regional_name": "大武崙山",
-      "city": "基隆市"
+      "city": "基隆市",
+      "identity_county": "基隆市",
+      "place_key": "大武崙山",
+      "homonym": false
     },
     {
       "id": "p6",
@@ -63,7 +72,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H6",
       "regional_name": "槓子寮山",
-      "city": "基隆市"
+      "city": "基隆市",
+      "identity_county": "基隆市",
+      "place_key": "槓子寮山",
+      "homonym": false
     },
     {
       "id": "p7",
@@ -92,7 +104,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H7",
       "regional_name": "觀音山",
-      "city": "新北市"
+      "city": "新北市",
+      "identity_county": "新北市",
+      "place_key": "硬漢嶺",
+      "homonym": false
     },
     {
       "id": "p8",
@@ -108,7 +123,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H8",
       "regional_name": "基隆山",
-      "city": "新北市"
+      "city": "新北市",
+      "identity_county": "新北市",
+      "place_key": "基隆山",
+      "homonym": false
     },
     {
       "id": "p9",
@@ -123,7 +141,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H9",
       "regional_name": "紅淡山",
-      "city": "基隆市"
+      "city": "基隆市",
+      "identity_county": "基隆市",
+      "place_key": "紅淡山",
+      "homonym": false
     },
     {
       "id": "p10",
@@ -139,7 +160,11 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H10",
       "regional_name": "大崙頭山",
-      "city": "台北市"
+      "city": "台北市",
+      "identity_county": "台北市",
+      "place_key": "大崙頭山|台北市",
+      "homonym": true,
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "p11",
@@ -156,7 +181,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H11",
       "regional_name": "劍潭山",
-      "city": "台北市"
+      "city": "台北市",
+      "identity_county": "台北市",
+      "place_key": "劍潭山",
+      "homonym": false
     },
     {
       "id": "p12",
@@ -172,7 +200,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H12",
       "regional_name": "五分山",
-      "city": "新北市"
+      "city": "新北市",
+      "identity_county": "新北市",
+      "place_key": "五分山",
+      "homonym": false
     },
     {
       "id": "p13",
@@ -188,7 +219,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H13",
       "regional_name": "姜子寮山",
-      "city": "基隆市"
+      "city": "基隆市",
+      "identity_county": "新北市",
+      "place_key": "姜子寮山",
+      "homonym": false
     },
     {
       "id": "p14",
@@ -203,7 +237,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H14",
       "regional_name": "汐止大尖山",
-      "city": "新北市"
+      "city": "新北市",
+      "identity_county": "新北市",
+      "place_key": "汐止大尖山",
+      "homonym": false
     },
     {
       "id": "p15",
@@ -219,7 +256,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H15",
       "regional_name": "南港山",
-      "city": "台北市"
+      "city": "台北市",
+      "identity_county": "台北市",
+      "place_key": "南港山",
+      "homonym": false
     },
     {
       "id": "p16",
@@ -234,7 +274,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H16",
       "regional_name": "土庫岳",
-      "city": "新北市"
+      "city": "新北市",
+      "identity_county": "新北市",
+      "place_key": "土庫岳",
+      "homonym": false
     },
     {
       "id": "p17",
@@ -251,7 +294,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H17",
       "regional_name": "大棟山",
-      "city": "新北市"
+      "city": "新北市",
+      "identity_county": "桃園市",
+      "place_key": "大棟山",
+      "homonym": false
     },
     {
       "id": "p18",
@@ -266,7 +312,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H18",
       "regional_name": "南勢角山",
-      "city": "新北市"
+      "city": "新北市",
+      "identity_county": "新北市",
+      "place_key": "南勢角山",
+      "homonym": false
     },
     {
       "id": "p19",
@@ -281,7 +330,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H19",
       "regional_name": "二格山",
-      "city": "台北市"
+      "city": "台北市",
+      "identity_county": "台北市",
+      "place_key": "二格山",
+      "homonym": false
     },
     {
       "id": "p20",
@@ -297,7 +349,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H20",
       "regional_name": "天上山",
-      "city": "新北市"
+      "city": "新北市",
+      "identity_county": "新北市",
+      "place_key": "天上山",
+      "homonym": false
     },
     {
       "id": "p21",
@@ -313,7 +368,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H21",
       "regional_name": "鳶山",
-      "city": "新北市"
+      "city": "新北市",
+      "identity_county": "新北市",
+      "place_key": "鳶山",
+      "homonym": false
     },
     {
       "id": "p22",
@@ -328,7 +386,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H22",
       "regional_name": "獅仔頭山",
-      "city": "新北市"
+      "city": "新北市",
+      "identity_county": "新北市",
+      "place_key": "獅仔頭山",
+      "homonym": false
     },
     {
       "id": "p23",
@@ -343,7 +404,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H23",
       "regional_name": "金面山",
-      "city": "桃園市"
+      "city": "桃園市",
+      "identity_county": "桃園市",
+      "place_key": "金面山",
+      "homonym": false
     },
     {
       "id": "p24",
@@ -361,7 +425,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H24",
       "regional_name": "東眼山",
-      "city": "桃園市"
+      "city": "桃園市",
+      "identity_county": "桃園市",
+      "place_key": "東眼山",
+      "homonym": false
     },
     {
       "id": "p25",
@@ -377,7 +444,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H25",
       "regional_name": "溪洲山",
-      "city": "桃園市"
+      "city": "桃園市",
+      "identity_county": "桃園市",
+      "place_key": "溪洲山",
+      "homonym": false
     },
     {
       "id": "p26",
@@ -393,7 +463,11 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H26",
       "regional_name": "石門山",
-      "city": "桃園市"
+      "city": "桃園市",
+      "identity_county": "桃園市",
+      "place_key": "石門山|桃園市",
+      "homonym": true,
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "p27",
@@ -409,7 +483,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H27",
       "regional_name": "石牛山",
-      "city": "新竹縣"
+      "city": "新竹縣",
+      "identity_county": "新竹縣",
+      "place_key": "石牛山",
+      "homonym": false
     },
     {
       "id": "p28",
@@ -424,7 +501,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H28",
       "regional_name": "18尖山",
-      "city": "新竹市"
+      "city": "新竹市",
+      "identity_county": "新竹市",
+      "place_key": "十八尖山",
+      "homonym": false
     },
     {
       "id": "p29",
@@ -440,7 +520,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H29",
       "regional_name": "飛鳳山",
-      "city": "新竹縣"
+      "city": "新竹縣",
+      "identity_county": "新竹縣",
+      "place_key": "飛鳳山",
+      "homonym": false
     },
     {
       "id": "p30",
@@ -456,7 +539,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H30",
       "regional_name": "李崠山",
-      "city": "新竹縣"
+      "city": "新竹縣",
+      "identity_county": "新竹縣",
+      "place_key": "李崠山",
+      "homonym": false
     },
     {
       "id": "p31",
@@ -471,7 +557,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H31",
       "regional_name": "獅頭山",
-      "city": "新竹縣"
+      "city": "新竹縣",
+      "identity_county": "新竹縣",
+      "place_key": "獅頭山",
+      "homonym": false
     },
     {
       "id": "p32",
@@ -486,7 +575,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H32",
       "regional_name": "五指山",
-      "city": "新竹縣"
+      "city": "新竹縣",
+      "identity_county": "新竹縣",
+      "place_key": "五指山",
+      "homonym": false
     },
     {
       "id": "p33",
@@ -504,7 +596,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H33",
       "regional_name": "鵝公髻山",
-      "city": "新竹縣"
+      "city": "新竹縣",
+      "identity_county": "新竹縣",
+      "place_key": "鵝公髻山",
+      "homonym": false
     },
     {
       "id": "p34",
@@ -520,7 +615,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H34",
       "regional_name": "向天湖山",
-      "city": "苗栗縣"
+      "city": "苗栗縣",
+      "identity_county": "苗栗縣",
+      "place_key": "向天湖山",
+      "homonym": false
     },
     {
       "id": "p35",
@@ -536,7 +634,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H35",
       "regional_name": "仙山",
-      "city": "苗栗縣"
+      "city": "苗栗縣",
+      "identity_county": "苗栗縣",
+      "place_key": "仙山",
+      "homonym": false
     },
     {
       "id": "p36",
@@ -551,7 +652,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H36",
       "regional_name": "加里山",
-      "city": "苗栗縣"
+      "city": "苗栗縣",
+      "identity_county": "苗栗縣",
+      "place_key": "加里山",
+      "homonym": false
     },
     {
       "id": "p37",
@@ -567,7 +671,11 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H37",
       "regional_name": "火炎山",
-      "city": "苗栗縣"
+      "city": "苗栗縣",
+      "identity_county": "苗栗縣",
+      "place_key": "火炎山|苗栗縣",
+      "homonym": true,
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "p38",
@@ -583,7 +691,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H38",
       "regional_name": "關刀山",
-      "city": "苗栗縣"
+      "city": "苗栗縣",
+      "identity_county": "苗栗縣",
+      "place_key": "關刀山",
+      "homonym": false
     },
     {
       "id": "p39",
@@ -596,7 +707,10 @@
       "summited": false,
       "summit_source": "東部及外島!H19",
       "regional_name": "太武山",
-      "city": "金門縣"
+      "city": "金門縣",
+      "identity_county": "金門縣",
+      "place_key": "太武山",
+      "homonym": false
     },
     {
       "id": "p40",
@@ -612,7 +726,10 @@
       "summited": true,
       "summit_source": "苗栗(含)以北!H39",
       "regional_name": "馬那邦山",
-      "city": "苗栗縣"
+      "city": "苗栗縣",
+      "identity_county": "苗栗縣",
+      "place_key": "馬那邦山",
+      "homonym": false
     },
     {
       "id": "p41",
@@ -625,7 +742,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H2",
       "regional_name": "鐵砧山",
-      "city": "台中市"
+      "city": "台中市",
+      "identity_county": "台中市",
+      "place_key": "鐵砧山",
+      "homonym": false
     },
     {
       "id": "p42",
@@ -640,7 +760,10 @@
       "summited": true,
       "summit_source": "台中(含)以南!H3",
       "regional_name": "稍來山",
-      "city": "台中市"
+      "city": "台中市",
+      "identity_county": "台中市",
+      "place_key": "稍來山",
+      "homonym": false
     },
     {
       "id": "p43",
@@ -655,7 +778,10 @@
       "summited": true,
       "summit_source": "台中(含)以南!H4",
       "regional_name": "聚興山",
-      "city": "台中市"
+      "city": "台中市",
+      "identity_county": "台中市",
+      "place_key": "聚興山",
+      "homonym": false
     },
     {
       "id": "p44",
@@ -670,7 +796,10 @@
       "summited": true,
       "summit_source": "台中(含)以南!H5",
       "regional_name": "頭嵙山",
-      "city": "台中市"
+      "city": "台中市",
+      "identity_county": "台中市",
+      "place_key": "頭嵙山",
+      "homonym": false
     },
     {
       "id": "p45",
@@ -685,7 +814,10 @@
       "summited": true,
       "summit_source": "台中(含)以南!H6",
       "regional_name": "南觀音山",
-      "city": "台中市"
+      "city": "台中市",
+      "identity_county": "台中市",
+      "place_key": "南觀音山",
+      "homonym": false
     },
     {
       "id": "p46",
@@ -700,7 +832,10 @@
       "summited": true,
       "summit_source": "台中(含)以南!H7",
       "regional_name": "三汀山",
-      "city": "台中市"
+      "city": "台中市",
+      "identity_county": "台中市",
+      "place_key": "三汀山",
+      "homonym": false
     },
     {
       "id": "p47",
@@ -713,7 +848,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H8",
       "regional_name": "暗影山",
-      "city": "台中市"
+      "city": "台中市",
+      "identity_county": "台中市",
+      "place_key": "暗影山",
+      "homonym": false
     },
     {
       "id": "p48",
@@ -726,7 +864,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H9",
       "regional_name": "大橫屏山",
-      "city": "南投縣"
+      "city": "南投縣",
+      "identity_county": "南投縣",
+      "place_key": "大橫屏山",
+      "homonym": false
     },
     {
       "id": "p49",
@@ -739,7 +880,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H10",
       "regional_name": "阿罩霧山",
-      "city": "台中市"
+      "city": "台中市",
+      "identity_county": "台中市",
+      "place_key": "阿罩霧山",
+      "homonym": false
     },
     {
       "id": "p50",
@@ -752,7 +896,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H11",
       "regional_name": "九份二山",
-      "city": "南投縣"
+      "city": "南投縣",
+      "identity_county": "南投縣",
+      "place_key": "九份二山",
+      "homonym": false
     },
     {
       "id": "p51",
@@ -765,7 +912,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H12",
       "regional_name": "橫山",
-      "city": "彰化縣"
+      "city": "彰化縣",
+      "identity_county": "彰化縣",
+      "place_key": "橫山",
+      "homonym": false
     },
     {
       "id": "p52",
@@ -774,13 +924,14 @@
       "height": 1016.0,
       "lat": 23.883333333333333,
       "lon": 120.9,
-      "summit_dates": [
-        "2026-06-07"
-      ],
-      "summited": true,
+      "summit_dates": [],
+      "summited": false,
       "summit_source": "台中(含)以南!H13",
       "regional_name": "貓囒山",
-      "city": "南投縣"
+      "city": "南投縣",
+      "identity_county": "南投縣",
+      "place_key": "貓囒山",
+      "homonym": false
     },
     {
       "id": "p53",
@@ -793,7 +944,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H14",
       "regional_name": "集集大山",
-      "city": "南投縣"
+      "city": "南投縣",
+      "identity_county": "南投縣",
+      "place_key": "集集大山",
+      "homonym": false
     },
     {
       "id": "p54",
@@ -808,7 +962,10 @@
       "summited": true,
       "summit_source": "台中(含)以南!H15",
       "regional_name": "松柏坑山",
-      "city": "南投縣"
+      "city": "南投縣",
+      "identity_county": "南投縣",
+      "place_key": "松柏坑山",
+      "homonym": false
     },
     {
       "id": "p55",
@@ -821,7 +978,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H16",
       "regional_name": "後尖山",
-      "city": "南投縣"
+      "city": "南投縣",
+      "identity_county": "南投縣",
+      "place_key": "後尖山",
+      "homonym": false
     },
     {
       "id": "p56",
@@ -834,7 +994,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H17",
       "regional_name": "鳳凰山",
-      "city": "南投縣"
+      "city": "南投縣",
+      "identity_county": "南投縣",
+      "place_key": "鳳凰山",
+      "homonym": false
     },
     {
       "id": "p57",
@@ -847,7 +1010,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H18",
       "regional_name": "金柑樹山",
-      "city": "南投縣"
+      "city": "南投縣",
+      "identity_county": "南投縣",
+      "place_key": "金柑樹山",
+      "homonym": false
     },
     {
       "id": "p58",
@@ -860,7 +1026,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H19",
       "regional_name": "石壁山",
-      "city": "雲林縣"
+      "city": "雲林縣",
+      "identity_county": "雲林縣",
+      "place_key": "石壁山",
+      "homonym": false
     },
     {
       "id": "p59",
@@ -875,7 +1044,10 @@
       "summited": true,
       "summit_source": "台中(含)以南!H20",
       "regional_name": "雲嘉大尖山",
-      "city": "雲林縣"
+      "city": "雲林縣",
+      "identity_county": "雲林縣",
+      "place_key": "雲嘉大尖山",
+      "homonym": false
     },
     {
       "id": "p60",
@@ -890,7 +1062,10 @@
       "summited": true,
       "summit_source": "台中(含)以南!H21",
       "regional_name": "梨子腳山",
-      "city": "嘉義縣"
+      "city": "嘉義縣",
+      "identity_county": "嘉義縣",
+      "place_key": "梨子脚山",
+      "homonym": false
     },
     {
       "id": "p61",
@@ -903,7 +1078,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H22",
       "regional_name": "獨立山",
-      "city": "嘉義縣"
+      "city": "嘉義縣",
+      "identity_county": "嘉義縣",
+      "place_key": "獨立山",
+      "homonym": false
     },
     {
       "id": "p62",
@@ -916,7 +1094,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H23",
       "regional_name": "大塔山",
-      "city": "嘉義縣"
+      "city": "嘉義縣",
+      "identity_county": "嘉義縣",
+      "place_key": "大塔山",
+      "homonym": false
     },
     {
       "id": "p63",
@@ -929,7 +1110,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H24",
       "regional_name": "大凍山",
-      "city": "嘉義縣"
+      "city": "嘉義縣",
+      "identity_county": "嘉義縣",
+      "place_key": "大凍山",
+      "homonym": false
     },
     {
       "id": "p64",
@@ -942,7 +1126,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H25",
       "regional_name": "大湖尖山",
-      "city": "嘉義縣"
+      "city": "嘉義縣",
+      "identity_county": "嘉義縣",
+      "place_key": "大湖尖山",
+      "homonym": false
     },
     {
       "id": "p65",
@@ -955,7 +1142,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H26",
       "regional_name": "紅毛埤山",
-      "city": "嘉義市"
+      "city": "嘉義市",
+      "identity_county": "嘉義市",
+      "place_key": "紅毛埤山",
+      "homonym": false
     },
     {
       "id": "p66",
@@ -968,7 +1158,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H27",
       "regional_name": "大凍山",
-      "city": "台南市"
+      "city": "台南市",
+      "identity_county": "台南市",
+      "place_key": "大凍山(台南)",
+      "homonym": false
     },
     {
       "id": "p67",
@@ -981,7 +1174,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H28",
       "regional_name": "崁頭山",
-      "city": "台南市"
+      "city": "台南市",
+      "identity_county": "台南市",
+      "place_key": "崁頭山",
+      "homonym": false
     },
     {
       "id": "p68",
@@ -994,7 +1190,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H29",
       "regional_name": "三腳南山",
-      "city": "嘉義縣"
+      "city": "嘉義縣",
+      "identity_county": "嘉義縣",
+      "place_key": "三腳南山",
+      "homonym": false
     },
     {
       "id": "p69",
@@ -1007,7 +1206,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H30",
       "regional_name": "西阿里關山",
-      "city": "高雄縣"
+      "city": "高雄縣",
+      "identity_county": "",
+      "place_key": "西阿里關山",
+      "homonym": false
     },
     {
       "id": "p70",
@@ -1020,7 +1222,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H31",
       "regional_name": "竹子尖山",
-      "city": "台南市"
+      "city": "台南市",
+      "identity_county": "台南市",
+      "place_key": "竹子尖山",
+      "homonym": false
     },
     {
       "id": "p71",
@@ -1033,7 +1238,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H32",
       "regional_name": "東藤枝山",
-      "city": "高雄市"
+      "city": "高雄市",
+      "identity_county": "高雄市",
+      "place_key": "東藤枝山",
+      "homonym": false
     },
     {
       "id": "p72",
@@ -1046,7 +1254,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H33",
       "regional_name": "白雲山",
-      "city": "高雄市"
+      "city": "高雄市",
+      "identity_county": "高雄市",
+      "place_key": "白雲山",
+      "homonym": false
     },
     {
       "id": "p73",
@@ -1059,7 +1270,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H34",
       "regional_name": "烏山嶺",
-      "city": "台南市"
+      "city": "台南市",
+      "identity_county": "台南市",
+      "place_key": "烏山嶺",
+      "homonym": false
     },
     {
       "id": "p74",
@@ -1072,7 +1286,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H35",
       "regional_name": "鳴海山",
-      "city": "高雄市"
+      "city": "高雄市",
+      "identity_county": "高雄市",
+      "place_key": "鳴海山",
+      "homonym": false
     },
     {
       "id": "p75",
@@ -1085,7 +1302,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H36",
       "regional_name": "旗尾山",
-      "city": "高雄市"
+      "city": "高雄市",
+      "identity_county": "高雄市",
+      "place_key": "旗尾山",
+      "homonym": false
     },
     {
       "id": "p76",
@@ -1098,7 +1318,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H37",
       "regional_name": "尾寮山",
-      "city": "屏東縣"
+      "city": "屏東縣",
+      "identity_county": "屏東縣",
+      "place_key": "尾寮山",
+      "homonym": false
     },
     {
       "id": "p77",
@@ -1111,7 +1334,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H38",
       "regional_name": "大崗山",
-      "city": "高雄市"
+      "city": "高雄市",
+      "identity_county": "高雄市",
+      "place_key": "大崗山",
+      "homonym": false
     },
     {
       "id": "p78",
@@ -1124,7 +1350,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H39",
       "regional_name": "觀音山",
-      "city": "高雄市"
+      "city": "高雄市",
+      "identity_county": "高雄市",
+      "place_key": "觀音山(高雄)",
+      "homonym": false
     },
     {
       "id": "p79",
@@ -1137,7 +1366,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H40",
       "regional_name": "笠頂山",
-      "city": "屏東縣"
+      "city": "屏東縣",
+      "identity_county": "屏東縣",
+      "place_key": "笠頂山",
+      "homonym": false
     },
     {
       "id": "p80",
@@ -1150,7 +1382,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H41",
       "regional_name": "壽山",
-      "city": "高雄市"
+      "city": "高雄市",
+      "identity_county": "高雄市",
+      "place_key": "壽山",
+      "homonym": false
     },
     {
       "id": "p81",
@@ -1163,7 +1398,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H42",
       "regional_name": "棚集山",
-      "city": "屏東縣"
+      "city": "屏東縣",
+      "identity_county": "屏東縣",
+      "place_key": "棚集山",
+      "homonym": false
     },
     {
       "id": "p82",
@@ -1176,7 +1414,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H43",
       "regional_name": "女乃山",
-      "city": "屏東縣"
+      "city": "屏東縣",
+      "identity_county": "屏東縣",
+      "place_key": "女乃山",
+      "homonym": false
     },
     {
       "id": "p83",
@@ -1189,7 +1430,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H44",
       "regional_name": "里龍山",
-      "city": "屏東縣"
+      "city": "屏東縣",
+      "identity_county": "屏東縣",
+      "place_key": "里龍山",
+      "homonym": false
     },
     {
       "id": "p84",
@@ -1202,7 +1446,10 @@
       "summited": false,
       "summit_source": "台中(含)以南!H45",
       "regional_name": "萬里得山",
-      "city": "屏東縣"
+      "city": "屏東縣",
+      "identity_county": "屏東縣",
+      "place_key": "萬里得山",
+      "homonym": false
     },
     {
       "id": "p85",
@@ -1219,7 +1466,10 @@
       "summited": true,
       "summit_source": "東部及外島!H2",
       "regional_name": "灣坑頭山",
-      "city": "宜蘭縣"
+      "city": "宜蘭縣",
+      "identity_county": "宜蘭縣",
+      "place_key": "灣坑頭山",
+      "homonym": false
     },
     {
       "id": "p86",
@@ -1228,13 +1478,14 @@
       "height": 1029.0,
       "lat": 24.866666666666667,
       "lon": 121.73333333333333,
-      "summit_dates": [
-        "2025-09-13"
-      ],
-      "summited": true,
+      "summit_dates": [],
+      "summited": false,
       "summit_source": "東部及外島!H3",
       "regional_name": "三角崙山",
-      "city": "宜蘭縣"
+      "city": "宜蘭縣",
+      "identity_county": "新北市",
+      "place_key": "三角崙山",
+      "homonym": false
     },
     {
       "id": "p87",
@@ -1249,7 +1500,10 @@
       "summited": true,
       "summit_source": "東部及外島!H4",
       "regional_name": "鵲子山",
-      "city": "宜蘭縣"
+      "city": "宜蘭縣",
+      "identity_county": "宜蘭縣",
+      "place_key": "鵲子山",
+      "homonym": false
     },
     {
       "id": "p88",
@@ -1262,7 +1516,10 @@
       "summited": false,
       "summit_source": "東部及外島!H5",
       "regional_name": "三星山",
-      "city": "宜蘭縣"
+      "city": "宜蘭縣",
+      "identity_county": "宜蘭縣",
+      "place_key": "三星山",
+      "homonym": false
     },
     {
       "id": "p89",
@@ -1275,7 +1532,10 @@
       "summited": false,
       "summit_source": "東部及外島!H6",
       "regional_name": "祖輪山",
-      "city": "花蓮縣"
+      "city": "花蓮縣",
+      "identity_county": "花蓮縣",
+      "place_key": "祖輪山",
+      "homonym": false
     },
     {
       "id": "p90",
@@ -1288,7 +1548,10 @@
       "summited": false,
       "summit_source": "東部及外島!H7",
       "regional_name": "立霧山",
-      "city": "花蓮縣"
+      "city": "花蓮縣",
+      "identity_county": "花蓮縣",
+      "place_key": "立霧山",
+      "homonym": false
     },
     {
       "id": "p91",
@@ -1301,7 +1564,10 @@
       "summited": false,
       "summit_source": "東部及外島!H8",
       "regional_name": "初音山",
-      "city": "花蓮縣"
+      "city": "花蓮縣",
+      "identity_county": "花蓮縣",
+      "place_key": "初音山",
+      "homonym": false
     },
     {
       "id": "p92",
@@ -1314,7 +1580,10 @@
       "summited": false,
       "summit_source": "東部及外島!H9",
       "regional_name": "鯉魚山",
-      "city": "花蓮縣"
+      "city": "花蓮縣",
+      "identity_county": "花蓮縣",
+      "place_key": "鯉魚山",
+      "homonym": false
     },
     {
       "id": "p93",
@@ -1327,7 +1596,10 @@
       "summited": false,
       "summit_source": "東部及外島!H10",
       "regional_name": "月眉山",
-      "city": "花蓮縣"
+      "city": "花蓮縣",
+      "identity_county": "花蓮縣",
+      "place_key": "月眉山",
+      "homonym": false
     },
     {
       "id": "p94",
@@ -1340,7 +1612,10 @@
       "summited": false,
       "summit_source": "東部及外島!H11",
       "regional_name": "八里灣山",
-      "city": "花蓮縣"
+      "city": "花蓮縣",
+      "identity_county": "花蓮縣",
+      "place_key": "八里灣山",
+      "homonym": false
     },
     {
       "id": "p95",
@@ -1353,7 +1628,10 @@
       "summited": false,
       "summit_source": "東部及外島!H12",
       "regional_name": "萬人山",
-      "city": "花蓮縣"
+      "city": "花蓮縣",
+      "identity_county": "花蓮縣",
+      "place_key": "萬人山",
+      "homonym": false
     },
     {
       "id": "p96",
@@ -1366,7 +1644,10 @@
       "summited": false,
       "summit_source": "東部及外島!H13",
       "regional_name": "都蘭山",
-      "city": "台東縣"
+      "city": "台東縣",
+      "identity_county": "台東縣",
+      "place_key": "都蘭山",
+      "homonym": false
     },
     {
       "id": "p97",
@@ -1379,7 +1660,10 @@
       "summited": false,
       "summit_source": "東部及外島!H14",
       "regional_name": "太麻里山",
-      "city": "台東縣"
+      "city": "台東縣",
+      "identity_county": "台東縣",
+      "place_key": "太麻里山",
+      "homonym": false
     },
     {
       "id": "p98",
@@ -1392,7 +1676,10 @@
       "summited": false,
       "summit_source": "東部及外島!H15",
       "regional_name": "加奈美山",
-      "city": "台東縣"
+      "city": "台東縣",
+      "identity_county": "台東縣",
+      "place_key": "加奈美山",
+      "homonym": false
     },
     {
       "id": "p99",
@@ -1405,7 +1692,10 @@
       "summited": false,
       "summit_source": "東部及外島!H16",
       "regional_name": "巴塱衛山",
-      "city": "台東縣"
+      "city": "台東縣",
+      "identity_county": "台東縣",
+      "place_key": "巴塱衛山",
+      "homonym": false
     },
     {
       "id": "p100",
@@ -1418,7 +1708,10 @@
       "summited": false,
       "summit_source": "東部及外島!H17",
       "regional_name": "紅頭山",
-      "city": "台東縣"
+      "city": "台東縣",
+      "identity_county": "台東縣",
+      "place_key": "紅頭山",
+      "homonym": false
     },
     {
       "id": "p101",
@@ -1431,7 +1724,10 @@
       "summited": false,
       "summit_source": "東部及外島!H18",
       "regional_name": "雲台山",
-      "city": "連江縣"
+      "city": "連江縣",
+      "identity_county": "連江縣",
+      "place_key": "雲台山",
+      "homonym": false
     },
     {
       "id": "p102",
@@ -1444,7 +1740,10 @@
       "summited": false,
       "summit_source": "東部及外島!H20",
       "regional_name": "蛇頭山",
-      "city": "澎湖縣"
+      "city": "澎湖縣",
+      "identity_county": "澎湖縣",
+      "place_key": "蛇頭山",
+      "homonym": false
     }
   ],
   "visits": [
@@ -1456,6 +1755,9 @@
       "lat": 24.8,
       "lon": 120.98333333333333,
       "small": true,
+      "identity_county": "新竹市",
+      "place_key": "十八尖山",
+      "homonym": false,
       "dates": [
         "2024-10-10",
         "2020-05-16"
@@ -1479,6 +1781,9 @@
       "lat": 24.833333333333332,
       "lon": 121.41666666666667,
       "small": true,
+      "identity_county": "桃園市",
+      "place_key": "東眼山",
+      "homonym": false,
       "dates": [
         "2025-06-21",
         "2023-07-22",
@@ -1520,6 +1825,9 @@
       "lat": 24.766666666666666,
       "lon": 121.11666666666666,
       "small": true,
+      "identity_county": "新竹縣",
+      "place_key": "飛鳳山",
+      "homonym": false,
       "dates": [
         "2024-10-26",
         "2021-08-21",
@@ -1551,6 +1859,9 @@
       "lat": 24.766666666666666,
       "lon": 121.11666666666666,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "中坑山",
+      "homonym": false,
       "dates": [
         "2025-08-31",
         "2024-10-26",
@@ -1586,6 +1897,9 @@
       "lat": 24.8,
       "lon": 121.25,
       "small": true,
+      "identity_county": "新竹縣",
+      "place_key": "石牛山",
+      "homonym": false,
       "dates": [
         "2024-09-14",
         "2021-03-13",
@@ -1615,6 +1929,9 @@
       "lat": 24.816666666666666,
       "lon": 121.28333333333333,
       "small": true,
+      "identity_county": "桃園市",
+      "place_key": "溪洲山",
+      "homonym": false,
       "dates": [
         "2024-10-19",
         "2021-01-30",
@@ -1644,6 +1961,9 @@
       "lat": 24.95,
       "lon": 121.45,
       "small": true,
+      "identity_county": "新北市",
+      "place_key": "天上山",
+      "homonym": false,
       "dates": [
         "2024-09-21",
         "2023-02-18",
@@ -1673,6 +1993,9 @@
       "lat": 24.933333333333334,
       "lon": 121.35,
       "small": true,
+      "identity_county": "新北市",
+      "place_key": "鳶山",
+      "homonym": false,
       "dates": [
         "2025-08-23",
         "2021-01-03",
@@ -1701,6 +2024,9 @@
       "lat": 25.133333333333333,
       "lon": 121.43333333333334,
       "small": true,
+      "identity_county": "新北市",
+      "place_key": "硬漢嶺",
+      "homonym": false,
       "dates": [
         "2026-10-26",
         "2026-09-12",
@@ -1810,6 +2136,9 @@
       "lat": 25.016666666666666,
       "lon": 121.63333333333334,
       "small": true,
+      "identity_county": "新北市",
+      "place_key": "土庫岳",
+      "homonym": false,
       "dates": [
         "2022-09-09",
         "2020-07-11"
@@ -1833,6 +2162,9 @@
       "lat": 25.016666666666666,
       "lon": 121.63333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "土庫岳東峰",
+      "homonym": false,
       "dates": [
         "2022-09-09"
       ],
@@ -1850,6 +2182,9 @@
       "lat": 24.966666666666665,
       "lon": 121.5,
       "small": true,
+      "identity_county": "新北市",
+      "place_key": "南勢角山",
+      "homonym": false,
       "dates": [
         "2023-02-18",
         "2020-07-11"
@@ -1872,6 +2207,9 @@
       "lat": 24.966666666666665,
       "lon": 121.61666666666666,
       "small": true,
+      "identity_county": "台北市",
+      "place_key": "二格山",
+      "homonym": false,
       "dates": [
         "2022-11-12",
         "2020-07-18"
@@ -1895,6 +2233,9 @@
       "lat": 24.966666666666665,
       "lon": 121.61666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "南邦寮山",
+      "homonym": false,
       "dates": [
         "2022-11-12",
         "2020-07-18"
@@ -1917,6 +2258,9 @@
       "lat": 24.65,
       "lon": 121.0,
       "small": true,
+      "identity_county": "新竹縣",
+      "place_key": "獅頭山",
+      "homonym": false,
       "dates": [
         "2022-12-10",
         "2020-07-26"
@@ -1940,6 +2284,9 @@
       "lat": 24.633333333333333,
       "lon": 121.08333333333333,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "拇指峰",
+      "homonym": false,
       "dates": [
         "2023-02-11",
         "2020-08-01"
@@ -1961,6 +2308,9 @@
       "lat": 24.633333333333333,
       "lon": 121.1,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "食指峰",
+      "homonym": false,
       "dates": [
         "2023-02-11",
         "2020-08-01"
@@ -1982,6 +2332,9 @@
       "lat": 24.633333333333333,
       "lon": 121.1,
       "small": true,
+      "identity_county": "新竹縣",
+      "place_key": "中指峰",
+      "homonym": false,
       "dates": [
         "2023-02-11",
         "2020-08-01"
@@ -2004,6 +2357,9 @@
       "lat": 24.65,
       "lon": 121.1,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "無名指峰",
+      "homonym": false,
       "dates": [
         "2020-08-01"
       ],
@@ -2021,6 +2377,9 @@
       "lat": 24.65,
       "lon": 121.1,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "小指峰",
+      "homonym": false,
       "dates": [
         "2020-08-01"
       ],
@@ -2038,6 +2397,9 @@
       "lat": 24.616666666666667,
       "lon": 121.08333333333333,
       "small": true,
+      "identity_county": "新竹縣",
+      "place_key": "鵝公髻山",
+      "homonym": false,
       "dates": [
         "2026-08-01",
         "2024-09-07",
@@ -2077,6 +2439,9 @@
       "lat": 25.033333333333335,
       "lon": 121.68333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "四分尾山",
+      "homonym": false,
       "dates": [
         "2022-10-01",
         "2020-08-15"
@@ -2099,6 +2464,9 @@
       "lat": 25.05,
       "lon": 121.66666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "大尖山",
+      "homonym": false,
       "dates": [
         "2022-10-01",
         "2020-08-15"
@@ -2121,6 +2489,9 @@
       "lat": 24.566666666666666,
       "lon": 121.01666666666667,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "光天高山",
+      "homonym": false,
       "dates": [
         "2024-06-15",
         "2020-11-08",
@@ -2148,6 +2519,9 @@
       "lat": 24.566666666666666,
       "lon": 121.03333333333333,
       "small": true,
+      "identity_county": "苗栗縣",
+      "place_key": "向天湖山",
+      "homonym": false,
       "dates": [
         "2024-06-15",
         "2020-11-08",
@@ -2177,6 +2551,9 @@
       "lat": 25.166666666666668,
       "lon": 121.55,
       "small": true,
+      "identity_county": "台北市",
+      "place_key": "七星山",
+      "homonym": false,
       "dates": [
         "2026-10-31",
         "2025-06-07",
@@ -2217,6 +2594,9 @@
       "lat": 25.116666666666667,
       "lon": 121.85,
       "small": true,
+      "identity_county": "新北市",
+      "place_key": "基隆山",
+      "homonym": false,
       "dates": [
         "2024-07-27",
         "2023-05-06",
@@ -2247,6 +2627,9 @@
       "lat": 25.1,
       "lon": 121.86666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "無耳茶壺山",
+      "homonym": false,
       "dates": [
         "2026-05-01",
         "2020-09-06"
@@ -2270,6 +2653,9 @@
       "lat": 25.066666666666666,
       "lon": 121.71666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "旗尾崙山",
+      "homonym": false,
       "dates": [
         "2026-08-15",
         "2020-09-12"
@@ -2292,6 +2678,9 @@
       "lat": 25.05,
       "lon": 121.73333333333333,
       "small": true,
+      "identity_county": "新北市",
+      "place_key": "姜子寮山",
+      "homonym": false,
       "dates": [
         "2026-08-15",
         "2023-08-26",
@@ -2321,6 +2710,9 @@
       "lat": 24.633333333333333,
       "lon": 121.18333333333334,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "油羅山",
+      "homonym": false,
       "dates": [
         "2021-09-04",
         "2020-09-26"
@@ -2343,6 +2735,9 @@
       "lat": 24.466666666666665,
       "lon": 121.03333333333333,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "北坑山",
+      "homonym": false,
       "dates": [
         "2022-12-31",
         "2020-10-02"
@@ -2366,6 +2761,9 @@
       "lat": 24.45,
       "lon": 121.01666666666667,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "東洗水山",
+      "homonym": false,
       "dates": [
         "2020-10-02"
       ],
@@ -2384,6 +2782,9 @@
       "lat": 24.366666666666667,
       "lon": 120.91666666666667,
       "small": true,
+      "identity_county": "苗栗縣",
+      "place_key": "馬那邦山",
+      "homonym": false,
       "dates": [
         "2023-12-23",
         "2020-10-17"
@@ -2409,8 +2810,10 @@
       "lat": 25.116666666666667,
       "lon": 121.58333333333333,
       "small": true,
+      "identity_county": "台北市",
+      "place_key": "大崙頭山|台北市",
+      "homonym": true,
       "dates": [
-        "2026-11-21",
         "2022-11-19",
         "2020-10-19"
       ],
@@ -2422,12 +2825,9 @@
         "2022-11-19": [
           "累積攀登山岳清單及次數!37",
           "苗栗(含)以北!H10"
-        ],
-        "2026-11-21": [
-          "B52的登山記錄!299",
-          "累積攀登山岳清單及次數!287"
         ]
-      }
+      },
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "v38",
@@ -2437,6 +2837,9 @@
       "lat": 24.7,
       "lon": 121.3,
       "small": true,
+      "identity_county": "新竹縣",
+      "place_key": "李崠山",
+      "homonym": false,
       "dates": [
         "2024-08-24",
         "2020-10-24"
@@ -2462,6 +2865,9 @@
       "lat": 24.583333333333332,
       "lon": 121.13333333333334,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "民都有山北峰",
+      "homonym": false,
       "dates": [
         "2025-10-11",
         "2020-11-14"
@@ -2484,6 +2890,9 @@
       "lat": 24.566666666666666,
       "lon": 121.13333333333334,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "民都有山",
+      "homonym": false,
       "dates": [
         "2025-10-11",
         "2020-11-14"
@@ -2506,6 +2915,9 @@
       "lat": 24.266666666666666,
       "lon": 121.06666666666666,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "北三錐山",
+      "homonym": false,
       "dates": [
         "2022-10-22",
         "2020-11-21"
@@ -2528,6 +2940,9 @@
       "lat": 24.65,
       "lon": 121.23333333333333,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "高台山",
+      "homonym": false,
       "dates": [
         "2023-07-15",
         "2020-11-29"
@@ -2551,6 +2966,9 @@
       "lat": 24.65,
       "lon": 121.23333333333333,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "小島田山",
+      "homonym": false,
       "dates": [
         "2023-07-15",
         "2020-11-29"
@@ -2572,6 +2990,9 @@
       "lat": 24.65,
       "lon": 121.25,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "中島田山",
+      "homonym": false,
       "dates": [
         "2023-07-15",
         "2020-11-29"
@@ -2593,6 +3014,9 @@
       "lat": 24.65,
       "lon": 121.25,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "大島田山",
+      "homonym": false,
       "dates": [
         "2023-07-15",
         "2020-11-29"
@@ -2614,6 +3038,9 @@
       "lat": 24.383333333333333,
       "lon": 120.81666666666666,
       "small": true,
+      "identity_county": "苗栗縣",
+      "place_key": "關刀山",
+      "homonym": false,
       "dates": [
         "2024-11-30",
         "2020-12-06"
@@ -2639,6 +3066,9 @@
       "lat": 24.316666666666666,
       "lon": 120.9,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "大克山",
+      "homonym": false,
       "dates": [
         "2020-12-19"
       ],
@@ -2657,6 +3087,9 @@
       "lat": 24.466666666666665,
       "lon": 120.98333333333333,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "上島山(鳥嘴山)",
+      "homonym": false,
       "dates": [
         "2020-12-26"
       ],
@@ -2675,6 +3108,9 @@
       "lat": 24.766666666666666,
       "lon": 121.3,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "外鳥嘴山",
+      "homonym": false,
       "dates": [
         "2021-01-01"
       ],
@@ -2693,6 +3129,9 @@
       "lat": 25.0,
       "lon": 121.38333333333334,
       "small": true,
+      "identity_county": "桃園市",
+      "place_key": "大棟山",
+      "homonym": false,
       "dates": [
         "2026-05-23",
         "2023-11-04",
@@ -2723,6 +3162,9 @@
       "lat": 25.0,
       "lon": 121.38333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "秋壇山",
+      "homonym": false,
       "dates": [
         "2026-05-23",
         "2023-11-04",
@@ -2749,6 +3191,9 @@
       "lat": 25.0,
       "lon": 121.4,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "鎮遠山",
+      "homonym": false,
       "dates": [
         "2026-05-23",
         "2023-11-04",
@@ -2775,23 +3220,19 @@
       "lat": 24.483333333333334,
       "lon": 121.0,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "虎山|苗栗縣",
+      "homonym": true,
       "dates": [
-        "2026-07-18",
-        "2022-02-26",
         "2021-01-16"
       ],
       "date_sources": {
         "2021-01-16": [
           "B52的登山記錄!26",
           "累積攀登山岳清單及次數!53"
-        ],
-        "2022-02-26": [
-          "累積攀登山岳清單及次數!91"
-        ],
-        "2026-07-18": [
-          "累積攀登山岳清單及次數!91"
         ]
-      }
+      },
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "v54",
@@ -2801,6 +3242,9 @@
       "lat": 24.55,
       "lon": 120.95,
       "small": true,
+      "identity_county": "苗栗縣",
+      "place_key": "仙山",
+      "homonym": false,
       "dates": [
         "2024-11-30",
         "2021-01-23"
@@ -2826,10 +3270,12 @@
       "lat": 24.816666666666666,
       "lon": 121.23333333333333,
       "small": true,
+      "identity_county": "桃園市",
+      "place_key": "石門山|桃園市",
+      "homonym": true,
       "dates": [
         "2026-01-31",
         "2026-01-13",
-        "2025-05-03",
         "2024-08-10",
         "2021-01-30"
       ],
@@ -2847,14 +3293,11 @@
         "2026-01-13": [
           "累積攀登山岳清單及次數!55"
         ],
-        "2025-05-03": [
-          "B52的登山記錄!223",
-          "累積攀登山岳清單及次數!238"
-        ],
         "2026-01-31": [
           "B52的登山記錄!262"
         ]
-      }
+      },
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "v56",
@@ -2864,6 +3307,9 @@
       "lat": 24.7,
       "lon": 121.45,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "塔曼山",
+      "homonym": false,
       "dates": [
         "2021-02-06"
       ],
@@ -2882,6 +3328,9 @@
       "lat": 25.083333333333332,
       "lon": 121.53333333333333,
       "small": true,
+      "identity_county": "台北市",
+      "place_key": "劍潭山",
+      "homonym": false,
       "dates": [
         "2026-05-16",
         "2022-04-16",
@@ -2912,6 +3361,9 @@
       "lat": 24.85,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "拔刀爾山",
+      "homonym": false,
       "dates": [
         "2024-03-09",
         "2021-02-21"
@@ -2929,18 +3381,21 @@
     },
     {
       "id": "v59",
-      "name": "唐麻丹山",
+      "name": "谷關七雄之唐麻丹山",
       "city": "台中市",
       "height": 1305.0,
-      "lat": 24.166666666666668,
-      "lon": 120.96666666666667,
+      "lat": null,
+      "lon": null,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "谷關七雄之唐麻丹山",
+      "homonym": false,
       "dates": [
         "2021-02-27"
       ],
       "date_sources": {
         "2021-02-27": [
-          "累積攀登山岳清單及次數!59"
+          "B52的登山記錄!32"
         ]
       }
     },
@@ -2952,6 +3407,9 @@
       "lat": 24.616666666666667,
       "lon": 121.11666666666666,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "鬼澤山",
+      "homonym": false,
       "dates": [
         "2021-03-27"
       ],
@@ -2970,6 +3428,9 @@
       "lat": 24.583333333333332,
       "lon": 121.08333333333333,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "鳥嘴山",
+      "homonym": false,
       "dates": [
         "2021-04-02"
       ],
@@ -2988,6 +3449,9 @@
       "lat": 24.55,
       "lon": 121.06666666666666,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "大窩山",
+      "homonym": false,
       "dates": [
         "2021-12-26",
         "2021-04-02"
@@ -3011,6 +3475,9 @@
       "lat": 24.883333333333333,
       "lon": 121.36666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "五寮尖",
+      "homonym": false,
       "dates": [
         "2025-01-01",
         "2024-01-01",
@@ -3039,6 +3506,9 @@
       "lat": 24.75,
       "lon": 121.2,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "赤柯山",
+      "homonym": false,
       "dates": [
         "2021-04-10"
       ],
@@ -3057,6 +3527,9 @@
       "lat": 24.75,
       "lon": 121.2,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "東獅頭山",
+      "homonym": false,
       "dates": [
         "2021-04-10"
       ],
@@ -3075,8 +3548,10 @@
       "lat": 24.383333333333333,
       "lon": 120.73333333333333,
       "small": true,
+      "identity_county": "苗栗縣",
+      "place_key": "火炎山|苗栗縣",
+      "homonym": true,
       "dates": [
-        "2026-08-22",
         "2025-03-08",
         "2021-04-17"
       ],
@@ -3090,12 +3565,9 @@
           "B52的登山記錄!215",
           "累積攀登山岳清單及次數!66",
           "苗栗(含)以北!H37"
-        ],
-        "2026-08-22": [
-          "B52的登山記錄!288",
-          "累積攀登山岳清單及次數!280"
         ]
-      }
+      },
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "v67",
@@ -3105,6 +3577,9 @@
       "lat": 24.833333333333332,
       "lon": 121.45,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "組合山(熊空南山)",
+      "homonym": false,
       "dates": [
         "2021-04-24"
       ],
@@ -3123,6 +3598,9 @@
       "lat": 25.066666666666666,
       "lon": 121.78333333333333,
       "small": true,
+      "identity_county": "新北市",
+      "place_key": "五分山",
+      "homonym": false,
       "dates": [
         "2025-08-16",
         "2025-01-12",
@@ -3152,6 +3630,9 @@
       "lat": 25.066666666666666,
       "lon": 121.76666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "頂子寮山",
+      "homonym": false,
       "dates": [
         "2025-08-16",
         "2021-05-01"
@@ -3174,6 +3655,9 @@
       "lat": 25.05,
       "lon": 121.76666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "望古山",
+      "homonym": false,
       "dates": [
         "2021-05-01"
       ],
@@ -3192,6 +3676,9 @@
       "lat": 25.1,
       "lon": 121.86666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "燦光寮山",
+      "homonym": false,
       "dates": [
         "2023-08-05",
         "2021-05-15"
@@ -3214,6 +3701,9 @@
       "lat": 25.05,
       "lon": 121.31666666666666,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "尖山(羊稠步道)",
+      "homonym": false,
       "dates": [
         "2024-11-02",
         "2021-09-11"
@@ -3235,6 +3725,9 @@
       "lat": 24.983333333333334,
       "lon": 121.8,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "柑腳山",
+      "homonym": false,
       "dates": [
         "2021-09-18"
       ],
@@ -3252,6 +3745,9 @@
       "lat": 25.15,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "中正山",
+      "homonym": false,
       "dates": [
         "2026-04-18",
         "2023-09-30",
@@ -3280,6 +3776,9 @@
       "lat": 24.416666666666668,
       "lon": 120.75,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "三通嶺(大坑尾山)",
+      "homonym": false,
       "dates": [
         "2021-10-24"
       ],
@@ -3297,6 +3796,9 @@
       "lat": 24.483333333333334,
       "lon": 120.96666666666667,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "橫龍山",
+      "homonym": false,
       "dates": [
         "2026-10-03",
         "2021-11-14",
@@ -3325,6 +3827,9 @@
       "lat": 24.483333333333334,
       "lon": 120.96666666666667,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "橫龍山北峰",
+      "homonym": false,
       "dates": [
         "2026-10-03",
         "2021-11-14",
@@ -3353,6 +3858,9 @@
       "lat": 24.5,
       "lon": 120.98333333333333,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "騰龍山",
+      "homonym": false,
       "dates": [
         "2026-10-03",
         "2021-11-14",
@@ -3381,6 +3889,9 @@
       "lat": 24.7,
       "lon": 121.13333333333334,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "大山背山",
+      "homonym": false,
       "dates": [
         "2026-11-07",
         "2021-11-20"
@@ -3404,6 +3915,9 @@
       "lat": 24.683333333333334,
       "lon": 121.13333333333334,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "騎龍山",
+      "homonym": false,
       "dates": [
         "2026-11-07",
         "2021-11-20"
@@ -3426,6 +3940,9 @@
       "lat": 24.416666666666668,
       "lon": 120.91666666666667,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "南勢山北峰",
+      "homonym": false,
       "dates": [
         "2021-11-27"
       ],
@@ -3444,6 +3961,9 @@
       "lat": 24.85,
       "lon": 121.31666666666666,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "白石山",
+      "homonym": false,
       "dates": [
         "2023-04-29",
         "2021-12-05"
@@ -3467,6 +3987,9 @@
       "lat": 24.85,
       "lon": 121.31666666666666,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "石厝坑山",
+      "homonym": false,
       "dates": [
         "2021-12-05"
       ],
@@ -3484,6 +4007,9 @@
       "lat": 24.983333333333334,
       "lon": 121.36666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "石灰坑山",
+      "homonym": false,
       "dates": [
         "2025-12-06",
         "2021-12-11"
@@ -3506,6 +4032,9 @@
       "lat": 24.966666666666665,
       "lon": 121.36666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "牛灶坑山",
+      "homonym": false,
       "dates": [
         "2021-12-11"
       ],
@@ -3524,6 +4053,9 @@
       "lat": 24.483333333333334,
       "lon": 121.1,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "榛山",
+      "homonym": false,
       "dates": [
         "2022-01-01"
       ],
@@ -3542,6 +4074,9 @@
       "lat": 24.483333333333334,
       "lon": 121.11666666666666,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "榛山北峰",
+      "homonym": false,
       "dates": [
         "2022-01-01"
       ],
@@ -3559,6 +4094,9 @@
       "lat": 25.016666666666666,
       "lon": 121.33333333333333,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "虎頭山",
+      "homonym": false,
       "dates": [
         "2025-01-12",
         "2024-06-08",
@@ -3601,23 +4139,22 @@
       "lat": 24.483333333333334,
       "lon": 121.0,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "虎山|台北市",
+      "homonym": true,
       "dates": [
         "2026-07-18",
-        "2022-02-26",
-        "2021-01-16"
+        "2022-02-26"
       ],
       "date_sources": {
-        "2021-01-16": [
-          "B52的登山記錄!26",
-          "累積攀登山岳清單及次數!53"
-        ],
         "2022-02-26": [
           "累積攀登山岳清單及次數!91"
         ],
         "2026-07-18": [
           "累積攀登山岳清單及次數!91"
         ]
-      }
+      },
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "v90",
@@ -3627,6 +4164,9 @@
       "lat": 25.033333333333335,
       "lon": 121.58333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "豹山",
+      "homonym": false,
       "dates": [
         "2026-07-18",
         "2022-02-26"
@@ -3650,6 +4190,9 @@
       "lat": 25.033333333333335,
       "lon": 121.58333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "獅山",
+      "homonym": false,
       "dates": [
         "2026-07-18",
         "2022-02-26"
@@ -3671,6 +4214,9 @@
       "lat": 25.033333333333335,
       "lon": 121.58333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "象山",
+      "homonym": false,
       "dates": [
         "2026-07-18",
         "2022-02-26"
@@ -3694,6 +4240,9 @@
       "lat": 25.016666666666666,
       "lon": 121.58333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "拇指山",
+      "homonym": false,
       "dates": [
         "2026-07-18",
         "2022-02-26"
@@ -3717,6 +4266,9 @@
       "lat": 25.033333333333335,
       "lon": 121.58333333333333,
       "small": true,
+      "identity_county": "台北市",
+      "place_key": "南港山",
+      "homonym": false,
       "dates": [
         "2026-07-18",
         "2022-02-26"
@@ -3742,6 +4294,9 @@
       "lat": 25.016666666666666,
       "lon": 121.58333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "南港山南峰",
+      "homonym": false,
       "dates": [
         "2026-07-18",
         "2022-02-26"
@@ -3765,6 +4320,9 @@
       "lat": 25.033333333333335,
       "lon": 121.58333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "九五峰",
+      "homonym": false,
       "dates": [
         "2026-07-18",
         "2022-02-26"
@@ -3788,6 +4346,9 @@
       "lat": 24.966666666666665,
       "lon": 121.91666666666667,
       "small": true,
+      "identity_county": "宜蘭縣",
+      "place_key": "灣坑頭山",
+      "homonym": false,
       "dates": [
         "2026-05-30",
         "2024-10-12",
@@ -3819,6 +4380,9 @@
       "lat": 24.833333333333332,
       "lon": 121.38333333333334,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "金平山",
+      "homonym": false,
       "dates": [
         "2022-03-12"
       ],
@@ -3837,6 +4401,9 @@
       "lat": 24.833333333333332,
       "lon": 121.38333333333334,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "金平山南峰",
+      "homonym": false,
       "dates": [
         "2022-03-12"
       ],
@@ -3855,6 +4422,9 @@
       "lat": 24.816666666666666,
       "lon": 121.36666666666666,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "牌子山",
+      "homonym": false,
       "dates": [
         "2022-03-12"
       ],
@@ -3873,6 +4443,9 @@
       "lat": 25.116666666666667,
       "lon": 121.75,
       "small": true,
+      "identity_county": "基隆市",
+      "place_key": "紅淡山",
+      "homonym": false,
       "dates": [
         "2022-03-19"
       ],
@@ -3892,6 +4465,9 @@
       "lat": 25.166666666666668,
       "lon": 121.71666666666667,
       "small": true,
+      "identity_county": "基隆市",
+      "place_key": "大武崙山",
+      "homonym": false,
       "dates": [
         "2022-03-19"
       ],
@@ -3911,6 +4487,9 @@
       "lat": 24.8,
       "lon": 121.06666666666666,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "石頭坑山",
+      "homonym": false,
       "dates": [
         "2022-04-04"
       ],
@@ -3922,18 +4501,21 @@
     },
     {
       "id": "v104",
-      "name": "白毛山",
+      "name": "谷關七雄之白毛山",
       "city": "台中市",
       "height": 1522.0,
-      "lat": 24.15,
-      "lon": 120.91666666666667,
+      "lat": null,
+      "lon": null,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "谷關七雄之白毛山",
+      "homonym": false,
       "dates": [
         "2022-04-09"
       ],
       "date_sources": {
         "2022-04-09": [
-          "累積攀登山岳清單及次數!107"
+          "B52的登山記錄!80"
         ]
       }
     },
@@ -3945,6 +4527,9 @@
       "lat": 24.166666666666668,
       "lon": 120.91666666666667,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "白毛山北峰",
+      "homonym": false,
       "dates": [
         "2022-04-09"
       ],
@@ -3962,6 +4547,9 @@
       "lat": 25.1,
       "lon": 121.55,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "文間山",
+      "homonym": false,
       "dates": [
         "2022-04-16"
       ],
@@ -3980,6 +4568,9 @@
       "lat": 25.1,
       "lon": 121.58333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "忠勇山",
+      "homonym": false,
       "dates": [
         "2022-04-16"
       ],
@@ -3998,6 +4589,9 @@
       "lat": 24.183333333333334,
       "lon": 121.0,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "佳保台山",
+      "homonym": false,
       "dates": [
         "2022-04-23"
       ],
@@ -4016,6 +4610,9 @@
       "lat": 25.166666666666668,
       "lon": 121.55,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "七星山東峰",
+      "homonym": false,
       "dates": [
         "2026-10-31",
         "2025-06-07",
@@ -4052,6 +4649,9 @@
       "lat": 24.816666666666666,
       "lon": 121.43333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "啦卡山",
+      "homonym": false,
       "dates": [
         "2022-06-18"
       ],
@@ -4070,6 +4670,9 @@
       "lat": 25.15,
       "lon": 121.58333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "高頂山",
+      "homonym": false,
       "dates": [
         "2022-08-13"
       ],
@@ -4087,6 +4690,9 @@
       "lat": 25.15,
       "lon": 121.58333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "北五指山",
+      "homonym": false,
       "dates": [
         "2022-08-13"
       ],
@@ -4104,6 +4710,9 @@
       "lat": 24.75,
       "lon": 121.3,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "貴妃山",
+      "homonym": false,
       "dates": [
         "2022-08-27"
       ],
@@ -4121,6 +4730,9 @@
       "lat": 25.066666666666666,
       "lon": 121.75,
       "small": false,
+      "identity_county": "基隆市",
+      "place_key": "東勢大崙",
+      "homonym": false,
       "dates": [
         "2022-09-17"
       ],
@@ -4139,6 +4751,9 @@
       "lat": 25.033333333333335,
       "lon": 121.7,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "耳空龜山",
+      "homonym": false,
       "dates": [
         "2022-10-01"
       ],
@@ -4157,6 +4772,9 @@
       "lat": 24.25,
       "lon": 120.98333333333333,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "船形山",
+      "homonym": false,
       "dates": [
         "2022-10-15"
       ],
@@ -4175,6 +4793,9 @@
       "lat": 24.366666666666667,
       "lon": 120.98333333333333,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "南坑山西峰",
+      "homonym": false,
       "dates": [
         "2022-11-05",
         "2021-03-06"
@@ -4196,6 +4817,9 @@
       "lat": 24.983333333333334,
       "lon": 121.6,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "猴山岳",
+      "homonym": false,
       "dates": [
         "2022-11-12"
       ],
@@ -4214,6 +4838,9 @@
       "lat": 24.983333333333334,
       "lon": 121.6,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "猴山岳前鋒",
+      "homonym": false,
       "dates": [
         "2022-11-12"
       ],
@@ -4232,6 +4859,9 @@
       "lat": 24.966666666666665,
       "lon": 121.61666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "阿柔洋山",
+      "homonym": false,
       "dates": [
         "2022-11-12"
       ],
@@ -4250,6 +4880,9 @@
       "lat": 25.133333333333333,
       "lon": 121.6,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "梅花山",
+      "homonym": false,
       "dates": [
         "2022-11-19"
       ],
@@ -4268,6 +4901,9 @@
       "lat": 25.1,
       "lon": 121.58333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "圓覺尖",
+      "homonym": false,
       "dates": [
         "2022-11-19"
       ],
@@ -4286,6 +4922,9 @@
       "lat": 24.766666666666666,
       "lon": 121.15,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "十六份山(西坑山)",
+      "homonym": false,
       "dates": [
         "2022-12-03"
       ],
@@ -4303,6 +4942,9 @@
       "lat": 24.65,
       "lon": 121.01666666666667,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "獅尾山",
+      "homonym": false,
       "dates": [
         "2022-12-10"
       ],
@@ -4321,6 +4963,9 @@
       "lat": 25.066666666666666,
       "lon": 121.3,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "五酒桶山",
+      "homonym": false,
       "dates": [
         "2026-11-28",
         "2023-01-07"
@@ -4343,6 +4988,9 @@
       "lat": 25.166666666666668,
       "lon": 121.48333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "小坪頂山|台北市",
+      "homonym": true,
       "dates": [
         "2026-04-05",
         "2023-01-26"
@@ -4356,7 +5004,8 @@
           "B52的登山記錄!270",
           "累積攀登山岳清單及次數!129"
         ]
-      }
+      },
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "v127",
@@ -4366,6 +5015,9 @@
       "lat": 24.95,
       "lon": 121.45,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "火焰山",
+      "homonym": false,
       "dates": [
         "2025-03-01",
         "2023-02-18"
@@ -4389,6 +5041,9 @@
       "lat": 24.95,
       "lon": 121.45,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "三粒半",
+      "homonym": false,
       "dates": [
         "2023-02-18"
       ],
@@ -4407,6 +5062,9 @@
       "lat": 24.95,
       "lon": 121.46666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "五城山",
+      "homonym": false,
       "dates": [
         "2023-02-18"
       ],
@@ -4425,6 +5083,9 @@
       "lat": 24.966666666666665,
       "lon": 121.46666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "文筆山",
+      "homonym": false,
       "dates": [
         "2023-02-18"
       ],
@@ -4443,6 +5104,9 @@
       "lat": 24.966666666666665,
       "lon": 121.48333333333333,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "五尖山",
+      "homonym": false,
       "dates": [
         "2023-02-18"
       ],
@@ -4461,6 +5125,9 @@
       "lat": 24.9,
       "lon": 121.5,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "獅仔頭山前峰",
+      "homonym": false,
       "dates": [
         "2023-03-11"
       ],
@@ -4478,6 +5145,9 @@
       "lat": 24.9,
       "lon": 121.48333333333333,
       "small": true,
+      "identity_county": "新北市",
+      "place_key": "獅仔頭山",
+      "homonym": false,
       "dates": [
         "2023-03-11"
       ],
@@ -4497,6 +5167,9 @@
       "lat": 24.45,
       "lon": 120.86666666666666,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "金童山",
+      "homonym": false,
       "dates": [
         "2023-03-15"
       ],
@@ -4515,6 +5188,9 @@
       "lat": 24.466666666666665,
       "lon": 120.86666666666666,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "汶水山",
+      "homonym": false,
       "dates": [
         "2023-03-15"
       ],
@@ -4533,6 +5209,9 @@
       "lat": 24.45,
       "lon": 120.86666666666666,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "玉女山",
+      "homonym": false,
       "dates": [
         "2023-03-15"
       ],
@@ -4551,6 +5230,9 @@
       "lat": 24.833333333333332,
       "lon": 121.3,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "頭寮山",
+      "homonym": false,
       "dates": [
         "2023-04-02"
       ],
@@ -4569,6 +5251,9 @@
       "lat": 25.15,
       "lon": 121.6,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "頂山",
+      "homonym": false,
       "dates": [
         "2025-10-04",
         "2023-04-08"
@@ -4592,6 +5277,9 @@
       "lat": 25.166666666666668,
       "lon": 121.58333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "石梯嶺",
+      "homonym": false,
       "dates": [
         "2025-10-04",
         "2023-04-08"
@@ -4615,6 +5303,9 @@
       "lat": 25.166666666666668,
       "lon": 121.56666666666666,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "雞心崙",
+      "homonym": false,
       "dates": [
         "2025-10-04",
         "2023-06-10",
@@ -4643,6 +5334,9 @@
       "lat": 24.916666666666668,
       "lon": 121.33333333333333,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "五十分山",
+      "homonym": false,
       "dates": [
         "2025-04-03",
         "2024-03-23",
@@ -4671,6 +5365,9 @@
       "lat": 24.916666666666668,
       "lon": 121.31666666666666,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "烏塗窟山",
+      "homonym": false,
       "dates": [
         "2025-04-03",
         "2024-03-23",
@@ -4699,6 +5396,9 @@
       "lat": 24.9,
       "lon": 121.3,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "娘子坑山",
+      "homonym": false,
       "dates": [
         "2023-04-16"
       ],
@@ -4717,6 +5417,9 @@
       "lat": 25.1,
       "lon": 121.83333333333333,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "粗坑口山",
+      "homonym": false,
       "dates": [
         "2023-04-22"
       ],
@@ -4735,6 +5438,9 @@
       "lat": 25.1,
       "lon": 121.83333333333333,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "小粗坑山",
+      "homonym": false,
       "dates": [
         "2023-04-22",
         "2023-03-18"
@@ -4757,6 +5463,9 @@
       "lat": 25.1,
       "lon": 121.85,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "金瓜石山",
+      "homonym": false,
       "dates": [
         "2023-04-22"
       ],
@@ -4775,6 +5484,9 @@
       "lat": 24.85,
       "lon": 121.33333333333333,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "十三份山",
+      "homonym": false,
       "dates": [
         "2023-04-29"
       ],
@@ -4793,6 +5505,9 @@
       "lat": 24.866666666666667,
       "lon": 121.33333333333333,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "583峰",
+      "homonym": false,
       "dates": [
         "2023-04-29"
       ],
@@ -4811,6 +5526,9 @@
       "lat": 24.866666666666667,
       "lon": 121.33333333333333,
       "small": true,
+      "identity_county": "桃園市",
+      "place_key": "金面山",
+      "homonym": false,
       "dates": [
         "2023-04-29"
       ],
@@ -4830,6 +5548,9 @@
       "lat": 25.183333333333334,
       "lon": 121.6,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "磺嘴山",
+      "homonym": false,
       "dates": [
         "2023-05-27"
       ],
@@ -4848,6 +5569,9 @@
       "lat": 25.15,
       "lon": 121.56666666666666,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "竹篙山",
+      "homonym": false,
       "dates": [
         "2023-06-10"
       ],
@@ -4866,6 +5590,9 @@
       "lat": 24.233333333333334,
       "lon": 120.93333333333334,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "橫嶺山",
+      "homonym": false,
       "dates": [
         "2023-07-01"
       ],
@@ -4884,6 +5611,9 @@
       "lat": 24.233333333333334,
       "lon": 120.93333333333334,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "沙蓮山",
+      "homonym": false,
       "dates": [
         "2023-07-01"
       ],
@@ -4902,6 +5632,9 @@
       "lat": 25.1,
       "lon": 121.86666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "半屏山",
+      "homonym": false,
       "dates": [
         "2023-11-18",
         "2023-08-05"
@@ -4925,6 +5658,9 @@
       "lat": 25.166666666666668,
       "lon": 121.5,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "面天山",
+      "homonym": false,
       "dates": [
         "2026-06-20",
         "2025-12-14",
@@ -4958,6 +5694,9 @@
       "lat": 25.166666666666668,
       "lon": 121.5,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "向天山",
+      "homonym": false,
       "dates": [
         "2026-06-20",
         "2025-12-14",
@@ -4991,6 +5730,9 @@
       "lat": 25.166666666666668,
       "lon": 121.51666666666667,
       "small": true,
+      "identity_county": "台北市",
+      "place_key": "大屯山",
+      "homonym": false,
       "dates": [
         "2024-10-05",
         "2023-09-16"
@@ -5016,6 +5758,9 @@
       "lat": 25.166666666666668,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "大屯山南峰",
+      "homonym": false,
       "dates": [
         "2023-09-30"
       ],
@@ -5034,6 +5779,9 @@
       "lat": 25.166666666666668,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "大屯山西峰",
+      "homonym": false,
       "dates": [
         "2023-09-30"
       ],
@@ -5052,6 +5800,9 @@
       "lat": 25.166666666666668,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "小屯山",
+      "homonym": false,
       "dates": [
         "2023-09-30"
       ],
@@ -5070,6 +5821,9 @@
       "lat": 25.166666666666668,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "中正山北峰",
+      "homonym": false,
       "dates": [
         "2023-09-30"
       ],
@@ -5088,6 +5842,9 @@
       "lat": 24.466666666666665,
       "lon": 120.73333333333333,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "圓子山",
+      "homonym": false,
       "dates": [
         "2023-10-21"
       ],
@@ -5106,6 +5863,9 @@
       "lat": 25.0,
       "lon": 121.4,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "大青坑崙",
+      "homonym": false,
       "dates": [
         "2026-05-23",
         "2023-11-04"
@@ -5128,6 +5888,9 @@
       "lat": 25.0,
       "lon": 121.4,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "青龍嶺",
+      "homonym": false,
       "dates": [
         "2026-05-23",
         "2023-11-04"
@@ -5151,6 +5914,9 @@
       "lat": 25.0,
       "lon": 121.4,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "大同山",
+      "homonym": false,
       "dates": [
         "2026-12-05",
         "2023-11-04"
@@ -5174,6 +5940,9 @@
       "lat": 25.0,
       "lon": 121.4,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "三角埔頂山",
+      "homonym": false,
       "dates": [
         "2026-12-05",
         "2023-11-04"
@@ -5197,6 +5966,9 @@
       "lat": 24.65,
       "lon": 120.86666666666666,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "菜瓜窩山",
+      "homonym": false,
       "dates": [
         "2023-11-11"
       ],
@@ -5215,6 +5987,9 @@
       "lat": 24.65,
       "lon": 120.86666666666666,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "造橋口山",
+      "homonym": false,
       "dates": [
         "2023-11-11"
       ],
@@ -5233,6 +6008,9 @@
       "lat": 24.716666666666665,
       "lon": 121.06666666666666,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "新具庒山",
+      "homonym": false,
       "dates": [
         "2023-12-16"
       ],
@@ -5251,6 +6029,9 @@
       "lat": 24.733333333333334,
       "lon": 121.06666666666666,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "樹杞林山",
+      "homonym": false,
       "dates": [
         "2023-12-16"
       ],
@@ -5269,6 +6050,9 @@
       "lat": 24.716666666666665,
       "lon": 121.08333333333333,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "員崠子山",
+      "homonym": false,
       "dates": [
         "2023-12-16"
       ],
@@ -5287,6 +6071,9 @@
       "lat": 24.383333333333333,
       "lon": 120.91666666666667,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "細道邦山",
+      "homonym": false,
       "dates": [
         "2023-12-23"
       ],
@@ -5305,6 +6092,9 @@
       "lat": 24.383333333333333,
       "lon": 120.9,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "細道邦山南峰",
+      "homonym": false,
       "dates": [
         "2023-12-23"
       ],
@@ -5323,6 +6113,10 @@
       "lat": 25.166666666666668,
       "lon": 121.5,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "向天池山",
+      "county_warning": "原始 Excel 縣市不一致：累積清單 台北市、到訪地點 新北市；兩表各只有一筆，且山名、標高及座標相同。請確認 A 欄。",
+      "homonym": false,
       "dates": [
         "2024-02-12"
       ],
@@ -5341,6 +6135,9 @@
       "lat": 25.166666666666668,
       "lon": 121.5,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "火燒山",
+      "homonym": false,
       "dates": [
         "2024-02-12"
       ],
@@ -5359,6 +6156,9 @@
       "lat": 24.616666666666667,
       "lon": 121.08333333333333,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "鵝公髻山東北峰",
+      "homonym": false,
       "dates": [
         "2024-02-25"
       ],
@@ -5377,6 +6177,9 @@
       "lat": 24.85,
       "lon": 121.53333333333333,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "美鹿山南峰",
+      "homonym": false,
       "dates": [
         "2024-03-09"
       ],
@@ -5395,6 +6198,9 @@
       "lat": 24.866666666666667,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "高腰山",
+      "homonym": false,
       "dates": [
         "2024-03-09"
       ],
@@ -5413,6 +6219,9 @@
       "lat": 24.85,
       "lon": 121.53333333333333,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "美鹿山",
+      "homonym": false,
       "dates": [
         "2024-03-09"
       ],
@@ -5431,6 +6240,9 @@
       "lat": 24.183333333333334,
       "lon": 120.8,
       "small": true,
+      "identity_county": "台中市",
+      "place_key": "頭嵙山",
+      "homonym": false,
       "dates": [
         "2024-05-18"
       ],
@@ -5450,6 +6262,9 @@
       "lat": 25.15,
       "lon": 121.78333333333333,
       "small": true,
+      "identity_county": "基隆市",
+      "place_key": "槓子寮山",
+      "homonym": false,
       "dates": [
         "2024-06-22"
       ],
@@ -5469,6 +6284,9 @@
       "lat": 25.15,
       "lon": 121.55,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "紗帽山",
+      "homonym": false,
       "dates": [
         "2024-07-06"
       ],
@@ -5487,6 +6305,9 @@
       "lat": 25.116666666666667,
       "lon": 121.85,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "基隆山西峰",
+      "homonym": false,
       "dates": [
         "2024-07-27"
       ],
@@ -5505,6 +6326,9 @@
       "lat": 25.116666666666667,
       "lon": 121.88333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "南子吝山",
+      "homonym": false,
       "dates": [
         "2026-08-29",
         "2024-07-27"
@@ -5528,6 +6352,9 @@
       "lat": 25.066666666666666,
       "lon": 121.86666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "石笋山",
+      "homonym": false,
       "dates": [
         "2024-08-03"
       ],
@@ -5546,6 +6373,9 @@
       "lat": 25.066666666666666,
       "lon": 121.86666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "石笋山東南峰",
+      "homonym": false,
       "dates": [
         "2024-08-03"
       ],
@@ -5564,6 +6394,9 @@
       "lat": 24.683333333333334,
       "lon": 121.26666666666667,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "大混山",
+      "homonym": false,
       "dates": [
         "2024-08-24"
       ],
@@ -5582,6 +6415,9 @@
       "lat": 24.833333333333332,
       "lon": 121.95,
       "small": false,
+      "identity_county": "宜蘭縣",
+      "place_key": "龜山島山",
+      "homonym": false,
       "dates": [
         "2024-09-28"
       ],
@@ -5600,6 +6436,9 @@
       "lat": 25.183333333333334,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "大屯山北峰",
+      "homonym": false,
       "dates": [
         "2024-10-05"
       ],
@@ -5618,6 +6457,9 @@
       "lat": 24.966666666666665,
       "lon": 121.9,
       "small": false,
+      "identity_county": "宜蘭縣",
+      "place_key": "福德山",
+      "homonym": false,
       "dates": [
         "2026-05-30",
         "2024-10-12",
@@ -5646,6 +6488,9 @@
       "lat": 24.75,
       "lon": 121.11666666666666,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "石壁潭山",
+      "homonym": false,
       "dates": [
         "2025-08-31",
         "2024-10-26"
@@ -5669,6 +6514,9 @@
       "lat": 24.566666666666666,
       "lon": 120.71666666666667,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "白沙屯山",
+      "homonym": false,
       "dates": [
         "2024-11-09"
       ],
@@ -5687,6 +6535,9 @@
       "lat": 24.6,
       "lon": 120.73333333333333,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "崎頂(半天寮山)",
+      "homonym": false,
       "dates": [
         "2024-11-09"
       ],
@@ -5704,6 +6555,9 @@
       "lat": 24.516666666666666,
       "lon": 121.01666666666667,
       "small": true,
+      "identity_county": "苗栗縣",
+      "place_key": "加里山",
+      "homonym": false,
       "dates": [
         "2025-11-29"
       ],
@@ -5723,6 +6577,9 @@
       "lat": 24.216666666666665,
       "lon": 120.75,
       "small": true,
+      "identity_county": "台中市",
+      "place_key": "聚興山",
+      "homonym": false,
       "dates": [
         "2024-12-14"
       ],
@@ -5742,6 +6599,9 @@
       "lat": 25.0,
       "lon": 121.33333333333333,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "虎頭山西峰",
+      "homonym": false,
       "dates": [
         "2025-01-12"
       ],
@@ -5760,6 +6620,9 @@
       "lat": 25.016666666666666,
       "lon": 121.33333333333333,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "福頭山",
+      "homonym": false,
       "dates": [
         "2025-01-12"
       ],
@@ -5778,6 +6641,9 @@
       "lat": 25.033333333333335,
       "lon": 121.31666666666666,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "水汴頭山",
+      "homonym": false,
       "dates": [
         "2025-01-12"
       ],
@@ -5796,6 +6662,9 @@
       "lat": 25.033333333333335,
       "lon": 121.31666666666666,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "鳳岩山",
+      "homonym": false,
       "dates": [
         "2025-01-12"
       ],
@@ -5814,18 +6683,16 @@
       "lat": 25.016666666666666,
       "lon": 121.33333333333333,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "王公坑山|桃園市",
+      "homonym": true,
       "dates": [
-        "2025-04-03",
         "2025-01-12"
       ],
       "date_sources": {
         "2025-01-12": [
           "B52的登山記錄!209",
           "累積攀登山岳清單及次數!203"
-        ],
-        "2025-04-03": [
-          "B52的登山記錄!218",
-          "累積攀登山岳清單及次數!222"
         ]
       }
     },
@@ -5837,6 +6704,9 @@
       "lat": 25.016666666666666,
       "lon": 121.33333333333333,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "王公坑山東峰",
+      "homonym": false,
       "dates": [
         "2025-01-12"
       ],
@@ -5855,6 +6725,9 @@
       "lat": 25.016666666666666,
       "lon": 121.33333333333333,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "新路坑山北峰",
+      "homonym": false,
       "dates": [
         "2025-01-12"
       ],
@@ -5872,6 +6745,9 @@
       "lat": 25.0,
       "lon": 121.33333333333333,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "新路坑山(龜崙山)",
+      "homonym": false,
       "dates": [
         "2025-01-12"
       ],
@@ -5889,6 +6765,9 @@
       "lat": 24.85,
       "lon": 121.76666666666667,
       "small": false,
+      "identity_county": "宜蘭縣",
+      "place_key": "鵲子山東北峰",
+      "homonym": false,
       "dates": [
         "2025-01-18"
       ],
@@ -5907,6 +6786,9 @@
       "lat": 24.85,
       "lon": 121.76666666666667,
       "small": true,
+      "identity_county": "宜蘭縣",
+      "place_key": "鵲子山",
+      "homonym": false,
       "dates": [
         "2025-01-18"
       ],
@@ -5926,6 +6808,9 @@
       "lat": 25.116666666666667,
       "lon": 121.5,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "東華山",
+      "homonym": false,
       "dates": [
         "2025-01-30"
       ],
@@ -5944,6 +6829,9 @@
       "lat": 25.116666666666667,
       "lon": 121.5,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "奇岩山西峰",
+      "homonym": false,
       "dates": [
         "2025-01-30"
       ],
@@ -5962,6 +6850,9 @@
       "lat": 25.116666666666667,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "奇岩山",
+      "homonym": false,
       "dates": [
         "2025-01-30"
       ],
@@ -5980,6 +6871,9 @@
       "lat": 25.133333333333333,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "唭哩岸山西南峰",
+      "homonym": false,
       "dates": [
         "2025-01-30"
       ],
@@ -5997,6 +6891,9 @@
       "lat": 25.133333333333333,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "唭哩岸山",
+      "homonym": false,
       "dates": [
         "2025-01-30"
       ],
@@ -6015,6 +6912,9 @@
       "lat": 25.133333333333333,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "軍艦岩",
+      "homonym": false,
       "dates": [
         "2025-01-30"
       ],
@@ -6033,6 +6933,9 @@
       "lat": 25.133333333333333,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "八頭山",
+      "homonym": false,
       "dates": [
         "2025-01-30"
       ],
@@ -6051,6 +6954,9 @@
       "lat": 25.133333333333333,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "湯守岩",
+      "homonym": false,
       "dates": [
         "2025-01-30"
       ],
@@ -6069,6 +6975,9 @@
       "lat": 25.133333333333333,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "大師岩",
+      "homonym": false,
       "dates": [
         "2025-01-30"
       ],
@@ -6087,6 +6996,9 @@
       "lat": 25.133333333333333,
       "lon": 121.5,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "丹鳳山",
+      "homonym": false,
       "dates": [
         "2025-01-30"
       ],
@@ -6105,6 +7017,9 @@
       "lat": 24.133333333333333,
       "lon": 120.75,
       "small": true,
+      "identity_county": "台中市",
+      "place_key": "三汀山",
+      "homonym": false,
       "dates": [
         "2025-02-08"
       ],
@@ -6124,6 +7039,9 @@
       "lat": 24.95,
       "lon": 121.41666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "大暖尖山",
+      "homonym": false,
       "dates": [
         "2025-03-01"
       ],
@@ -6142,6 +7060,9 @@
       "lat": 23.483333333333334,
       "lon": 120.83333333333333,
       "small": false,
+      "identity_county": "嘉義縣",
+      "place_key": "特富野古道",
+      "homonym": false,
       "dates": [
         "2024-08-17"
       ],
@@ -6159,6 +7080,9 @@
       "lat": 24.816666666666666,
       "lon": 121.45,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "滿月圓瀑布群",
+      "homonym": false,
       "dates": [
         "2022-07-16"
       ],
@@ -6176,6 +7100,9 @@
       "lat": 25.066666666666666,
       "lon": 121.8,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "三貂嶺越嶺猴硐",
+      "homonym": false,
       "dates": [
         "2022-07-23"
       ],
@@ -6195,6 +7122,9 @@
       "lat": 24.35,
       "lon": 120.98333333333333,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "麻必浩林道二刷",
+      "homonym": false,
       "dates": [
         "2022-11-05"
       ],
@@ -6212,6 +7142,9 @@
       "lat": 25.066666666666666,
       "lon": 121.4,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "老公崎+新林步道",
+      "homonym": false,
       "dates": [
         "2023-02-04"
       ],
@@ -6229,6 +7162,9 @@
       "lat": 24.883333333333333,
       "lon": 121.05,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "湖口老街",
+      "homonym": false,
       "dates": [
         "2023-02-25"
       ],
@@ -6246,6 +7182,9 @@
       "lat": 24.85,
       "lon": 121.25,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "三坑老街",
+      "homonym": false,
       "dates": [
         "2023-03-04"
       ],
@@ -6263,6 +7202,9 @@
       "lat": 24.8,
       "lon": 121.21666666666667,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "十寮山",
+      "homonym": false,
       "dates": [
         "2023-03-18"
       ],
@@ -6280,6 +7222,9 @@
       "lat": 24.666666666666668,
       "lon": 120.98333333333333,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "十二寮步道+峨嵋湖環湖步道",
+      "homonym": false,
       "dates": [
         "2023-05-13"
       ],
@@ -6297,6 +7242,9 @@
       "lat": 25.3,
       "lon": 121.53333333333333,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "富貴角",
+      "homonym": false,
       "dates": [
         "2023-06-03"
       ],
@@ -6314,6 +7262,9 @@
       "lat": 25.0,
       "lon": 122.0,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "三貂角",
+      "homonym": false,
       "dates": [
         "2023-06-03"
       ],
@@ -6331,6 +7282,9 @@
       "lat": 25.133333333333333,
       "lon": 121.91666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "鼻頭角",
+      "homonym": false,
       "dates": [
         "2023-06-03"
       ],
@@ -6348,6 +7302,9 @@
       "lat": 24.916666666666668,
       "lon": 121.41666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "三峽紫微保甲路步道",
+      "homonym": false,
       "dates": [
         "2023-06-23"
       ],
@@ -6365,6 +7322,9 @@
       "lat": 24.833333333333332,
       "lon": 121.65,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "桶後越嶺步道",
+      "homonym": false,
       "dates": [
         "2023-07-08"
       ],
@@ -6382,6 +7342,9 @@
       "lat": 25.033333333333335,
       "lon": 121.76666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "望古瀑布",
+      "homonym": false,
       "dates": [
         "2023-07-29"
       ],
@@ -6399,6 +7362,9 @@
       "lat": 25.033333333333335,
       "lon": 121.75,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "嶺腳瀑布",
+      "homonym": false,
       "dates": [
         "2023-07-29"
       ],
@@ -6416,6 +7382,9 @@
       "lat": 25.05,
       "lon": 121.85,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "三貂嶺生態友善隧道",
+      "homonym": false,
       "dates": [
         "2023-09-09"
       ],
@@ -6433,6 +7402,9 @@
       "lat": 25.083333333333332,
       "lon": 121.85,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "不厭亭",
+      "homonym": false,
       "dates": [
         "2023-09-09"
       ],
@@ -6450,6 +7422,9 @@
       "lat": 25.1,
       "lon": 121.86666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "九份無敵海景步道",
+      "homonym": false,
       "dates": [
         "2023-09-09"
       ],
@@ -6467,6 +7442,9 @@
       "lat": 24.85,
       "lon": 121.11666666666666,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "蓮華山步道群",
+      "homonym": false,
       "dates": [
         "2023-10-10"
       ],
@@ -6484,6 +7462,9 @@
       "lat": 24.65,
       "lon": 120.96666666666667,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "山塘背步道",
+      "homonym": false,
       "dates": [
         "2023-10-14"
       ],
@@ -6501,6 +7482,9 @@
       "lat": 24.45,
       "lon": 120.75,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "挑鹽古道",
+      "homonym": false,
       "dates": [
         "2023-10-21"
       ],
@@ -6519,6 +7503,9 @@
       "lat": 24.316666666666666,
       "lon": 120.81666666666666,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "樟之細路-卓蘭段",
+      "homonym": false,
       "dates": [
         "2023-11-25"
       ],
@@ -6536,6 +7523,9 @@
       "lat": 25.016666666666666,
       "lon": 121.71666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "菁桐古道",
+      "homonym": false,
       "dates": [
         "2023-12-09"
       ],
@@ -6553,6 +7543,9 @@
       "lat": 24.466666666666665,
       "lon": 120.8,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "銅鑼炮仗花公園",
+      "homonym": false,
       "dates": [
         "2024-02-17"
       ],
@@ -6570,6 +7563,9 @@
       "lat": 23.833333333333332,
       "lon": 120.61666666666666,
       "small": false,
+      "identity_county": "彰化縣",
+      "place_key": "彰化二水坑內坑賞黃花風鈴木",
+      "homonym": false,
       "dates": [
         "2024-03-03"
       ],
@@ -6587,6 +7583,9 @@
       "lat": 24.15,
       "lon": 120.55,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "大肚萬里長城步道",
+      "homonym": false,
       "dates": [
         "2024-03-16"
       ],
@@ -6604,6 +7603,9 @@
       "lat": 24.316666666666666,
       "lon": 120.55,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "高美濕地",
+      "homonym": false,
       "dates": [
         "2024-03-16"
       ],
@@ -6621,6 +7623,9 @@
       "lat": 25.266666666666666,
       "lon": 121.53333333333333,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "石門貝殼新廟",
+      "homonym": false,
       "dates": [
         "2024-04-05"
       ],
@@ -6638,6 +7643,9 @@
       "lat": 25.3,
       "lon": 121.55,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "老梅綠石槽",
+      "homonym": false,
       "dates": [
         "2024-04-05"
       ],
@@ -6655,6 +7663,9 @@
       "lat": 25.166666666666668,
       "lon": 121.71666666666667,
       "small": false,
+      "identity_county": "基隆市",
+      "place_key": "外木山情人湖濱海步道",
+      "homonym": false,
       "dates": [
         "2024-04-13"
       ],
@@ -6672,6 +7683,9 @@
       "lat": 25.2,
       "lon": 121.56666666666666,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "鹿角坑生態保護區",
+      "homonym": false,
       "dates": [
         "2024-04-20"
       ],
@@ -6689,6 +7703,9 @@
       "lat": 25.15,
       "lon": 121.8,
       "small": false,
+      "identity_county": "基隆市",
+      "place_key": "八斗子漁港",
+      "homonym": false,
       "dates": [
         "2024-05-04"
       ],
@@ -6706,6 +7723,9 @@
       "lat": 25.133333333333333,
       "lon": 121.8,
       "small": false,
+      "identity_county": "基隆市",
+      "place_key": "容軒步道",
+      "homonym": false,
       "dates": [
         "2024-05-04"
       ],
@@ -6723,6 +7743,9 @@
       "lat": 25.15,
       "lon": 121.8,
       "small": false,
+      "identity_county": "基隆市",
+      "place_key": "望幽谷",
+      "homonym": false,
       "dates": [
         "2026-07-04",
         "2024-05-04"
@@ -6744,6 +7767,9 @@
       "lat": 24.75,
       "lon": 121.6,
       "small": false,
+      "identity_county": "宜蘭縣",
+      "place_key": "福山植物園",
+      "homonym": false,
       "dates": [
         "2024-05-11"
       ],
@@ -6761,6 +7787,9 @@
       "lat": 24.85,
       "lon": 121.46666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "熊空林道",
+      "homonym": false,
       "dates": [
         "2024-06-29"
       ],
@@ -6778,6 +7807,9 @@
       "lat": 25.166666666666668,
       "lon": 121.76666666666667,
       "small": false,
+      "identity_county": "基隆市",
+      "place_key": "和平島地質公園+阿拉寶灣",
+      "homonym": false,
       "dates": [
         "2024-07-13"
       ],
@@ -6795,6 +7827,9 @@
       "lat": 25.25,
       "lon": 121.56666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "青山瀑布步道",
+      "homonym": false,
       "dates": [
         "2024-07-20"
       ],
@@ -6812,6 +7847,9 @@
       "lat": 25.233333333333334,
       "lon": 121.56666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "尖山湖步道",
+      "homonym": false,
       "dates": [
         "2024-07-20"
       ],
@@ -6829,6 +7867,9 @@
       "lat": 25.016666666666666,
       "lon": 121.95,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "福卯古道(福隆-隆隆山鞍部-卯澳漁村)",
+      "homonym": false,
       "dates": [
         "2024-08-31"
       ],
@@ -6847,6 +7888,9 @@
       "lat": 24.55,
       "lon": 120.78333333333333,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "龍王峽谷",
+      "homonym": false,
       "dates": [
         "2024-11-23"
       ],
@@ -6864,6 +7908,9 @@
       "lat": 24.833333333333332,
       "lon": 121.05,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "文山步道",
+      "homonym": false,
       "dates": [
         "2024-11-23"
       ],
@@ -6881,6 +7928,9 @@
       "lat": 24.616666666666667,
       "lon": 120.96666666666667,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "三灣落羽松秘境",
+      "homonym": false,
       "dates": [
         "2024-12-07"
       ],
@@ -6898,6 +7948,9 @@
       "lat": 24.616666666666667,
       "lon": 120.95,
       "small": false,
+      "identity_county": "苗栗縣",
+      "place_key": "楓之谷",
+      "homonym": false,
       "dates": [
         "2024-12-07"
       ],
@@ -6915,6 +7968,9 @@
       "lat": 25.1,
       "lon": 121.63333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "拱北殿賞楓",
+      "homonym": false,
       "dates": [
         "2024-12-27",
         "2023-12-30"
@@ -6936,6 +7992,9 @@
       "lat": 24.816666666666666,
       "lon": 121.23333333333333,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "石門水庫",
+      "homonym": false,
       "dates": [
         "2024-12-29"
       ],
@@ -6953,6 +8012,9 @@
       "lat": 24.9,
       "lon": 121.3,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "月眉濕地公園",
+      "homonym": false,
       "dates": [
         "2024-12-29"
       ],
@@ -6970,6 +8032,9 @@
       "lat": 25.083333333333332,
       "lon": 121.35,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "林口森林步道",
+      "homonym": false,
       "dates": [
         "2025-01-04"
       ],
@@ -6987,6 +8052,9 @@
       "lat": 24.883333333333333,
       "lon": 121.13333333333334,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "秀才步道",
+      "homonym": false,
       "dates": [
         "2025-01-25"
       ],
@@ -7004,6 +8072,9 @@
       "lat": 24.85,
       "lon": 121.1,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "九福步道",
+      "homonym": false,
       "dates": [
         "2025-01-25"
       ],
@@ -7021,6 +8092,9 @@
       "lat": 24.866666666666667,
       "lon": 120.98333333333333,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "鳳崎落日步道",
+      "homonym": false,
       "dates": [
         "2021-11-13"
       ],
@@ -7039,6 +8113,9 @@
       "lat": 24.966666666666665,
       "lon": 121.71666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "獅公髻尾山",
+      "homonym": false,
       "dates": [
         "2025-03-22"
       ],
@@ -7057,6 +8134,9 @@
       "lat": 23.616666666666667,
       "lon": 120.41666666666667,
       "small": false,
+      "identity_county": "嘉義縣",
+      "place_key": "陳井寮黃花風鈴木",
+      "homonym": false,
       "dates": [
         "2025-03-15"
       ],
@@ -7074,6 +8154,9 @@
       "lat": 23.383333333333333,
       "lon": 120.4,
       "small": false,
+      "identity_county": "台南市",
+      "place_key": "林初埤木棉道",
+      "homonym": false,
       "dates": [
         "2025-03-15"
       ],
@@ -7091,15 +8174,13 @@
       "lat": 24.916666666666668,
       "lon": 121.38333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "王公坑山|新北市",
+      "homonym": true,
       "dates": [
-        "2025-04-03",
-        "2025-01-12"
+        "2025-04-03"
       ],
       "date_sources": {
-        "2025-01-12": [
-          "B52的登山記錄!209",
-          "累積攀登山岳清單及次數!203"
-        ],
         "2025-04-03": [
           "B52的登山記錄!218",
           "累積攀登山岳清單及次數!222"
@@ -7114,6 +8195,9 @@
       "lat": 24.983333333333334,
       "lon": 121.36666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "福源山",
+      "homonym": false,
       "dates": [
         "2025-12-06",
         "2025-04-05"
@@ -7137,6 +8221,9 @@
       "lat": 24.983333333333334,
       "lon": 121.36666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "圳頭山",
+      "homonym": false,
       "dates": [
         "2025-04-05"
       ],
@@ -7155,18 +8242,16 @@
       "lat": 24.966666666666665,
       "lon": 121.35,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "忠義山|新北市",
+      "homonym": true,
       "dates": [
-        "2026-04-05",
         "2025-04-05"
       ],
       "date_sources": {
         "2025-04-05": [
           "B52的登山記錄!219",
           "累積攀登山岳清單及次數!225"
-        ],
-        "2026-04-05": [
-          "B52的登山記錄!270",
-          "累積攀登山岳清單及次數!268"
         ]
       }
     },
@@ -7178,6 +8263,9 @@
       "lat": 24.966666666666665,
       "lon": 121.35,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "觀景山",
+      "homonym": false,
       "dates": [
         "2025-04-05"
       ],
@@ -7196,6 +8284,9 @@
       "lat": 24.966666666666665,
       "lon": 121.36666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "樟埔坑山",
+      "homonym": false,
       "dates": [
         "2025-04-05"
       ],
@@ -7214,6 +8305,9 @@
       "lat": 25.133333333333333,
       "lon": 121.43333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "占山(尖山)",
+      "homonym": false,
       "dates": [
         "2025-04-13"
       ],
@@ -7231,6 +8325,9 @@
       "lat": 25.133333333333333,
       "lon": 121.43333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "鷹仔尖",
+      "homonym": false,
       "dates": [
         "2025-06-14",
         "2025-04-13"
@@ -7253,6 +8350,9 @@
       "lat": 25.133333333333333,
       "lon": 121.43333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "潮音二尖",
+      "homonym": false,
       "dates": [
         "2025-04-13"
       ],
@@ -7271,6 +8371,9 @@
       "lat": 25.133333333333333,
       "lon": 121.43333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "潮音一尖",
+      "homonym": false,
       "dates": [
         "2025-04-13"
       ],
@@ -7289,20 +8392,19 @@
       "lat": 23.566666666666666,
       "lon": 120.6,
       "small": false,
+      "identity_county": "嘉義縣",
+      "place_key": "太平山|嘉義縣",
+      "homonym": true,
       "dates": [
-        "2026-01-31",
         "2025-04-27"
       ],
       "date_sources": {
         "2025-04-27": [
           "B52的登山記錄!222",
           "累積攀登山岳清單及次數!232"
-        ],
-        "2026-01-31": [
-          "B52的登山記錄!262",
-          "累積攀登山岳清單及次數!259"
         ]
-      }
+      },
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "v284",
@@ -7312,6 +8414,9 @@
       "lat": 23.566666666666666,
       "lon": 120.6,
       "small": true,
+      "identity_county": "嘉義縣",
+      "place_key": "梨子脚山",
+      "homonym": false,
       "dates": [
         "2025-04-27"
       ],
@@ -7331,6 +8436,9 @@
       "lat": 23.566666666666666,
       "lon": 120.61666666666666,
       "small": false,
+      "identity_county": "嘉義縣",
+      "place_key": "馬鞍山",
+      "homonym": false,
       "dates": [
         "2025-04-27"
       ],
@@ -7349,6 +8457,9 @@
       "lat": 23.583333333333332,
       "lon": 120.61666666666666,
       "small": false,
+      "identity_county": "嘉義縣",
+      "place_key": "二尖山",
+      "homonym": false,
       "dates": [
         "2025-04-27"
       ],
@@ -7367,6 +8478,9 @@
       "lat": 23.583333333333332,
       "lon": 120.61666666666666,
       "small": true,
+      "identity_county": "雲林縣",
+      "place_key": "雲嘉大尖山",
+      "homonym": false,
       "dates": [
         "2025-04-27"
       ],
@@ -7386,6 +8500,9 @@
       "lat": 24.133333333333333,
       "lon": 121.28333333333333,
       "small": false,
+      "identity_county": "南投縣",
+      "place_key": "合歡山東峰",
+      "homonym": false,
       "dates": [
         "2025-05-03"
       ],
@@ -7403,35 +8520,19 @@
       "lat": 24.816666666666666,
       "lon": 121.23333333333333,
       "small": false,
+      "identity_county": "花蓮縣",
+      "place_key": "石門山|花蓮縣",
+      "homonym": true,
       "dates": [
-        "2026-01-31",
-        "2026-01-13",
-        "2025-05-03",
-        "2024-08-10",
-        "2021-01-30"
+        "2025-05-03"
       ],
       "date_sources": {
-        "2021-01-30": [
-          "B52的登山記錄!28",
-          "累積攀登山岳清單及次數!55",
-          "苗栗(含)以北!H26"
-        ],
-        "2024-08-10": [
-          "B52的登山記錄!183",
-          "累積攀登山岳清單及次數!55",
-          "苗栗(含)以北!H26"
-        ],
-        "2026-01-13": [
-          "累積攀登山岳清單及次數!55"
-        ],
         "2025-05-03": [
           "B52的登山記錄!223",
           "累積攀登山岳清單及次數!238"
-        ],
-        "2026-01-31": [
-          "B52的登山記錄!262"
         ]
-      }
+      },
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "v290",
@@ -7441,6 +8542,9 @@
       "lat": 24.816666666666666,
       "lon": 121.33333333333333,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "枕頭山",
+      "homonym": false,
       "dates": [
         "2025-05-17"
       ],
@@ -7459,6 +8563,9 @@
       "lat": 24.816666666666666,
       "lon": 121.31666666666666,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "枕頭山西峰",
+      "homonym": false,
       "dates": [
         "2025-05-17"
       ],
@@ -7477,6 +8584,9 @@
       "lat": 24.75,
       "lon": 121.05,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "寶山水庫西峰",
+      "homonym": false,
       "dates": [
         "2025-05-30"
       ],
@@ -7495,6 +8605,9 @@
       "lat": 24.75,
       "lon": 121.05,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "寶山水庫東峰",
+      "homonym": false,
       "dates": [
         "2025-05-30"
       ],
@@ -7513,6 +8626,9 @@
       "lat": 24.75,
       "lon": 121.05,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "寶山水庫中峰",
+      "homonym": false,
       "dates": [
         "2025-05-30"
       ],
@@ -7531,6 +8647,9 @@
       "lat": 24.75,
       "lon": 121.05,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "寶山水庫西北峰",
+      "homonym": false,
       "dates": [
         "2025-05-30"
       ],
@@ -7549,6 +8668,9 @@
       "lat": 24.75,
       "lon": 121.05,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "寶山水庫中西峰",
+      "homonym": false,
       "dates": [
         "2025-05-30"
       ],
@@ -7567,6 +8689,9 @@
       "lat": 24.166666666666668,
       "lon": 120.73333333333333,
       "small": true,
+      "identity_county": "台中市",
+      "place_key": "南觀音山",
+      "homonym": false,
       "dates": [
         "2025-07-19"
       ],
@@ -7586,6 +8711,9 @@
       "lat": 24.766666666666666,
       "lon": 121.13333333333334,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "牛欄窩山",
+      "homonym": false,
       "dates": [
         "2025-08-31"
       ],
@@ -7604,6 +8732,9 @@
       "lat": 24.85,
       "lon": 121.73333333333333,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "聖母峰",
+      "homonym": false,
       "dates": [
         "2025-09-13"
       ],
@@ -7622,6 +8753,9 @@
       "lat": 25.033333333333335,
       "lon": 121.71666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "石筍尖",
+      "homonym": false,
       "dates": [
         "2025-09-28"
       ],
@@ -7640,6 +8774,9 @@
       "lat": 25.033333333333335,
       "lon": 121.75,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "嶺脚寮山",
+      "homonym": false,
       "dates": [
         "2025-10-18"
       ],
@@ -7658,6 +8795,9 @@
       "lat": 24.9,
       "lon": 121.83333333333333,
       "small": false,
+      "identity_county": "宜蘭縣",
+      "place_key": "太和山",
+      "homonym": false,
       "dates": [
         "2025-09-20"
       ],
@@ -7676,13 +8816,15 @@
       "lat": 24.866666666666667,
       "lon": 121.73333333333333,
       "small": true,
+      "identity_county": "新北市",
+      "place_key": "三角崙山",
+      "homonym": false,
       "dates": [
         "2025-09-13"
       ],
       "date_sources": {
         "2025-09-13": [
           "B52的登山記錄!240",
-          "東部及外島!H3",
           "累積攀登山岳清單及次數!251"
         ]
       }
@@ -7695,6 +8837,9 @@
       "lat": 24.766666666666666,
       "lon": 121.15,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "雞寮坑山",
+      "homonym": false,
       "dates": [
         "2025-11-01"
       ],
@@ -7713,6 +8858,9 @@
       "lat": 24.516666666666666,
       "lon": 121.01666666666667,
       "small": true,
+      "identity_county": "苗栗縣",
+      "place_key": "加里山",
+      "homonym": false,
       "dates": [
         "2025-11-29"
       ],
@@ -7732,6 +8880,9 @@
       "lat": 24.816666666666666,
       "lon": 121.25,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "新溪洲山",
+      "homonym": false,
       "dates": [
         "2025-12-27"
       ],
@@ -7750,6 +8901,9 @@
       "lat": 24.233333333333334,
       "lon": 120.96666666666667,
       "small": true,
+      "identity_county": "台中市",
+      "place_key": "稍來山",
+      "homonym": false,
       "dates": [
         "2026-01-01"
       ],
@@ -7769,6 +8923,9 @@
       "lat": 24.266666666666666,
       "lon": 121.03333333333333,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "平石山西北峰",
+      "homonym": false,
       "dates": [
         "2026-01-01"
       ],
@@ -7787,6 +8944,9 @@
       "lat": 25.083333333333332,
       "lon": 121.85,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "三貂崙",
+      "homonym": false,
       "dates": [
         "2026-01-10"
       ],
@@ -7805,6 +8965,9 @@
       "lat": 25.133333333333333,
       "lon": 121.41666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "牛港稜山",
+      "homonym": false,
       "dates": [
         "2026-01-17"
       ],
@@ -7823,20 +8986,19 @@
       "lat": 23.566666666666666,
       "lon": 120.6,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "太平山|桃園市",
+      "homonym": true,
       "dates": [
-        "2026-01-31",
-        "2025-04-27"
+        "2026-01-31"
       ],
       "date_sources": {
-        "2025-04-27": [
-          "B52的登山記錄!222",
-          "累積攀登山岳清單及次數!232"
-        ],
         "2026-01-31": [
           "B52的登山記錄!262",
           "累積攀登山岳清單及次數!259"
         ]
-      }
+      },
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "v312",
@@ -7846,6 +9008,9 @@
       "lat": 24.816666666666666,
       "lon": 121.15,
       "small": false,
+      "identity_county": "新竹縣",
+      "place_key": "面埔頂山",
+      "homonym": false,
       "dates": [
         "2026-02-07"
       ],
@@ -7864,6 +9029,9 @@
       "lat": 23.833333333333332,
       "lon": 120.61666666666666,
       "small": false,
+      "identity_county": "彰化縣",
+      "place_key": "大棚山",
+      "homonym": false,
       "dates": [
         "2026-03-07"
       ],
@@ -7882,6 +9050,9 @@
       "lat": 23.816666666666666,
       "lon": 120.65,
       "small": true,
+      "identity_county": "南投縣",
+      "place_key": "松柏坑山",
+      "homonym": false,
       "dates": [
         "2026-03-07"
       ],
@@ -7901,6 +9072,9 @@
       "lat": 25.15,
       "lon": 121.48333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "嗄嘮別山",
+      "homonym": false,
       "dates": [
         "2026-04-05",
         "2022-04-04"
@@ -7922,6 +9096,9 @@
       "lat": 25.116666666666667,
       "lon": 121.73333333333333,
       "small": false,
+      "identity_county": "基隆市",
+      "place_key": "獅球嶺北峰",
+      "homonym": false,
       "dates": [
         "2026-03-14"
       ],
@@ -7940,6 +9117,9 @@
       "lat": 25.116666666666667,
       "lon": 121.73333333333333,
       "small": false,
+      "identity_county": "基隆市",
+      "place_key": "獅球嶺炮臺山",
+      "homonym": false,
       "dates": [
         "2026-03-14"
       ],
@@ -7958,6 +9138,9 @@
       "lat": 25.116666666666667,
       "lon": 121.73333333333333,
       "small": false,
+      "identity_county": "基隆市",
+      "place_key": "獅球嶺山(東炮臺山)",
+      "homonym": false,
       "dates": [
         "2026-03-14"
       ],
@@ -7976,6 +9159,9 @@
       "lat": 25.116666666666667,
       "lon": 121.73333333333333,
       "small": false,
+      "identity_county": "基隆市",
+      "place_key": "獅球嶺西炮臺山",
+      "homonym": false,
       "dates": [
         "2026-03-14"
       ],
@@ -7994,6 +9180,9 @@
       "lat": 24.716666666666665,
       "lon": 121.65,
       "small": false,
+      "identity_county": "宜蘭縣",
+      "place_key": "粗坑山",
+      "homonym": false,
       "dates": [
         "2026-03-28",
         "2026-03-21"
@@ -8015,15 +9204,13 @@
       "lat": 25.15,
       "lon": 121.48333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "忠義山|台北市",
+      "homonym": true,
       "dates": [
-        "2026-04-05",
-        "2025-04-05"
+        "2026-04-05"
       ],
       "date_sources": {
-        "2025-04-05": [
-          "B52的登山記錄!219",
-          "累積攀登山岳清單及次數!225"
-        ],
         "2026-04-05": [
           "B52的登山記錄!270",
           "累積攀登山岳清單及次數!268"
@@ -8038,6 +9225,9 @@
       "lat": 25.15,
       "lon": 121.48333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "嘎嘮別山",
+      "homonym": false,
       "dates": [
         "2026-04-05"
       ],
@@ -8056,6 +9246,9 @@
       "lat": 25.15,
       "lon": 121.48333333333333,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "貴子坑山西峰",
+      "homonym": false,
       "dates": [
         "2026-04-25",
         "2026-04-05"
@@ -8079,6 +9272,9 @@
       "lat": 25.15,
       "lon": 121.5,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "貴子坑山北峰",
+      "homonym": false,
       "dates": [
         "2026-04-25",
         "2026-04-05"
@@ -8102,20 +9298,18 @@
       "lat": 25.166666666666668,
       "lon": 121.48333333333333,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "小坪頂山|新北市",
+      "homonym": true,
       "dates": [
-        "2026-04-05",
-        "2023-01-26"
+        "2026-04-05"
       ],
       "date_sources": {
-        "2023-01-26": [
-          "B52的登山記錄!110",
-          "累積攀登山岳清單及次數!129"
-        ],
         "2026-04-05": [
-          "B52的登山記錄!270",
-          "累積攀登山岳清單及次數!129"
+          "B52的登山記錄!270"
         ]
-      }
+      },
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "v326",
@@ -8125,6 +9319,9 @@
       "lat": 25.15,
       "lon": 121.5,
       "small": false,
+      "identity_county": "台北市",
+      "place_key": "貴子坑山",
+      "homonym": false,
       "dates": [
         "2026-04-25"
       ],
@@ -8143,6 +9340,9 @@
       "lat": 25.116666666666667,
       "lon": 121.86666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "報時山",
+      "homonym": false,
       "dates": [
         "2026-05-01"
       ],
@@ -8161,6 +9361,9 @@
       "lat": 25.05,
       "lon": 121.41666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "瓊仔湖山",
+      "homonym": false,
       "dates": [
         "2026-05-09"
       ],
@@ -8179,6 +9382,9 @@
       "lat": 25.05,
       "lon": 121.41666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "瓊仔湖山北峰",
+      "homonym": false,
       "dates": [
         "2026-05-09"
       ],
@@ -8197,6 +9403,9 @@
       "lat": 25.066666666666666,
       "lon": 121.41666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "尖凍山",
+      "homonym": false,
       "dates": [
         "2026-05-09"
       ],
@@ -8215,6 +9424,9 @@
       "lat": 25.066666666666666,
       "lon": 121.43333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "山脚頂山",
+      "homonym": false,
       "dates": [
         "2026-05-09"
       ],
@@ -8233,13 +9445,15 @@
       "lat": 23.883333333333333,
       "lon": 120.9,
       "small": true,
+      "identity_county": "南投縣",
+      "place_key": "貓囒山",
+      "homonym": false,
       "dates": [
         "2026-06-07"
       ],
       "date_sources": {
         "2026-06-07": [
-          "B52的登山記錄!279",
-          "台中(含)以南!H13"
+          "B52的登山記錄!279"
         ]
       }
     },
@@ -8251,6 +9465,9 @@
       "lat": 23.466666666666665,
       "lon": 120.88333333333334,
       "small": false,
+      "identity_county": "南投縣",
+      "place_key": "鹿林山",
+      "homonym": false,
       "dates": [
         "2026-06-07"
       ],
@@ -8268,6 +9485,9 @@
       "lat": 23.483333333333334,
       "lon": 120.9,
       "small": false,
+      "identity_county": "南投縣",
+      "place_key": "麟趾山",
+      "homonym": false,
       "dates": [
         "2026-06-07"
       ],
@@ -8285,6 +9505,9 @@
       "lat": 25.183333333333334,
       "lon": 121.51666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "菜公坑山",
+      "homonym": false,
       "dates": [
         "2026-06-20"
       ],
@@ -8302,6 +9525,9 @@
       "lat": 25.066666666666666,
       "lon": 121.91666666666667,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "美艷山",
+      "homonym": false,
       "dates": [
         "2026-08-22"
       ],
@@ -8320,27 +9546,19 @@
       "lat": 24.383333333333333,
       "lon": 120.73333333333333,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "火炎山|新北市",
+      "homonym": true,
       "dates": [
-        "2026-08-22",
-        "2025-03-08",
-        "2021-04-17"
+        "2026-08-22"
       ],
       "date_sources": {
-        "2021-04-17": [
-          "B52的登山記錄!40",
-          "累積攀登山岳清單及次數!66",
-          "苗栗(含)以北!H37"
-        ],
-        "2025-03-08": [
-          "B52的登山記錄!215",
-          "累積攀登山岳清單及次數!66",
-          "苗栗(含)以北!H37"
-        ],
         "2026-08-22": [
           "B52的登山記錄!288",
           "累積攀登山岳清單及次數!280"
         ]
-      }
+      },
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "v338",
@@ -8350,6 +9568,9 @@
       "lat": 25.233333333333334,
       "lon": 121.56666666666666,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "土地公嶺",
+      "homonym": false,
       "dates": [
         "2026-10-10"
       ],
@@ -8368,6 +9589,9 @@
       "lat": 24.983333333333334,
       "lon": 121.68333333333334,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "崩山大崙",
+      "homonym": false,
       "dates": [
         "2026-10-17"
       ],
@@ -8386,6 +9610,9 @@
       "lat": 24.966666666666665,
       "lon": 121.7,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "石碇大崙",
+      "homonym": false,
       "dates": [
         "2026-10-17"
       ],
@@ -8404,6 +9631,9 @@
       "lat": 24.916666666666668,
       "lon": 121.45,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "麒麟山",
+      "homonym": false,
       "dates": [
         "2026-11-14"
       ],
@@ -8422,6 +9652,9 @@
       "lat": 24.916666666666668,
       "lon": 121.45,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "三層坪山",
+      "homonym": false,
       "dates": [
         "2026-11-14"
       ],
@@ -8440,6 +9673,9 @@
       "lat": 24.916666666666668,
       "lon": 121.45,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "竹崙山",
+      "homonym": false,
       "dates": [
         "2026-11-14"
       ],
@@ -8458,25 +9694,19 @@
       "lat": 25.116666666666667,
       "lon": 121.58333333333333,
       "small": false,
+      "identity_county": "南投縣",
+      "place_key": "大崙頭山|南投縣",
+      "homonym": true,
       "dates": [
-        "2026-11-21",
-        "2022-11-19",
-        "2020-10-19"
+        "2026-11-21"
       ],
       "date_sources": {
-        "2020-10-19": [
-          "累積攀登山岳清單及次數!37",
-          "苗栗(含)以北!H10"
-        ],
-        "2022-11-19": [
-          "累積攀登山岳清單及次數!37",
-          "苗栗(含)以北!H10"
-        ],
         "2026-11-21": [
           "B52的登山記錄!299",
           "累積攀登山岳清單及次數!287"
         ]
-      }
+      },
+      "coordinate_warning": "同名山岳位於不同縣市但 Excel 座標相同，請核對原始資料。"
     },
     {
       "id": "v345",
@@ -8486,6 +9716,9 @@
       "lat": 23.683333333333334,
       "lon": 120.76666666666667,
       "small": false,
+      "identity_county": "南投縣",
+      "place_key": "貓冬望山",
+      "homonym": false,
       "dates": [
         "2026-11-21"
       ],
@@ -8504,6 +9737,9 @@
       "lat": 23.683333333333334,
       "lon": 120.76666666666667,
       "small": false,
+      "identity_county": "南投縣",
+      "place_key": "民眾坪山",
+      "homonym": false,
       "dates": [
         "2026-11-21"
       ],
@@ -8522,6 +9758,9 @@
       "lat": 23.683333333333334,
       "lon": 120.76666666666667,
       "small": false,
+      "identity_county": "南投縣",
+      "place_key": "樟空崙山",
+      "homonym": false,
       "dates": [
         "2026-11-21"
       ],
@@ -8540,6 +9779,9 @@
       "lat": 25.066666666666666,
       "lon": 121.3,
       "small": false,
+      "identity_county": "桃園市",
+      "place_key": "南崁山",
+      "homonym": false,
       "dates": [
         "2026-11-28"
       ],
@@ -8558,6 +9800,9 @@
       "lat": 25.0,
       "lon": 121.4,
       "small": false,
+      "identity_county": "新北市",
+      "place_key": "三福山",
+      "homonym": false,
       "dates": [
         "2026-12-05"
       ],
@@ -8576,6 +9821,9 @@
       "lat": 24.216666666666665,
       "lon": 120.96666666666667,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "屋我尾山北峰",
+      "homonym": false,
       "dates": [
         "2026-12-12"
       ],
@@ -8594,6 +9842,9 @@
       "lat": 24.216666666666665,
       "lon": 120.96666666666667,
       "small": false,
+      "identity_county": "台中市",
+      "place_key": "屋我尾山",
+      "homonym": false,
       "dates": [
         "2026-12-12"
       ],
@@ -10017,5 +11268,6 @@
       "row": 302
     }
   ],
-  "revision": "a84ae3fa69c7e679"
+  "unresolved_homonyms": [],
+  "revision": "70ede58dad399e37"
 }
