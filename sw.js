@@ -1,4 +1,4 @@
-const CACHE='b52-mountain-v193-1b7ae027ca0153b2-1798426945878767880';
+const CACHE='b52-mountain-v193yt-f509aefa9e8f00fa-1798442005721333800';
 const ASSETS=['./index.html','./data.json','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('b52-mountain-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
