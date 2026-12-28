@@ -10518,12 +10518,24 @@
       "identity_county": "桃園市",
       "place_key": "福頭山",
       "homonym": false,
-      "dates": [],
-      "date_sources": {},
+      "dates": [
+        "2025-01-12"
+      ],
+      "date_sources": {
+        "2025-01-12": [
+          "累積攀登山岳清單及次數!200"
+        ]
+      },
       "benchmarks": [],
       "benchmark_sources": {},
-      "youtube_links": [],
-      "youtube_sources": {}
+      "youtube_links": [
+        "https://youtu.be/fo7hefR2r4o"
+      ],
+      "youtube_sources": {
+        "https://youtu.be/fo7hefR2r4o": [
+          "累積攀登山岳清單及次數!AD200"
+        ]
+      }
     },
     {
       "id": "v198",
@@ -15420,15 +15432,12 @@
       "place_key": "吧哩國山",
       "homonym": false,
       "dates": [
-        "2024-11-24",
         "2024-11-23"
       ],
       "date_sources": {
-        "2024-11-24": [
-          "累積攀登山岳清單及次數!296"
-        ],
         "2024-11-23": [
-          "B52的登山記錄!199"
+          "B52的登山記錄!199",
+          "累積攀登山岳清單及次數!296"
         ]
       },
       "benchmarks": [],
@@ -16856,14 +16865,6 @@
     }
   ],
   "unresolved_homonyms": [],
-  "youtube_unmatched": [
-    {
-      "row": 200,
-      "name": "福頭山南峰",
-      "city": "桃園市桃園區",
-      "link_count": 1,
-      "reason": "依既有要求排除福頭山南峰；不併入福頭山"
-    }
-  ],
-  "revision": "f509aefa9e8f00fa"
+  "youtube_unmatched": [],
+  "revision": "44d72006bfc0c9aa"
 }
