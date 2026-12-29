@@ -21,9 +21,40 @@
 .video-link small{display:block;color:#496c68;font-size:11px;line-height:1.5;overflow-wrap:anywhere}
 .video-link:hover,.video-link:focus-visible{border-color:#28725d;background:#edf7f2;outline-offset:2px}
 
-</style></head><body><header><div><h1>Team B52 Mountain Locator</h1><small>台灣山岳定位 · 小百岳 · v1.9.3-YT2-Fix</small></div><small id="offline">本機離線版</small></header>
+/* Homepage search and dedicated results: no change to existing list filters. */
+.map-search-form{display:flex;align-items:center;gap:6px;padding:0 12px 9px;min-width:0;flex:none}
+.map-search-form input{min-width:0;flex:1;min-height:40px;padding:8px 10px;border:1px solid #a9c8ba;border-radius:8px;color:#20372e;background:#f9fcfa;font-size:16px}
+.map-search-form input::placeholder{color:#647b70}
+.map-search-form button{flex:none;display:flex;align-items:center;justify-content:center;gap:5px;padding:8px 11px;white-space:nowrap;font-size:14px}
+.map-search-form svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.layout[data-page=searchResults] > :not(#searchResults){display:none}
+.layout[data-page=searchResults] #searchResults{display:block}
+.search-results-wrap{max-width:900px;margin:auto}
+.search-results-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 12px}
+.search-results-head h2{margin:0;font-size:20px}
+#searchResultCount{margin:0 0 12px;color:#456759;font-size:14px;overflow-wrap:anywhere}
+#searchResultList{display:grid;gap:7px;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}
+.search-result{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;padding:12px;border:1px solid #d1e2d8;border-radius:10px;background:#fff;min-width:0;min-height:72px}
+.search-result:hover,.search-result:focus-visible{background:#edf7f1;border-color:#28725d}
+.search-result-main{display:grid;min-width:0;gap:5px;flex:1;overflow-wrap:anywhere}
+.search-result-main strong{font-size:16px;color:#204e40}
+.search-result-main small{font-size:12px;color:#537167;line-height:1.5}
+.search-result-meta{display:flex;flex-wrap:wrap;gap:4px}
+.search-result-tag{font-size:11px;color:#28634f;background:#e8f3ec;border-radius:5px;padding:3px 6px}
+.search-result-chevron{font-size:20px;color:#28725d;flex:none}
+#searchNoMatch{width:min(430px,calc(100vw - 28px));max-height:calc(100dvh - 32px);border:1px solid #c2d6ce;border-radius:14px;padding:20px;color:#20372e;box-shadow:0 8px 40px #0004}
+#searchNoMatch::backdrop{background:#142c28aa}
+#searchNoMatch h2{font-size:19px;margin:0 0 12px}
+#searchNoMatch p{font-size:14px;line-height:1.6;margin:8px 0;overflow-wrap:anywhere}
+.no-match-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px;flex-wrap:wrap}
+.no-match-actions a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:42px;border:1px solid #28725d;border-radius:9px;padding:8px 12px;background:#28725d;color:#fff;font-size:14px}
+.no-match-actions a:focus-visible{outline:3px solid #e1a13c;outline-offset:2px}
+@media(max-width:999px){.map-search-form{padding:0 8px 7px}.map-search-form button{padding:7px 10px}.mapcard{height:calc(100dvh - 178px);min-height:385px}.search-results-head h2{font-size:18px}#searchResultList{grid-template-columns:1fr}.no-match-actions>*{flex:1;max-width:none;text-align:center}}
+
+</style></head><body><header><div><h1>Team B52 Mountain Locator</h1><small>台灣山岳定位 · 小百岳 · v1.9.3-YT2-Search</small></div><small id="offline">本機離線版</small></header>
 <div class="tools"><button id="foot">B52 足跡</button><button id="all">Plot 小百岳</button><button id="clear">Clear All</button><select id="pick" aria-label="選擇小百岳"><option value="">選擇小百岳</option></select><span class="status" id="status" role="status"></span></div>
-<main class="layout" id="layout" data-page="map"><aside class="panel" id="left"><h2>小百岳高度分類</h2><input id="search" class="search" type="search" placeholder="搜尋山名、標高或編號" aria-label="搜尋山岳"><select id="peakFilter" aria-label="小百岳登頂狀態篩選" class="search"><option value="all">全部小百岳</option><option value="done">已登頂</option><option value="todo">尚未登頂</option></select><div id="leftGroups"></div></aside><section class="mapcard"><div class="maphead"><strong id="maptitle">Footprint of Team B52</strong><div class="legend"><span><i class="dot" style="background:#fa5348"></i><span id="redLegend">到訪</span></span><span><i class="dot" style="background:#ffa231"></i>小百岳</span><span>☆ 已選</span></div></div><div class="maparea" id="maparea"><canvas id="map" aria-label="台灣本島、金門、馬祖、澎湖衛星圖與山岳座標"></canvas><div class="outer" id="outer" hidden><b>底圖外座標示意（非衛星圖）</b><svg viewBox="0 0 190 108" id="inset" aria-label="外島座標"></svg><p id="outerNames"></p></div><div class="zoom"><button id="plus" aria-label="放大">＋</button><button id="minus" aria-label="縮小">−</button><button id="reset" aria-label="回到台灣本島" title="回到台灣本島">⌂</button><button id="gps" aria-label="目前位置">◎</button></div></div><div class="mapfoot"><span id="coordinates">地圖座標：—</span><span>拖曳移動 · 滾輪／雙指縮放 · 最小縮放顯示所有外島</span></div><p id="mapAssetError" class="notice" hidden>衛星底圖缺少或無法載入，請確認兩個 map 影像檔與 index.html 位於同一資料夾。</p><div class="mapcredit"><span>底圖：2026 USGS Landsat 8/9 · NASA HLS L30<br>外圍補圖：NASA／NOAA-20 VIIRS<br>USGS 公有領域 · NASA 開放資料</span><button id="mapLicenseOpen" aria-label="查看衛星底圖完整來源與授權">來源與授權</button></div></section><aside class="panel" id="right"><h2>小百岳高度分類（續）</h2><div id="rightGroups"></div><p class="notice">資料更新：以原 Excel 轉換 JSON，再匯入本機。地圖定位僅供參考，非登山導航。</p><button id="import">匯入更新資料 JSON</button><button id="original">恢復原始資料</button><input type="file" id="file" accept=".json,application/json" hidden></aside><section class="extra" id="stats"><div class="statswrap"><h2>登山統計</h2><div id="statsBody"></div></div></section><section class="extra" id="visits"><h2>已到訪山岳與地點</h2><input class="search" id="visitSearch" placeholder="搜尋山名、地點、縣市或標高"><div id="yearNav" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"></div><div id="visitCount"></div><div class="visitgrid" id="visitList"></div></section><section class="extra" id="detail"><div class="statswrap"><button id="backDetail">返回清單</button><h2>山岳／地點資訊</h2><div class="detailhero"><svg viewBox="0 0 400 150" preserveAspectRatio="none"><circle cx="320" cy="35" r="22" fill="#f3df9b"/><path d="M0 150V110L110 25 200 120 285 50 400 150Z" fill="#62947b"/><path d="M0 150V135L85 65 145 115 220 55 310 130 350 85 400 135V150Z" fill="#285e4e"/></svg></div><div id="detailBody"></div></div></section></main><nav class="mobile-nav"><button data-page="map" class="active">地圖</button><button data-page="list">小百岳</button><button data-page="visits">已到訪</button><button data-page="stats">登山統計</button></nav>
+<main class="layout" id="layout" data-page="map"><aside class="panel" id="left"><h2>小百岳高度分類</h2><input id="search" class="search" type="search" placeholder="搜尋山名、標高或編號" aria-label="搜尋山岳"><select id="peakFilter" aria-label="小百岳登頂狀態篩選" class="search"><option value="all">全部小百岳</option><option value="done">已登頂</option><option value="todo">尚未登頂</option></select><div id="leftGroups"></div></aside><section class="mapcard"><div class="maphead"><strong id="maptitle">Footprint of Team B52</strong><div class="legend"><span><i class="dot" style="background:#fa5348"></i><span id="redLegend">到訪</span></span><span><i class="dot" style="background:#ffa231"></i>小百岳</span><span>☆ 已選</span></div></div><form class="map-search-form" id="homeSearchForm" role="search" aria-label="搜尋 B52 全部資料"><label class="sr" for="homeSearch">搜尋山岳、地點、縣市、日期或標高</label><input type="search" id="homeSearch" placeholder="搜尋山岳或地點…" enterkeyhint="search" autocomplete="off" maxlength="200" required><button type="submit" class="primary"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>搜尋</button></form><div class="maparea" id="maparea"><canvas id="map" aria-label="台灣本島、金門、馬祖、澎湖衛星圖與山岳座標"></canvas><div class="outer" id="outer" hidden><b>底圖外座標示意（非衛星圖）</b><svg viewBox="0 0 190 108" id="inset" aria-label="外島座標"></svg><p id="outerNames"></p></div><div class="zoom"><button id="plus" aria-label="放大">＋</button><button id="minus" aria-label="縮小">−</button><button id="reset" aria-label="回到台灣本島" title="回到台灣本島">⌂</button><button id="gps" aria-label="目前位置">◎</button></div></div><div class="mapfoot"><span id="coordinates">地圖座標：—</span><span>拖曳移動 · 滾輪／雙指縮放 · 最小縮放顯示所有外島</span></div><p id="mapAssetError" class="notice" hidden>衛星底圖缺少或無法載入，請確認兩個 map 影像檔與 index.html 位於同一資料夾。</p><div class="mapcredit"><span>底圖：2026 USGS Landsat 8/9 · NASA HLS L30<br>外圍補圖：NASA／NOAA-20 VIIRS<br>USGS 公有領域 · NASA 開放資料</span><button id="mapLicenseOpen" aria-label="查看衛星底圖完整來源與授權">來源與授權</button></div></section><aside class="panel" id="right"><h2>小百岳高度分類（續）</h2><div id="rightGroups"></div><p class="notice">資料更新：以原 Excel 轉換 JSON，再匯入本機。地圖定位僅供參考，非登山導航。</p><button id="import">匯入更新資料 JSON</button><button id="original">恢復原始資料</button><input type="file" id="file" accept=".json,application/json" hidden></aside><section class="extra" id="stats"><div class="statswrap"><h2>登山統計</h2><div id="statsBody"></div></div></section><section class="extra" id="visits"><h2>已到訪山岳與地點</h2><input class="search" id="visitSearch" placeholder="搜尋山名、地點、縣市或標高"><div id="yearNav" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"></div><div id="visitCount"></div><div class="visitgrid" id="visitList"></div></section><section class="extra" id="searchResults" aria-labelledby="searchResultsTitle"><div class="search-results-wrap"><div class="search-results-head"><button id="searchResultsBack" type="button">← 返回地圖</button><h2 id="searchResultsTitle" tabindex="-1">搜尋結果</h2></div><p id="searchResultCount" role="status"></p><div id="searchResultList"></div></div></section><section class="extra" id="detail"><div class="statswrap"><button id="backDetail">返回清單</button><h2>山岳／地點資訊</h2><div class="detailhero"><svg viewBox="0 0 400 150" preserveAspectRatio="none"><circle cx="320" cy="35" r="22" fill="#f3df9b"/><path d="M0 150V110L110 25 200 120 285 50 400 150Z" fill="#62947b"/><path d="M0 150V135L85 65 145 115 220 55 310 130 350 85 400 135V150Z" fill="#285e4e"/></svg></div><div id="detailBody"></div></div></section></main><nav class="mobile-nav"><button data-page="map" class="active">地圖</button><button data-page="list">小百岳</button><button data-page="visits">已到訪</button><button data-page="stats">登山統計</button></nav>
+<dialog id="searchNoMatch" aria-labelledby="noMatchTitle" aria-describedby="noMatchQuery"><h2 id="noMatchTitle">查無相關資料</h2><p id="noMatchQuery"></p><p class="notice">Google 查詢需要網路連線，將在新分頁開啟。</p><div class="no-match-actions"><button id="googleSearchNo" type="button" autofocus>否，返回地圖</button><a id="googleSearchYes" target="_blank" rel="noopener noreferrer">是，Google 查詢 ↗</a></div></dialog>
 <dialog id="mapLicense" aria-labelledby="mapLicenseTitle"><h2 id="mapLicenseTitle">衛星底圖來源與授權</h2>
 <p><b>影像來源：</b>USGS / NASA Landsat 8、Landsat 9；NASA HLS L30（HLSL30 v2.0）正視角校正地表反射率真彩色影像。主要山岳定位底圖使用 Landsat L30，未使用 Sentinel-2 圖層。為維持地圖顯示區完整，缺影像海域及外圍另外以 NASA／NOAA-20 VIIRS 真彩色衛星影像補足；兩種影像均為 2026 年資料。</p>
 <p><b>拍攝日期：</b>2026/09/27（台灣本島主要影像）、2026/02/14（西部與澎湖補足）、2026/10/11（金門）、2026/01/13（馬祖、北部及海域）；另使用同年 01/12、01/14、02/21、04/26、10/13、10/20、11/05、11/30 影像補足覆蓋及減少雲層。為多日期合成圖，非單日或即時影像。</p>
@@ -979,7 +1010,81 @@ function renderYoutubeInfo(root,p){
   r.append(list);root.append(r)
 }
 
-function showDetail(p,back){detailBack=back;const root=$('detailBody');root.replaceChildren();const title=make('div',undefined,'detailtitle');title.append(make('h2',p.name),make('strong',p.height===null?'N/A':p.height+' m'));root.append(title);const peak=p.id.startsWith('p')?p:data.peaks.find(x=>x.place_key===p.place_key);const records=data.visits.filter(v=>v.place_key===p.place_key);const actualDates=[...new Set(records.flatMap(v=>v.dates||[]))].sort().reverse();const tripRecords=[p,...records].filter(v=>(v.non_hike_rows||[]).length);const tripCounties=[...new Set(tripRecords.flatMap(v=>v.non_hike_counties||[]))];for(const [k,v] of [['縣市',p.city||records[0]?.city||'N/A'],...(tripRecords.length?[['資料來源',p.non_hike_only?'非登山行程':'原登山／到訪資料 + 非登山行程'],['非登山行程縣市（C 欄）',tripCounties.join('、')||'N/A']]:[]),['小百岳編號',peak?.number??'—'],...(peak?[['小百岳登頂狀態',visited(peak)?'已登頂':'尚未登頂'],['小百岳登頂日期',(peak.summit_dates||[]).slice().reverse().join('、')||'尚無登頂日期'],['判定來源',peak.summit_source||'尚無對應區域編號']]:[]),['標高分類',groups[group(p)]],['到訪紀錄',actualDates.length?`${actualDates.length} 個到訪日期`:records.length?'日期未確認':'尚無到訪紀錄'],['實際到訪日期',actualDates.join('、')||'日期未確認'],['三角點／基點',(p.benchmarks||[]).join('\n')||'N/A'],['緯度',p.lat?.toFixed(5)??'N/A'],['經度',p.lon?.toFixed(5)??'N/A']]){const r=make('div',undefined,'detailrow');r.append(make('span',k),make('span',String(v)));root.append(r)}renderYoutubeInfo(root,p);for(const msg of [p.county_warning,p.coordinate_warning].filter(Boolean))root.append(make('p',msg,'notice'));const b=make('button',coordOk(p)?'在地圖上標記':'未提供座標，無法在地圖上標記','primary');b.disabled=!coordOk(p);b.onclick=()=>{toggle(p.id,true);page('map')};root.append(b);page('detail')}
+function showDetail(p,back){detailBack=back;$('backDetail').textContent=back==='searchResults'?'← 返回搜尋結果':'返回清單';const root=$('detailBody');root.replaceChildren();const title=make('div',undefined,'detailtitle');title.append(make('h2',p.name),make('strong',p.height===null?'N/A':p.height+' m'));root.append(title);const peak=p.id.startsWith('p')?p:data.peaks.find(x=>x.place_key===p.place_key);const records=data.visits.filter(v=>v.place_key===p.place_key);const actualDates=[...new Set(records.flatMap(v=>v.dates||[]))].sort().reverse();const tripRecords=[p,...records].filter(v=>(v.non_hike_rows||[]).length);const tripCounties=[...new Set(tripRecords.flatMap(v=>v.non_hike_counties||[]))];for(const [k,v] of [['縣市',p.city||records[0]?.city||'N/A'],...(tripRecords.length?[['資料來源',p.non_hike_only?'非登山行程':'原登山／到訪資料 + 非登山行程'],['非登山行程縣市（C 欄）',tripCounties.join('、')||'N/A']]:[]),['小百岳編號',peak?.number??'—'],...(peak?[['小百岳登頂狀態',visited(peak)?'已登頂':'尚未登頂'],['小百岳登頂日期',(peak.summit_dates||[]).slice().reverse().join('、')||'尚無登頂日期'],['判定來源',peak.summit_source||'尚無對應區域編號']]:[]),['標高分類',groups[group(p)]],['到訪紀錄',actualDates.length?`${actualDates.length} 個到訪日期`:records.length?'日期未確認':'尚無到訪紀錄'],['實際到訪日期',actualDates.join('、')||'日期未確認'],['三角點／基點',(p.benchmarks||[]).join('\n')||'N/A'],['緯度',p.lat?.toFixed(5)??'N/A'],['經度',p.lon?.toFixed(5)??'N/A']]){const r=make('div',undefined,'detailrow');r.append(make('span',k),make('span',String(v)));root.append(r)}renderYoutubeInfo(root,p);for(const msg of [p.county_warning,p.coordinate_warning].filter(Boolean))root.append(make('p',msg,'notice'));const b=make('button',coordOk(p)?'在地圖上標記':'未提供座標，無法在地圖上標記','primary');b.disabled=!coordOk(p);b.onclick=()=>{toggle(p.id,true);page('map')};root.append(b);page('detail')}
+// Search only currently loaded data, including locally imported JSON. Text matches
+// are for discovery only: grouping uses exact existing place_key identities.
+function searchNorm(value){
+  return String(value??'').normalize('NFKC').toLowerCase().replace(/臺/g,'台').replace(/腳/g,'脚')
+    .replace(/(\d{4})[\/年.\-](\d{1,2})[\/月.\-](\d{1,2})日?/g,(_,y,m,d)=>y+'-'+m.padStart(2,'0')+'-'+d.padStart(2,'0'))
+    .replace(/\s+/g,' ').trim();
+}
+function searchPlaces(raw){
+  const q=searchNorm(raw);if(!q)return [];
+  const terms=q.split(' '),identities=new Map();
+  // Unlike a substring match, a place_key distinguishes named mountains by county.
+  for(const p of allPlaces()){
+    const k=p.place_key||p.id;
+    let entry=identities.get(k);if(!entry){entry={places:[],peaks:[],visits:[]};identities.set(k,entry)}
+    entry.places.push(p);(p.id.startsWith('p')?entry.peaks:entry.visits).push(p);
+  }
+  const matches=[];
+  for(const entry of identities.values()){
+    const {places,peaks,visits}=entry,peak=peaks[0];
+    // Use the existing visited record for more detailed locality and trip data.
+    // Exact key is already used by showDetail for dates and small-peak status.
+    const chosen=visits.find(coordOk)||visits[0]||peak;
+    const names=[...new Set(places.flatMap(p=>[p.name,p.regional_name]).filter(Boolean))].map(searchNorm);
+    const cityFields=[...new Set(places.flatMap(p=>[p.city,p.identity_county,...(p.non_hike_counties||[])]).map(v=>String(v??'').trim()).filter(Boolean))];
+    const distinctCities=[...new Map(cityFields.map(v=>[searchNorm(v),v])).values()];
+    const cities=distinctCities.filter(v=>!distinctCities.some(other=>searchNorm(other).length>searchNorm(v).length&&searchNorm(other).startsWith(searchNorm(v))));
+    const dates=[...new Set(places.flatMap(p=>[...(p.dates||[]),...(p.summit_dates||[])]))].sort().reverse();
+    const categories=[...(peak?['小百岳',visited(peak)?'已登頂':'尚未登頂']:[]),...(visits.length?['已到訪']:[]),...(visits.some(p=>p.non_hike_only||(p.non_hike_rows||[]).length)?['非登山行程']:[])];
+    const fields=[...names,...cityFields,...dates,...categories,...places.flatMap(p=>[
+      p.height==null?'N/A':String(p.height),p.height==null?'':p.height+'m',groups[group(p)],p.number==null?'':String(p.number),p.number==null?'':'小百岳 '+p.number,
+      ...(p.benchmarks||[]),...(p.youtube_links||[])
+    ])].map(searchNorm).filter(Boolean);
+    if(!terms.every(t=>fields.some(f=>f.includes(t))))continue;
+    const score=names.includes(q)?0:names.some(n=>n.startsWith(q))?1:peak&&String(peak.number)===q?2:names.some(n=>n.includes(q))?3:fields.includes(q)?4:5;
+    // Union only within the pre-existing exact identity. Never merge by keywords.
+    const detail={...chosen,benchmarks:[...new Set(places.flatMap(p=>p.benchmarks||[]))],youtube_links:[...new Set(places.flatMap(p=>p.youtube_links||[]))]};
+    matches.push({chosen:detail,peak,cities,dates,categories,score});
+  }
+  return matches.sort((a,b)=>a.score-b.score||a.chosen.name.localeCompare(b.chosen.name,'zh-Hant')||a.cities.join().localeCompare(b.cities.join(),'zh-Hant')||a.chosen.id.localeCompare(b.chosen.id));
+}
+function renderHomeSearch(raw,matches){
+  const list=$('searchResultList');list.replaceChildren();
+  $('searchResultCount').textContent='「'+raw+'」找到 '+matches.length+' 筆相關山岳／地點';
+  for(const result of matches){
+    const p=result.chosen,button=make('button',undefined,'search-result');button.type='button';
+    const main=make('span',undefined,'search-result-main'),meta=make('span',undefined,'search-result-meta');
+    main.append(make('strong',p.name));
+    const location=result.cities.join('／')||'縣市 N/A',height=p.height==null?'標高 N/A':p.height+' m';
+    main.append(make('small',location+' · '+height+(result.dates.length?' · 最近日期 '+result.dates[0]:'')));
+    result.categories.forEach(tag=>meta.append(make('span',tag,'search-result-tag')));
+    if(!coordOk(p))meta.append(make('span','無座標','search-result-tag'));
+    main.append(meta);const arrow=make('span','›','search-result-chevron');arrow.setAttribute('aria-hidden','true');
+    button.append(main,arrow);button.onclick=()=>showDetail(p,'searchResults');list.append(button);
+  }
+  page('searchResults');$('searchResultsTitle').focus({preventScroll:true});
+}
+function googleSearchURL(raw){
+  const url=new URL('https://www.google.com/search');url.searchParams.set('q',raw);return url.href;
+}
+function runHomeSearch(raw){
+  if(!searchNorm(raw)){$('homeSearch').focus();return}
+  const matches=searchPlaces(raw);
+  if(matches.length){renderHomeSearch(raw,matches);return}
+  $('noMatchQuery').textContent='「'+raw+'」不在目前 APP 資料範圍內。是否轉到 Google 查詢？';
+  $('googleSearchYes').href=googleSearchURL(raw);
+  const dialog=$('searchNoMatch');if(!dialog.open)dialog.showModal();
+  $('googleSearchNo').focus();
+}
+$('homeSearchForm').addEventListener('submit',e=>{e.preventDefault();runHomeSearch($('homeSearch').value)});
+$('searchResultsBack').onclick=()=>{page('map');$('homeSearch').focus({preventScroll:true})};
+$('googleSearchNo').onclick=()=>$('searchNoMatch').close();
+$('googleSearchYes').addEventListener('click',()=>$('searchNoMatch').close());
+$('searchNoMatch').addEventListener('close',()=>$('homeSearch').focus({preventScroll:true}));
+
 $('import').onclick=()=>$('file').click();$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!valid(d))throw Error('資料格式不符');localStorage.setItem(STORE,JSON.stringify(d));data=d;selected.clear();mode='none';visitYear=null;populate();alert('資料已更新（儲存在此裝置）')}catch(err){alert('匯入失敗：'+err.message)}e.target.value=''};$('original').onclick=()=>{if(!confirm('恢復內建資料？'))return;try{localStorage.removeItem(STORE)}catch(e){}data=original;selected.clear();mode='none';visitYear=null;populate()};
 $('mapLicenseOpen').onclick=()=>$('mapLicense').showModal();
 contextImg.onload=()=>draw();img.onload=()=>{iw=img.naturalWidth;ih=img.naturalHeight;resize();reset()};contextImg.onerror=img.onerror=()=>{$('mapAssetError').hidden=false};contextImg.src='./map-context-190c873c.jpg';img.src='./map-detail-c48597c0.webp';new ResizeObserver(resize).observe($('maparea'));populate();
@@ -988,7 +1093,7 @@ if('serviceWorker' in navigator && location.protocol!=='file:'){
   const probeCache=()=>{
     const controller=navigator.serviceWorker.controller;if(!controller)return;
     const channel=new MessageChannel();
-    channel.port1.onmessage=e=>{if(typeof e.data?.cache==='string'&&e.data.cache.startsWith('b52-mountain-v193yt2fix-'+original.revision+'-'))$('offline').textContent='離線快取已就緒';channel.port1.close()};
+    channel.port1.onmessage=e=>{if(typeof e.data?.cache==='string'&&e.data.cache.startsWith('b52-mountain-v193yt2search-'+original.revision+'-'))$('offline').textContent='離線快取已就緒';channel.port1.close()};
     controller.postMessage({type:'B52_CACHE_VERSION'},[channel.port2]);
   };
   navigator.serviceWorker.addEventListener('controllerchange',probeCache);

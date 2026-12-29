@@ -1,5 +1,5 @@
 // B52 static GitHub Pages / PWA cache. Generated revision must agree with data.json and index.html.
-const CACHE='b52-mountain-v193yt2fix-91514778ded55151-r1';
+const CACHE='b52-mountain-v193yt2search-91514778ded55151-r1';
 const EXPECTED_REVISION='91514778ded55151';
 const ASSETS=['./index.html','./data.json','./manifest.webmanifest','./icon-192.png','./icon-512.png','./map-context-190c873c.jpg','./map-detail-c48597c0.webp'];
 const assetURL=p=>new URL(p,self.location.href).href;
@@ -18,7 +18,7 @@ self.addEventListener('install',e=>e.waitUntil((async()=>{
     const html=await responses[0].clone().text();
     const json=await responses[1].clone().json();
     const block=html.match(/<script id="initial-data" type="application\/json">([\s\S]*?)<\/script>/);
-    if(!block||!html.includes('v1.9.3-YT2-Fix')||JSON.parse(block[1]).revision!==EXPECTED_REVISION||json.revision!==EXPECTED_REVISION){
+    if(!block||!html.includes('v1.9.3-YT2-Search')||JSON.parse(block[1]).revision!==EXPECTED_REVISION||json.revision!==EXPECTED_REVISION){
       throw Error('Incomplete deployment or mismatched data revision');
     }
     await Promise.all(ASSETS.map((p,i)=>cache.put(assetURL(p),responses[i])));
