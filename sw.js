@@ -1,6 +1,6 @@
 // B52 static GitHub Pages / PWA cache. Generated revision must agree with data.json and index.html.
-const CACHE='b52-mountain-v193yt2search-91514778ded55151-r1';
-const EXPECTED_REVISION='91514778ded55151';
+const CACHE='b52-mountain-v193yt2search-4aac9ff5d6349b98-r1';
+const EXPECTED_REVISION='4aac9ff5d6349b98';
 const ASSETS=['./index.html','./data.json','./manifest.webmanifest','./icon-192.png','./icon-512.png','./map-context-190c873c.jpg','./map-detail-c48597c0.webp'];
 const assetURL=p=>new URL(p,self.location.href).href;
 const INDEX_URL=assetURL('./index.html');
